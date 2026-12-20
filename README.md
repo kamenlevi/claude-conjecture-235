@@ -3,6 +3,7 @@
 **Author:** Kamen Petrov Levi (independent researcher) · kamenlevi@gmail.com · ORCID [0009-0003-1626-5919](https://orcid.org/0009-0003-1626-5919)
 **Conjecture:** [Claude Conjectures #235](https://conjectures.claude.com/genome-gazing/235), *"Acariform mites may replicate their genomes without POLE1, the large subunit of DNA polymerase ε"*
 **Paper:** [`manuscript/manuscript.pdf`](manuscript/manuscript.pdf) (source: `manuscript/manuscript.tex`)
+**Archive:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25456344.svg)](https://doi.org/10.5281/zenodo.25456344)
 
 ## Results in brief
 
@@ -92,3 +93,5 @@ No AI system is an author. All data are public (NCBI, ENA, Ensembl Metazoa, UniP
 ## Licence
 
 Code: MIT. Manuscript, figures and derived tables: CC BY 4.0. See `LICENSE`.
+
+Cite this repository: Levi KP (2026), Zenodo, doi:[10.5281/zenodo.25456344](https://doi.org/10.5281/zenodo.25456344) (see `CITATION.cff`).
