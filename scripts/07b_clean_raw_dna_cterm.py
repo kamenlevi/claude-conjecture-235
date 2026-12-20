@@ -9,11 +9,12 @@ Streams 250 MB compressed raw WGS FASTQ per run (~5-8M raw reads = ~15-25x mite 
 over HTTPS from ENA with automatic retries and exact read counting.
 """
 import os
+import sys
 import subprocess
 import time
 import pandas as pd
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-235"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repository root
 HMM_DIR = os.path.join(BASE, "data", "hmms")
 SEED_DIR = os.path.join(BASE, "data", "seeds")
 RES_DIR = os.path.join(BASE, "results")
@@ -101,8 +102,8 @@ def main():
                 time.sleep(3)
             cmd = (
                 f"(gzip -dc '{gz_tmp}' 2>/dev/null || true) | "
-                f"/Users/kamen/.gemini/antigravity/scratch/conjecture-235/.venv/bin/python3 "
-                f"/Users/kamen/.gemini/antigravity/scratch/conjecture-235/scripts/fastq_sanitize.py '{cnt_txt}' | "
+                f"{sys.executable} "
+                f"{BASE}/scripts/fastq_sanitize.py '{cnt_txt}' | "
                 f"diamond blastx -d '{dmnd}' -o '{out_tsv}' "
                 f"--sensitive -e 1e-4 --max-target-seqs 5 --threads 14 --quiet "
                 f"--outfmt 6 qseqid sseqid pident length evalue bitscore qseq"

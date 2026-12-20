@@ -1,0 +1,2 @@
+focal	n_genes	observed_median_pid	observed_frac_with_hit	n_windows	window_median_pid_min	window_median_pid_p01	window_median_pid_median	frac_windows_median_le_observed	window_frac_hit_min	frac_windows_hit_le_observed
+NW_027461524.1	21	43.5	0.8095238095238095	9707	51.0	58.9	78.05000000000001	0.0	0.6190476190476191	0.005459977335943134

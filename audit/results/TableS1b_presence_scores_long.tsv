@@ -1,0 +1,729 @@
+dataset	source_type	gene	state	bits	evidence
+Tur_urt	proteome	POLE1_Ncat	0	46.6	proteome
+Tur_urt	proteome	POLE1_Cnoncat	0	0.0	proteome
+Tur_urt	proteome	POLE1_CysBtail	0	0.0	proteome
+Tur_urt	proteome	POLE4	0	56.6	proteome
+Tur_urt	proteome	CTF18	0	79.0	proteome
+Tur_urt	proteome	DCC1	0	0.0	proteome
+Tur_urt	proteome	CTF8	0	0.0	proteome
+Tur_urt	proteome	POLE2	0	0.0	proteome
+Tur_urt	proteome	POLE3	0	63.5	proteome
+Tur_urt	proteome	CHRAC15	0	52.0	proteome
+Tur_urt	proteome	POLD1	1	1309.0	proteome
+Tur_urt	proteome	POLA1	1	783.0	proteome
+Tur_urt	proteome	MCM2	1	999.0	proteome
+Tur_urt	proteome	PSF1	1	156.0	proteome
+Pcr_cit	proteome	POLE1_Ncat	0	0.0	proteome
+Pcr_cit	proteome	POLE1_Cnoncat	0	0.0	proteome
+Pcr_cit	proteome	POLE1_CysBtail	0	0.0	proteome
+Pcr_cit	proteome	POLE4	0	55.8	proteome
+Pcr_cit	proteome	CTF18	0	74.3	proteome
+Pcr_cit	proteome	DCC1	0	0.0	proteome
+Pcr_cit	proteome	CTF8	0	0.0	proteome
+Pcr_cit	proteome	POLE2	0	0.0	proteome
+Pcr_cit	proteome	POLE3	0	63.5	proteome
+Pcr_cit	proteome	CHRAC15	0	52.0	proteome
+Pcr_cit	proteome	POLD1	1	1319.0	proteome
+Pcr_cit	proteome	POLA1	1	778.0	proteome
+Pcr_cit	proteome	MCM2	1	984.0	proteome
+Pcr_cit	proteome	PSF1	1	154.0	proteome
+Tev_eva	proteome	POLE1_Ncat	0	45.4	proteome
+Tev_eva	proteome	POLE1_Cnoncat	0	0.0	proteome
+Tev_eva	proteome	POLE1_CysBtail	0	0.0	proteome
+Tev_eva	proteome	POLE4	0	56.6	proteome
+Tev_eva	proteome	CTF18	0	74.7	proteome
+Tev_eva	proteome	DCC1	0	0.0	proteome
+Tev_eva	proteome	CTF8	0	0.0	proteome
+Tev_eva	proteome	POLE2	0	0.0	proteome
+Tev_eva	proteome	POLE3	0	63.5	proteome
+Tev_eva	proteome	CHRAC15	0	51.6	proteome
+Tev_eva	proteome	POLD1	1	1313.0	proteome
+Tev_eva	proteome	POLA1	1	801.0	proteome
+Tev_eva	proteome	MCM2	1	1002.0	proteome
+Tev_eva	proteome	PSF1	1	156.0	proteome
+Bob_obo	proteome	POLE1_Ncat	0	0.0	proteome
+Bob_obo	proteome	POLE1_Cnoncat	0	0.0	proteome
+Bob_obo	proteome	POLE1_CysBtail	0	0.0	proteome
+Bob_obo	proteome	POLE4	0	57.0	proteome
+Bob_obo	proteome	CTF18	0	82.0	proteome
+Bob_obo	proteome	DCC1	0	0.0	proteome
+Bob_obo	proteome	CTF8	0	0.0	proteome
+Bob_obo	proteome	POLE2	0	0.0	proteome
+Bob_obo	proteome	POLE3	0	65.1	proteome
+Bob_obo	proteome	CHRAC15	0	53.1	proteome
+Bob_obo	proteome	POLD1	1	1255.0	proteome
+Bob_obo	proteome	POLA1	1	733.0	proteome
+Bob_obo	proteome	MCM2	1	924.0	proteome
+Bob_obo	proteome	PSF1	1	136.0	proteome
+Dti_tin	proteome	POLE1_Ncat	0	51.6	proteome
+Dti_tin	proteome	POLE1_Cnoncat	0	0.0	proteome
+Dti_tin	proteome	POLE1_CysBtail	0	0.0	proteome
+Dti_tin	proteome	POLE4	0	56.6	proteome
+Dti_tin	proteome	CTF18	0	43.9	proteome
+Dti_tin	proteome	DCC1	0	0.0	proteome
+Dti_tin	proteome	CTF8	0	0.0	proteome
+Dti_tin	proteome	POLE2	1	65.5	proteome
+Dti_tin	proteome	POLE3	1	84.7	proteome
+Dti_tin	proteome	CHRAC15	1	67.4	proteome
+Dti_tin	proteome	POLD1	1	1283.0	proteome
+Dti_tin	proteome	POLA1	1	929.0	proteome
+Dti_tin	proteome	MCM2	1	1029.0	proteome
+Dti_tin	proteome	PSF1	1	201.0	proteome
+Lde_del	proteome	POLE1_Ncat	0	43.1	proteome
+Lde_del	proteome	POLE1_Cnoncat	0	0.0	proteome
+Lde_del	proteome	POLE1_CysBtail	0	0.0	proteome
+Lde_del	proteome	POLE4	0	56.6	proteome
+Lde_del	proteome	CTF18	0	43.9	proteome
+Lde_del	proteome	DCC1	0	0.0	proteome
+Lde_del	proteome	CTF8	0	0.0	proteome
+Lde_del	proteome	POLE2	6	167.0	genome a13 NCKV01002513.1:2638-3093
+Lde_del	proteome	POLE3	1	82.0	proteome
+Lde_del	proteome	CHRAC15	1	67.0	proteome
+Lde_del	proteome	POLD1	1	1193.0	proteome
+Lde_del	proteome	POLA1	1	944.0	proteome
+Lde_del	proteome	MCM2	1	948.0	proteome
+Lde_del	proteome	PSF1	1	199.0	proteome
+Fse_set	proteome	POLE1_Ncat	0	42.0	proteome
+Fse_set	proteome	POLE1_Cnoncat	0	0.0	proteome
+Fse_set	proteome	POLE1_CysBtail	0	0.0	proteome
+Fse_set	proteome	POLE4	0	0.0	proteome
+Fse_set	proteome	CTF18	0	77.0	proteome
+Fse_set	proteome	DCC1	0	0.0	proteome
+Fse_set	proteome	CTF8	0	0.0	proteome
+Fse_set	proteome	POLE2	6	199.0	genome a13 JAIFTH010000166.1:14330-15430
+Fse_set	proteome	POLE3	1	72.0	proteome
+Fse_set	proteome	CHRAC15	6	68.6	genome a13 JAIFTH010000284.1:24812-25090
+Fse_set	proteome	POLD1	1	1150.0	proteome
+Fse_set	proteome	POLA1	1	740.0	proteome
+Fse_set	proteome	MCM2	1	889.0	proteome
+Fse_set	proteome	PSF1	1	118.0	proteome
+Dfa_far	proteome	POLE1_Ncat	0	584.0	proteome
+Dfa_far	proteome	POLE1_Cnoncat	0	0.0	proteome
+Dfa_far	proteome	POLE1_CysBtail	0	0.0	proteome
+Dfa_far	proteome	POLE4	0	62.8	proteome
+Dfa_far	proteome	CTF18	0	80.1	proteome
+Dfa_far	proteome	DCC1	0	0.0	proteome
+Dfa_far	proteome	CTF8	0	0.0	proteome
+Dfa_far	proteome	POLE2	1	114.0	proteome
+Dfa_far	proteome	POLE3	1	52.0	proteome
+Dfa_far	proteome	CHRAC15	1	59.3	proteome
+Dfa_far	proteome	POLD1	1	1274.0	proteome
+Dfa_far	proteome	POLA1	1	826.0	proteome
+Dfa_far	proteome	MCM2	1	962.0	proteome
+Dfa_far	proteome	PSF1	1	155.0	proteome
+Dpt_pte	proteome	POLE1_Ncat	0	47.8	proteome
+Dpt_pte	proteome	POLE1_Cnoncat	0	0.0	proteome
+Dpt_pte	proteome	POLE1_CysBtail	0	0.0	proteome
+Dpt_pte	proteome	POLE4	0	62.8	proteome
+Dpt_pte	proteome	CTF18	0	83.2	proteome
+Dpt_pte	proteome	DCC1	0	0.0	proteome
+Dpt_pte	proteome	CTF8	0	0.0	proteome
+Dpt_pte	proteome	POLE2	1	103.0	proteome
+Dpt_pte	proteome	POLE3	1	55.8	proteome
+Dpt_pte	proteome	CHRAC15	1	59.7	proteome
+Dpt_pte	proteome	POLD1	1	1283.0	proteome
+Dpt_pte	proteome	POLA1	1	832.0	proteome
+Dpt_pte	proteome	MCM2	1	959.0	proteome
+Dpt_pte	proteome	PSF1	1	153.0	proteome
+Btr_tro	proteome	POLE1_Ncat	0	45.8	proteome
+Btr_tro	proteome	POLE1_Cnoncat	0	0.0	proteome
+Btr_tro	proteome	POLE1_CysBtail	0	0.0	proteome
+Btr_tro	proteome	POLE4	0	55.8	proteome
+Btr_tro	proteome	CTF18	0	42.0	proteome
+Btr_tro	proteome	DCC1	0	0.0	proteome
+Btr_tro	proteome	CTF8	0	0.0	proteome
+Btr_tro	proteome	POLE2	1	92.0	proteome
+Btr_tro	proteome	POLE3	1	57.0	proteome
+Btr_tro	proteome	CHRAC15	1	66.6	proteome
+Btr_tro	proteome	POLD1	1	1236.0	proteome
+Btr_tro	proteome	POLA1	1	857.0	proteome
+Btr_tro	proteome	MCM2	1	955.0	proteome
+Btr_tro	proteome	PSF1	1	145.0	proteome
+Ssc_sca	proteome	POLE1_Ncat	0	42.4	proteome
+Ssc_sca	proteome	POLE1_Cnoncat	0	0.0	proteome
+Ssc_sca	proteome	POLE1_CysBtail	0	0.0	proteome
+Ssc_sca	proteome	POLE4	0	60.5	proteome
+Ssc_sca	proteome	CTF18	0	85.1	proteome
+Ssc_sca	proteome	DCC1	0	0.0	proteome
+Ssc_sca	proteome	CTF8	0	0.0	proteome
+Ssc_sca	proteome	POLE2	1	104.0	proteome
+Ssc_sca	proteome	POLE3	1	48.1	proteome
+Ssc_sca	proteome	CHRAC15	1	64.7	proteome
+Ssc_sca	proteome	POLD1	1	1242.0	proteome
+Ssc_sca	proteome	POLA1	1	848.0	proteome
+Ssc_sca	proteome	MCM2	1	963.0	proteome
+Ssc_sca	proteome	PSF1	1	117.0	proteome
+Pov_ovi	proteome	POLE1_Ncat	0	0.0	proteome
+Pov_ovi	proteome	POLE1_Cnoncat	0	0.0	proteome
+Pov_ovi	proteome	POLE1_CysBtail	0	0.0	proteome
+Pov_ovi	proteome	POLE4	0	61.2	proteome
+Pov_ovi	proteome	CTF18	0	81.6	proteome
+Pov_ovi	proteome	DCC1	0	0.0	proteome
+Pov_ovi	proteome	CTF8	0	0.0	proteome
+Pov_ovi	proteome	POLE2	1	104.0	proteome
+Pov_ovi	proteome	POLE3	1	51.6	proteome
+Pov_ovi	proteome	CHRAC15	1	62.0	proteome
+Pov_ovi	proteome	POLD1	1	1280.0	proteome
+Pov_ovi	proteome	POLA1	1	824.0	proteome
+Pov_ovi	proteome	MCM2	1	964.0	proteome
+Pov_ovi	proteome	PSF1	1	154.0	proteome
+Tpu_put	proteome	POLE1_Ncat	0	43.1	proteome
+Tpu_put	proteome	POLE1_Cnoncat	0	0.0	proteome
+Tpu_put	proteome	POLE1_CysBtail	0	0.0	proteome
+Tpu_put	proteome	POLE4	0	58.2	proteome
+Tpu_put	proteome	CTF18	0	80.9	proteome
+Tpu_put	proteome	DCC1	0	0.0	proteome
+Tpu_put	proteome	CTF8	0	0.0	proteome
+Tpu_put	proteome	POLE2	1	72.4	proteome
+Tpu_put	proteome	POLE3	1	61.2	proteome
+Tpu_put	proteome	CHRAC15	1	53.9	proteome
+Tpu_put	proteome	POLD1	1	1176.0	proteome
+Tpu_put	proteome	POLA1	1	747.0	proteome
+Tpu_put	proteome	MCM2	1	957.0	proteome
+Tpu_put	proteome	PSF1	1	138.0	proteome
+Ema_may	proteome	POLE1_Ncat	0	0.0	proteome
+Ema_may	proteome	POLE1_Cnoncat	0	0.0	proteome
+Ema_may	proteome	POLE1_CysBtail	0	0.0	proteome
+Ema_may	proteome	POLE4	0	53.9	proteome
+Ema_may	proteome	CTF18	0	41.2	proteome
+Ema_may	proteome	DCC1	0	0.0	proteome
+Ema_may	proteome	CTF8	0	0.0	proteome
+Ema_may	proteome	POLE2	2	249.0	genome a13 MUJZ01000696.1:103-477
+Ema_may	proteome	POLE3	1	55.5	proteome
+Ema_may	proteome	CHRAC15	1	54.7	proteome
+Ema_may	proteome	POLD1	1	877.0	proteome
+Ema_may	proteome	POLA1	1	390.0	proteome
+Ema_may	proteome	MCM2	1	489.0	proteome
+Ema_may	proteome	PSF1	1	141.0	proteome
+Oni_nit	proteome	POLE1_Ncat	0	0.0	proteome
+Oni_nit	proteome	POLE1_Cnoncat	0	0.0	proteome
+Oni_nit	proteome	POLE1_CysBtail	0	0.0	proteome
+Oni_nit	proteome	POLE4	0	61.6	proteome
+Oni_nit	proteome	CTF18	0	79.0	proteome
+Oni_nit	proteome	DCC1	0	0.0	proteome
+Oni_nit	proteome	CTF8	0	0.0	proteome
+Oni_nit	proteome	POLE2	1	91.7	proteome
+Oni_nit	proteome	POLE3	1	92.4	proteome
+Oni_nit	proteome	CHRAC15	1	63.2	proteome
+Oni_nit	proteome	POLD1	1	1296.0	proteome
+Oni_nit	proteome	POLA1	1	942.0	proteome
+Oni_nit	proteome	MCM2	1	1030.0	proteome
+Oni_nit	proteome	PSF1	1	154.0	proteome
+Ono_nov	proteome	POLE1_Ncat	0	54.7	proteome
+Ono_nov	proteome	POLE1_Cnoncat	0	0.0	proteome
+Ono_nov	proteome	POLE1_CysBtail	0	0.0	proteome
+Ono_nov	proteome	POLE4	0	61.6	proteome
+Ono_nov	proteome	CTF18	0	43.9	proteome
+Ono_nov	proteome	DCC1	0	0.0	proteome
+Ono_nov	proteome	CTF8	0	0.0	proteome
+Ono_nov	proteome	POLE2	1	62.4	proteome
+Ono_nov	proteome	POLE3	1	100.0	proteome
+Ono_nov	proteome	CHRAC15	1	62.8	proteome
+Ono_nov	proteome	POLD1	1	1293.0	proteome
+Ono_nov	proteome	POLA1	1	1003.0	proteome
+Ono_nov	proteome	MCM2	1	831.0	proteome
+Ono_nov	proteome	PSF1	1	111.0	proteome
+Pju_jud	proteome	POLE1_Ncat	0	0.0	proteome
+Pju_jud	proteome	POLE1_Cnoncat	0	0.0	proteome
+Pju_jud	proteome	POLE1_CysBtail	0	0.0	proteome
+Pju_jud	proteome	POLE4	1	98.2	proteome
+Pju_jud	proteome	CTF18	0	97.4	proteome
+Pju_jud	proteome	DCC1	1	301.0	proteome
+Pju_jud	proteome	CTF8	1	115.0	proteome
+Pju_jud	proteome	POLE2	1	531.0	proteome
+Pju_jud	proteome	POLE3	1	142.0	proteome
+Pju_jud	proteome	CHRAC15	1	72.8	proteome
+Pju_jud	proteome	POLD1	1	1393.0	proteome
+Pju_jud	proteome	POLA1	1	1295.0	proteome
+Pju_jud	proteome	MCM2	1	278.0	proteome
+Pju_jud	proteome	PSF1	1	196.0	proteome
+Csc_pse	proteome	POLE1_Ncat	1	1224.0	proteome
+Csc_pse	proteome	POLE1_Cnoncat	0	0.0	proteome
+Csc_pse	proteome	POLE1_CysBtail	0	0.0	proteome
+Csc_pse	proteome	POLE4	0	40.8	proteome
+Csc_pse	proteome	CTF18	0	97.1	proteome
+Csc_pse	proteome	DCC1	1	264.0	proteome
+Csc_pse	proteome	CTF8	0	0.0	proteome
+Csc_pse	proteome	POLE2	1	472.0	proteome
+Csc_pse	proteome	POLE3	1	73.2	proteome
+Csc_pse	proteome	CHRAC15	0	41.2	proteome
+Csc_pse	proteome	POLD1	1	1349.0	proteome
+Csc_pse	proteome	POLA1	1	1154.0	proteome
+Csc_pse	proteome	MCM2	1	1043.0	proteome
+Csc_pse	proteome	PSF1	0	0.0	proteome
+Lru_rup	proteome	POLE1_Ncat	1	1735.0	proteome
+Lru_rup	proteome	POLE1_Cnoncat	1	729.0	proteome
+Lru_rup	proteome	POLE1_CysBtail	1	233.0	proteome
+Lru_rup	proteome	POLE4	1	99.4	proteome
+Lru_rup	proteome	CTF18	1	142.0	proteome
+Lru_rup	proteome	DCC1	1	308.0	proteome
+Lru_rup	proteome	CTF8	0	0.0	proteome
+Lru_rup	proteome	POLE2	1	467.0	proteome
+Lru_rup	proteome	POLE3	1	133.0	proteome
+Lru_rup	proteome	CHRAC15	1	75.1	proteome
+Lru_rup	proteome	POLD1	1	1326.0	proteome
+Lru_rup	proteome	POLA1	1	1163.0	proteome
+Lru_rup	proteome	MCM2	1	1157.0	proteome
+Lru_rup	proteome	PSF1	1	181.0	proteome
+Goc_occ	proteome	POLE1_Ncat	1	1578.0	proteome
+Goc_occ	proteome	POLE1_Cnoncat	1	588.0	proteome
+Goc_occ	proteome	POLE1_CysBtail	1	150.0	proteome
+Goc_occ	proteome	POLE4	1	85.1	proteome
+Goc_occ	proteome	CTF18	1	387.0	proteome
+Goc_occ	proteome	DCC1	1	199.0	proteome
+Goc_occ	proteome	CTF8	1	95.5	proteome
+Goc_occ	proteome	POLE2	1	450.0	proteome
+Goc_occ	proteome	POLE3	1	119.0	proteome
+Goc_occ	proteome	CHRAC15	1	61.6	proteome
+Goc_occ	proteome	POLD1	1	1332.0	proteome
+Goc_occ	proteome	POLA1	1	812.0	proteome
+Goc_occ	proteome	MCM2	1	1042.0	proteome
+Goc_occ	proteome	PSF1	1	179.0	proteome
+Vde_des	proteome	POLE1_Ncat	1	1591.0	proteome
+Vde_des	proteome	POLE1_Cnoncat	1	607.0	proteome
+Vde_des	proteome	POLE1_CysBtail	1	157.0	proteome
+Vde_des	proteome	POLE4	1	83.6	proteome
+Vde_des	proteome	CTF18	1	392.0	proteome
+Vde_des	proteome	DCC1	1	187.0	proteome
+Vde_des	proteome	CTF8	1	95.9	proteome
+Vde_des	proteome	POLE2	1	451.0	proteome
+Vde_des	proteome	POLE3	1	118.0	proteome
+Vde_des	proteome	CHRAC15	1	65.5	proteome
+Vde_des	proteome	POLD1	1	1320.0	proteome
+Vde_des	proteome	POLA1	1	786.0	proteome
+Vde_des	proteome	MCM2	1	1038.0	proteome
+Vde_des	proteome	PSF1	1	170.0	proteome
+Vja_jac	proteome	POLE1_Ncat	1	1591.0	proteome
+Vja_jac	proteome	POLE1_Cnoncat	1	607.0	proteome
+Vja_jac	proteome	POLE1_CysBtail	1	157.0	proteome
+Vja_jac	proteome	POLE4	1	83.6	proteome
+Vja_jac	proteome	CTF18	1	390.0	proteome
+Vja_jac	proteome	DCC1	1	186.0	proteome
+Vja_jac	proteome	CTF8	1	95.9	proteome
+Vja_jac	proteome	POLE2	1	451.0	proteome
+Vja_jac	proteome	POLE3	1	118.0	proteome
+Vja_jac	proteome	CHRAC15	1	65.5	proteome
+Vja_jac	proteome	POLD1	1	1322.0	proteome
+Vja_jac	proteome	POLA1	1	787.0	proteome
+Vja_jac	proteome	MCM2	1	1038.0	proteome
+Vja_jac	proteome	PSF1	1	170.0	proteome
+Isc_sca	proteome	POLE1_Ncat	1	1746.0	proteome
+Isc_sca	proteome	POLE1_Cnoncat	1	747.0	proteome
+Isc_sca	proteome	POLE1_CysBtail	1	243.0	proteome
+Isc_sca	proteome	POLE4	1	103.0	proteome
+Isc_sca	proteome	CTF18	1	520.0	proteome
+Isc_sca	proteome	DCC1	1	268.0	proteome
+Isc_sca	proteome	CTF8	1	87.0	proteome
+Isc_sca	proteome	POLE2	1	426.0	proteome
+Isc_sca	proteome	POLE3	1	132.0	proteome
+Isc_sca	proteome	CHRAC15	1	82.0	proteome
+Isc_sca	proteome	POLD1	1	1390.0	proteome
+Isc_sca	proteome	POLA1	1	1222.0	proteome
+Isc_sca	proteome	MCM2	1	1168.0	proteome
+Isc_sca	proteome	PSF1	1	189.0	proteome
+Otu_tur	proteome	POLE1_Ncat	1	1761.0	proteome
+Otu_tur	proteome	POLE1_Cnoncat	1	710.0	proteome
+Otu_tur	proteome	POLE1_CysBtail	1	223.0	proteome
+Otu_tur	proteome	POLE4	1	104.0	proteome
+Otu_tur	proteome	CTF18	1	517.0	proteome
+Otu_tur	proteome	DCC1	1	251.0	proteome
+Otu_tur	proteome	CTF8	1	105.0	proteome
+Otu_tur	proteome	POLE2	1	508.0	proteome
+Otu_tur	proteome	POLE3	0	63.5	proteome
+Otu_tur	proteome	CHRAC15	1	71.6	proteome
+Otu_tur	proteome	POLD1	1	1362.0	proteome
+Otu_tur	proteome	POLA1	1	1167.0	proteome
+Otu_tur	proteome	MCM2	1	1185.0	proteome
+Otu_tur	proteome	PSF1	1	197.0	proteome
+Rsa_san	proteome	POLE1_Ncat	1	1781.0	proteome
+Rsa_san	proteome	POLE1_Cnoncat	1	724.0	proteome
+Rsa_san	proteome	POLE1_CysBtail	1	254.0	proteome
+Rsa_san	proteome	POLE4	1	101.0	proteome
+Rsa_san	proteome	CTF18	1	503.0	proteome
+Rsa_san	proteome	DCC1	1	262.0	proteome
+Rsa_san	proteome	CTF8	1	102.0	proteome
+Rsa_san	proteome	POLE2	1	365.0	proteome
+Rsa_san	proteome	POLE3	1	135.0	proteome
+Rsa_san	proteome	CHRAC15	1	77.4	proteome
+Rsa_san	proteome	POLD1	1	1387.0	proteome
+Rsa_san	proteome	POLA1	1	1194.0	proteome
+Rsa_san	proteome	MCM2	1	1172.0	proteome
+Rsa_san	proteome	PSF1	1	179.0	proteome
+Pte_tep	proteome	POLE1_Ncat	1	1692.0	proteome
+Pte_tep	proteome	POLE1_Cnoncat	1	692.0	proteome
+Pte_tep	proteome	POLE1_CysBtail	1	215.0	proteome
+Pte_tep	proteome	POLE4	1	87.8	proteome
+Pte_tep	proteome	CTF18	1	503.0	proteome
+Pte_tep	proteome	DCC1	1	274.0	proteome
+Pte_tep	proteome	CTF8	1	78.2	proteome
+Pte_tep	proteome	POLE2	1	497.0	proteome
+Pte_tep	proteome	POLE3	1	106.0	proteome
+Pte_tep	proteome	CHRAC15	1	74.3	proteome
+Pte_tep	proteome	POLD1	1	1388.0	proteome
+Pte_tep	proteome	POLA1	1	1244.0	proteome
+Pte_tep	proteome	MCM2	1	1163.0	proteome
+Pte_tep	proteome	PSF1	1	194.0	proteome
+Abr_bru	proteome	POLE1_Ncat	1	1702.0	proteome
+Abr_bru	proteome	POLE1_Cnoncat	1	724.0	proteome
+Abr_bru	proteome	POLE1_CysBtail	1	214.0	proteome
+Abr_bru	proteome	POLE4	1	80.1	proteome
+Abr_bru	proteome	CTF18	1	501.0	proteome
+Abr_bru	proteome	DCC1	1	265.0	proteome
+Abr_bru	proteome	CTF8	0	0.0	proteome
+Abr_bru	proteome	POLE2	1	506.0	proteome
+Abr_bru	proteome	POLE3	1	106.0	proteome
+Abr_bru	proteome	CHRAC15	1	71.2	proteome
+Abr_bru	proteome	POLD1	1	1385.0	proteome
+Abr_bru	proteome	POLA1	1	1250.0	proteome
+Abr_bru	proteome	MCM2	1	1169.0	proteome
+Abr_bru	proteome	PSF1	1	199.0	proteome
+Sdu_dum	proteome	POLE1_Ncat	1	1706.0	proteome
+Sdu_dum	proteome	POLE1_Cnoncat	1	698.0	proteome
+Sdu_dum	proteome	POLE1_CysBtail	1	207.0	proteome
+Sdu_dum	proteome	POLE4	1	87.8	proteome
+Sdu_dum	proteome	CTF18	1	478.0	proteome
+Sdu_dum	proteome	DCC1	1	244.0	proteome
+Sdu_dum	proteome	CTF8	0	0.0	proteome
+Sdu_dum	proteome	POLE2	1	500.0	proteome
+Sdu_dum	proteome	POLE3	1	103.0	proteome
+Sdu_dum	proteome	CHRAC15	1	66.6	proteome
+Sdu_dum	proteome	POLD1	1	1387.0	proteome
+Sdu_dum	proteome	POLA1	1	1215.0	proteome
+Sdu_dum	proteome	MCM2	1	1185.0	proteome
+Sdu_dum	proteome	PSF1	1	191.0	proteome
+Csc_sco	proteome	POLE1_Ncat	1	1308.0	proteome
+Csc_sco	proteome	POLE1_Cnoncat	1	756.0	proteome
+Csc_sco	proteome	POLE1_CysBtail	1	231.0	proteome
+Csc_sco	proteome	POLE4	1	100.0	proteome
+Csc_sco	proteome	CTF18	1	489.0	proteome
+Csc_sco	proteome	DCC1	1	94.0	proteome
+Csc_sco	proteome	CTF8	1	120.0	proteome
+Csc_sco	proteome	POLE2	1	520.0	proteome
+Csc_sco	proteome	POLE3	1	147.0	proteome
+Csc_sco	proteome	CHRAC15	1	77.0	proteome
+Csc_sco	proteome	POLD1	1	1359.0	proteome
+Csc_sco	proteome	POLA1	1	1132.0	proteome
+Csc_sco	proteome	MCM2	1	1167.0	proteome
+Csc_sco	proteome	PSF1	1	151.0	proteome
+Ttr_tri	proteome	POLE1_Ncat	1	1805.0	proteome
+Ttr_tri	proteome	POLE1_Cnoncat	1	769.0	proteome
+Ttr_tri	proteome	POLE1_CysBtail	1	247.0	proteome
+Ttr_tri	proteome	POLE4	1	102.0	proteome
+Ttr_tri	proteome	CTF18	1	537.0	proteome
+Ttr_tri	proteome	DCC1	1	308.0	proteome
+Ttr_tri	proteome	CTF8	1	96.3	proteome
+Ttr_tri	proteome	POLE2	1	551.0	proteome
+Ttr_tri	proteome	POLE3	1	141.0	proteome
+Ttr_tri	proteome	CHRAC15	1	80.1	proteome
+Ttr_tri	proteome	POLD1	1	1396.0	proteome
+Ttr_tri	proteome	POLA1	1	1397.0	proteome
+Ttr_tri	proteome	MCM2	1	1185.0	proteome
+Ttr_tri	proteome	PSF1	1	202.0	proteome
+Ote_ten	genome	POLE1_Ncat	0	0.0	a13 none
+Ote_ten	genome	POLE1_Cnoncat	0	0.0	a13 none
+Ote_ten	genome	POLE1_CysBtail	0	0.0	a13 none
+Ote_ten	genome	POLE4	5	0.0	a13 none
+Ote_ten	genome	CTF18	0	0.0	a13 none
+Ote_ten	genome	DCC1	0	0.0	a13 none
+Ote_ten	genome	CTF8	0	0.0	a13 none
+Ote_ten	genome	POLE2	1	169.0	a13 JAGGCA010002468.1:97365-97991
+Ote_ten	genome	POLE3	1	53.1	a13 JAGGCA010005102.1:27699-27968
+Ote_ten	genome	CHRAC15	1	59.3	a13 JAGGCA010005144.1:40910-41041
+Ote_ten	genome	POLD1	1	1364.0	a13 JAGGCA010000497.1:34808-37810
+Ote_ten	genome	POLA1	1	1122.0	a13 JAGGCA010002873.1:29492-33568
+Ote_ten	genome	MCM2	1	1160.0	a13 JAGGCA010002873.1:16645-19125
+Ote_ten	genome	PSF1	1	130.0	a13 JAGGCA010000357.1:493-1329
+Ssp_end	genome	POLE1_Ncat	0	0.0	a13 none
+Ssp_end	genome	POLE1_Cnoncat	0	0.0	a13 none
+Ssp_end	genome	POLE1_CysBtail	0	0.0	a13 none
+Ssp_end	genome	POLE4	5	0.0	a13 none
+Ssp_end	genome	CTF18	0	0.0	a13 none
+Ssp_end	genome	DCC1	0	0.0	a13 none
+Ssp_end	genome	CTF8	0	0.0	a13 none
+Ssp_end	genome	POLE2	1	118.0	a13 JAGHQN010037171.1:902-1471
+Ssp_end	genome	POLE3	1	55.1	a13 JAGHQN010000552.1:1497-1742
+Ssp_end	genome	CHRAC15	5	0.0	a13 none
+Ssp_end	genome	POLD1	1	991.0	a13 JAGHQN010000708.1:65-2698
+Ssp_end	genome	POLA1	1	436.0	a13 JAGHQN010035776.1:6-1457
+Ssp_end	genome	MCM2	1	696.0	a13 JAGHQN010002330.1:4304-5866
+Ssp_end	genome	PSF1	0	0.0	a13 none
+Hru_ruf	genome	POLE1_Ncat	0	0.0	a13 none
+Hru_ruf	genome	POLE1_Cnoncat	0	0.0	a13 none
+Hru_ruf	genome	POLE1_CysBtail	0	0.0	a13 none
+Hru_ruf	genome	POLE4	5	0.0	a13 none
+Hru_ruf	genome	CTF18	0	0.0	a13 none
+Hru_ruf	genome	DCC1	0	0.0	a13 none
+Hru_ruf	genome	CTF8	0	0.0	a13 none
+Hru_ruf	genome	POLE2	1	180.0	a13 CGBOBD010000002.1:2252157-2253083
+Hru_ruf	genome	POLE3	1	126.0	a13 CGBOBD010000010.1:1215344-1215658
+Hru_ruf	genome	CHRAC15	1	60.1	a13 CGBOBD010000005.1:2415241-2415462
+Hru_ruf	genome	POLD1	1	1310.0	a13 CGBOBD010000016.1:1922968-1925730
+Hru_ruf	genome	POLA1	1	1120.0	a13 CGBOBD010000008.1:2598749-2602795
+Hru_ruf	genome	MCM2	1	1092.0	a13 CGBOBD010000001.1:16352069-16354456
+Hru_ruf	genome	PSF1	1	86.3	a13 CGBOBD010000002.1:1430672-1431133
+Npa_pal	genome	POLE1_Ncat	0	0.0	a13 none
+Npa_pal	genome	POLE1_Cnoncat	0	0.0	a13 none
+Npa_pal	genome	POLE1_CysBtail	0	0.0	a13 none
+Npa_pal	genome	POLE4	5	0.0	a13 none
+Npa_pal	genome	CTF18	0	0.0	a13 none
+Npa_pal	genome	DCC1	0	0.0	a13 none
+Npa_pal	genome	CTF8	0	0.0	a13 none
+Npa_pal	genome	POLE2	1	222.0	a13 CGBNXF010000004.1:5470292-5470960
+Npa_pal	genome	POLE3	1	118.0	a13 CGBNXF010000002.1:15369490-15369954
+Npa_pal	genome	CHRAC15	1	114.0	a13 CGBNXF010000016.1:962659-963096
+Npa_pal	genome	POLD1	1	1369.0	a13 CGBNXF010000001.1:7079482-7082211
+Npa_pal	genome	POLA1	1	1108.0	a13 CGBNXF010000022.1:2223030-2227265
+Npa_pal	genome	MCM2	1	1058.0	a13 CGBNXF010000013.1:6007390-6009696
+Npa_pal	genome	PSF1	1	79.3	a13 CGBNXF010000004.1:6169435-6169680
+Alo_lon	genome	POLE1_Ncat	0	0.0	a13 none
+Alo_lon	genome	POLE1_Cnoncat	0	0.0	a13 none
+Alo_lon	genome	POLE1_CysBtail	0	0.0	a13 none
+Alo_lon	genome	POLE4	5	0.0	a13 none
+Alo_lon	genome	CTF18	0	0.0	a13 none
+Alo_lon	genome	DCC1	0	0.0	a13 none
+Alo_lon	genome	CTF8	0	0.0	a13 none
+Alo_lon	genome	POLE2	1	266.0	a13 JAEMBT020000005.1:5492637-5493260
+Alo_lon	genome	POLE3	1	73.9	a13 JAEMBT020000003.1:4068011-4068286
+Alo_lon	genome	CHRAC15	1	114.0	a13 JAEMBT020000001.1:665415-665789
+Alo_lon	genome	POLD1	1	1400.0	a13 JAEMBT020000006.1:5488786-5491713
+Alo_lon	genome	POLA1	1	1125.0	a13 JAEMBT020000004.1:11610771-11615339
+Alo_lon	genome	MCM2	1	1115.0	a13 JAEMBT020000008.1:15965128-15967440
+Alo_lon	genome	PSF1	1	75.1	a13 JAEMBT020000005.1:4763665-4763874
+Hde_des	genome	POLE1_Ncat	0	0.0	a13 none
+Hde_des	genome	POLE1_Cnoncat	0	0.0	a13 none
+Hde_des	genome	POLE1_CysBtail	0	0.0	a13 none
+Hde_des	genome	POLE4	5	0.0	a13 none
+Hde_des	genome	CTF18	0	0.0	a13 none
+Hde_des	genome	DCC1	0	0.0	a13 none
+Hde_des	genome	CTF8	0	0.0	a13 none
+Hde_des	genome	POLE2	0	0.0	a13 none
+Hde_des	genome	POLE3	5	0.0	a13 none
+Hde_des	genome	CHRAC15	5	0.0	a13 none
+Hde_des	genome	POLD1	1	1195.0	a13 CM197922.1:772203-774635
+Hde_des	genome	POLA1	1	999.0	a13 CM197915.1:5276702-5281144
+Hde_des	genome	MCM2	1	1141.0	a13 CM197918.1:5065995-5068553
+Hde_des	genome	PSF1	1	77.0	a13 CM197916.1:2650381-2650641
+Aly_lyc	genome	POLE1_Ncat	0	0.0	a13 none
+Aly_lyc	genome	POLE1_Cnoncat	0	0.0	a13 none
+Aly_lyc	genome	POLE1_CysBtail	0	0.0	a13 none
+Aly_lyc	genome	POLE4	5	0.0	a13 none
+Aly_lyc	genome	CTF18	0	0.0	a13 none
+Aly_lyc	genome	DCC1	0	0.0	a13 none
+Aly_lyc	genome	CTF8	0	0.0	a13 none
+Aly_lyc	genome	POLE2	1	203.0	a13 WNKI01000004.1:2710380-2711513
+Aly_lyc	genome	POLE3	1	84.7	a13 WNKI01000003.1:476997-477260
+Aly_lyc	genome	CHRAC15	1	63.2	a13 WNKI01000003.1:1747669-1747959
+Aly_lyc	genome	POLD1	1	1310.0	a13 WNKI01000002.1:2394493-2397594
+Aly_lyc	genome	POLA1	1	768.0	a13 WNKI01000005.1:770707-774195
+Aly_lyc	genome	MCM2	1	999.0	a13 WNKI01000001.1:9917866-9920394
+Aly_lyc	genome	PSF1	1	133.0	a13 WNKI01000001.1:10660505-10661224
+Fpe_per	genome	POLE1_Ncat	0	0.0	a13 none
+Fpe_per	genome	POLE1_Cnoncat	0	0.0	a13 none
+Fpe_per	genome	POLE1_CysBtail	0	0.0	a13 none
+Fpe_per	genome	POLE4	5	0.0	a13 none
+Fpe_per	genome	CTF18	0	0.0	a13 none
+Fpe_per	genome	DCC1	0	0.0	a13 none
+Fpe_per	genome	CTF8	0	0.0	a13 none
+Fpe_per	genome	POLE2	2	87.4	a13 JCAOEQ010000002.1:5306015-5306329
+Fpe_per	genome	POLE3	1	119.0	a13 JCAOEQ010000001.1:5258832-5259134
+Fpe_per	genome	CHRAC15	1	65.5	a13 JCAOEQ010000001.1:3603938-3604252
+Fpe_per	genome	POLD1	1	1332.0	a13 JCAOEQ010000002.1:7144807-7147962
+Fpe_per	genome	POLA1	1	791.0	a13 JCAOEQ010000001.1:6676059-6679340
+Fpe_per	genome	MCM2	1	976.0	a13 JCAOEQ010000002.1:2129044-2131632
+Fpe_per	genome	PSF1	1	157.0	a13 JCAOEQ010000001.1:2453094-2453819
+Pla_lat	genome	POLE1_Ncat	0	0.0	a13 none
+Pla_lat	genome	POLE1_Cnoncat	0	0.0	a13 none
+Pla_lat	genome	POLE1_CysBtail	0	0.0	a13 none
+Pla_lat	genome	POLE4	5	0.0	a13 none
+Pla_lat	genome	CTF18	0	0.0	a13 none
+Pla_lat	genome	DCC1	0	0.0	a13 none
+Pla_lat	genome	CTF8	0	0.0	a13 none
+Pla_lat	genome	POLE2	1	120.0	a13 JARXLB010000001.1:8516970-8517446
+Pla_lat	genome	POLE3	5	0.0	a13 none
+Pla_lat	genome	CHRAC15	5	0.0	a13 none
+Pla_lat	genome	POLD1	1	1410.0	a13 JARXLB010000001.1:29634299-29637409
+Pla_lat	genome	POLA1	1	714.0	a13 JARXLB010000002.1:8476121-8478475
+Pla_lat	genome	MCM2	1	1093.0	a13 JARXLB010000002.1:13163711-13165900
+Pla_lat	genome	PSF1	1	77.4	a13 JARXLB010000002.1:2006431-2006640
+Bdell_Nli	logan	POLE1_Ncat	3	0.0	Logan SRR3932788
+Bdell_Nli	logan	POLE1_Cnoncat	3	0.0	Logan SRR3932788
+Bdell_Nli	logan	POLE1_CysBtail	3	0.0	Logan SRR3932788
+Bdell_Nli	logan	POLE4	3	0.0	Logan SRR3932788
+Bdell_Nli	logan	CTF18	3	40.8	Logan SRR3932788
+Bdell_Nli	logan	DCC1	3	0.0	Logan SRR3932788
+Bdell_Nli	logan	CTF8	3	0.0	Logan SRR3932788
+Bdell_Nli	logan	POLE2	3	0.0	Logan SRR3932788
+Bdell_Nli	logan	POLE3	3	0.0	Logan SRR3932788
+Bdell_Nli	logan	CHRAC15	1	55.8	Logan SRR3932788
+Bdell_Nli	logan	POLD1	1	104.0	Logan SRR3932788
+Bdell_Nli	logan	POLA1	7	67.0	Logan SRR3932788
+Bdell_Nli	logan	MCM2	1	139.0	Logan SRR3932788
+Bdell_Nli	logan	PSF1	7	40.8	Logan SRR3932788
+Demo_Dfo	logan	POLE1_Ncat	0	0.0	Logan SRR8351662
+Demo_Dfo	logan	POLE1_Cnoncat	0	0.0	Logan SRR8351662
+Demo_Dfo	logan	POLE1_CysBtail	0	0.0	Logan SRR8351662
+Demo_Dfo	logan	POLE4	0	0.0	Logan SRR8351662
+Demo_Dfo	logan	CTF18	0	45.4	Logan SRR8351662
+Demo_Dfo	logan	DCC1	0	0.0	Logan SRR8351662
+Demo_Dfo	logan	CTF8	0	0.0	Logan SRR8351662
+Demo_Dfo	logan	POLE2	1	92.8	Logan SRR8351662
+Demo_Dfo	logan	POLE3	0	0.0	Logan SRR8351662
+Demo_Dfo	logan	CHRAC15	0	0.0	Logan SRR8351662
+Demo_Dfo	logan	POLD1	1	1459.0	Logan SRR8351662
+Demo_Dfo	logan	POLA1	1	681.0	Logan SRR8351662
+Demo_Dfo	logan	MCM2	1	1058.0	Logan SRR8351662
+Demo_Dfo	logan	PSF1	1	136.0	Logan SRR8351662
+Demo_Dbr	logan	POLE1_Ncat	0	0.0	Logan SRR8351661
+Demo_Dbr	logan	POLE1_Cnoncat	0	0.0	Logan SRR8351661
+Demo_Dbr	logan	POLE1_CysBtail	0	0.0	Logan SRR8351661
+Demo_Dbr	logan	POLE4	0	0.0	Logan SRR8351661
+Demo_Dbr	logan	CTF18	0	47.4	Logan SRR8351661
+Demo_Dbr	logan	DCC1	0	0.0	Logan SRR8351661
+Demo_Dbr	logan	CTF8	0	0.0	Logan SRR8351661
+Demo_Dbr	logan	POLE2	0	0.0	Logan SRR8351661
+Demo_Dbr	logan	POLE3	0	0.0	Logan SRR8351661
+Demo_Dbr	logan	CHRAC15	0	0.0	Logan SRR8351661
+Demo_Dbr	logan	POLD1	1	1454.0	Logan SRR8351661
+Demo_Dbr	logan	POLA1	1	976.0	Logan SRR8351661
+Demo_Dbr	logan	MCM2	1	691.0	Logan SRR8351661
+Demo_Dbr	logan	PSF1	1	135.0	Logan SRR8351661
+Demo_Dca	logan	POLE1_Ncat	0	49.7	Logan SRR11695916
+Demo_Dca	logan	POLE1_Cnoncat	0	0.0	Logan SRR11695916
+Demo_Dca	logan	POLE1_CysBtail	0	0.0	Logan SRR11695916
+Demo_Dca	logan	POLE4	0	0.0	Logan SRR11695916
+Demo_Dca	logan	CTF18	0	45.4	Logan SRR11695916
+Demo_Dca	logan	DCC1	0	0.0	Logan SRR11695916
+Demo_Dca	logan	CTF8	0	0.0	Logan SRR11695916
+Demo_Dca	logan	POLE2	0	0.0	Logan SRR11695916
+Demo_Dca	logan	POLE3	0	0.0	Logan SRR11695916
+Demo_Dca	logan	CHRAC15	0	0.0	Logan SRR11695916
+Demo_Dca	logan	POLD1	1	1470.0	Logan SRR11695916
+Demo_Dca	logan	POLA1	1	657.0	Logan SRR11695916
+Demo_Dca	logan	MCM2	1	1145.0	Logan SRR11695916
+Demo_Dca	logan	PSF1	1	179.0	Logan SRR11695916
+Enar_Hru	logan	POLE1_Ncat	0	0.0	Logan SRR4039020
+Enar_Hru	logan	POLE1_Cnoncat	0	0.0	Logan SRR4039020
+Enar_Hru	logan	POLE1_CysBtail	0	0.0	Logan SRR4039020
+Enar_Hru	logan	POLE4	0	0.0	Logan SRR4039020
+Enar_Hru	logan	CTF18	0	46.6	Logan SRR4039020
+Enar_Hru	logan	DCC1	0	0.0	Logan SRR4039020
+Enar_Hru	logan	CTF8	0	0.0	Logan SRR4039020
+Enar_Hru	logan	POLE2	1	152.0	Logan SRR4039020
+Enar_Hru	logan	POLE3	1	103.0	Logan SRR4039020
+Enar_Hru	logan	CHRAC15	1	100.0	Logan SRR4039020
+Enar_Hru	logan	POLD1	1	899.0	Logan SRR4039020
+Enar_Hru	logan	POLA1	1	531.0	Logan SRR4039020
+Enar_Hru	logan	MCM2	1	933.0	Logan SRR4039020
+Enar_Hru	logan	PSF1	1	191.0	Logan SRR4039020
+Enar_Mpu	logan	POLE1_Ncat	4	97.8	Logan SRR22812176
+Enar_Mpu	logan	POLE1_Cnoncat	0	0.0	Logan SRR22812176
+Enar_Mpu	logan	POLE1_CysBtail	0	0.0	Logan SRR22812176
+Enar_Mpu	logan	POLE4	0	0.0	Logan SRR22812176
+Enar_Mpu	logan	CTF18	0	48.5	Logan SRR22812176
+Enar_Mpu	logan	DCC1	0	0.0	Logan SRR22812176
+Enar_Mpu	logan	CTF8	0	0.0	Logan SRR22812176
+Enar_Mpu	logan	POLE2	1	78.2	Logan SRR22812176
+Enar_Mpu	logan	POLE3	1	102.0	Logan SRR22812176
+Enar_Mpu	logan	CHRAC15	1	64.3	Logan SRR22812176
+Enar_Mpu	logan	POLD1	1	984.0	Logan SRR22812176
+Enar_Mpu	logan	POLA1	1	1031.0	Logan SRR22812176
+Enar_Mpu	logan	MCM2	1	1064.0	Logan SRR22812176
+Enar_Mpu	logan	PSF1	1	105.0	Logan SRR22812176
+Enar_Emi	logan	POLE1_Ncat	0	0.0	Logan SRR22812157
+Enar_Emi	logan	POLE1_Cnoncat	0	0.0	Logan SRR22812157
+Enar_Emi	logan	POLE1_CysBtail	0	0.0	Logan SRR22812157
+Enar_Emi	logan	POLE4	0	0.0	Logan SRR22812157
+Enar_Emi	logan	CTF18	0	44.3	Logan SRR22812157
+Enar_Emi	logan	DCC1	0	0.0	Logan SRR22812157
+Enar_Emi	logan	CTF8	0	0.0	Logan SRR22812157
+Enar_Emi	logan	POLE2	0	0.0	Logan SRR22812157
+Enar_Emi	logan	POLE3	1	45.1	Logan SRR22812157
+Enar_Emi	logan	CHRAC15	1	45.4	Logan SRR22812157
+Enar_Emi	logan	POLD1	1	639.0	Logan SRR22812157
+Enar_Emi	logan	POLA1	1	234.0	Logan SRR22812157
+Enar_Emi	logan	MCM2	1	1044.0	Logan SRR22812157
+Enar_Emi	logan	PSF1	1	90.1	Logan SRR22812157
+Soli_Gsu	logan	POLE1_Ncat	1	247.0	Logan SRR22177533
+Soli_Gsu	logan	POLE1_Cnoncat	1	90.1	Logan SRR22177533
+Soli_Gsu	logan	POLE1_CysBtail	1	238.0	Logan SRR22177533
+Soli_Gsu	logan	POLE4	1	213.0	Logan SRR22177533
+Soli_Gsu	logan	CTF18	1	254.0	Logan SRR22177533
+Soli_Gsu	logan	DCC1	1	263.0	Logan SRR22177533
+Soli_Gsu	logan	CTF8	1	216.0	Logan SRR22177533
+Soli_Gsu	logan	POLE2	1	386.0	Logan SRR22177533
+Soli_Gsu	logan	POLE3	1	216.0	Logan SRR22177533
+Soli_Gsu	logan	CHRAC15	1	203.0	Logan SRR22177533
+Soli_Gsu	logan	POLD1	1	493.0	Logan SRR22177533
+Soli_Gsu	logan	POLA1	1	478.0	Logan SRR22177533
+Soli_Gsu	logan	MCM2	1	463.0	Logan SRR22177533
+Soli_Gsu	logan	PSF1	1	187.0	Logan SRR22177533
+Soli_Ere	logan	POLE1_Ncat	1	132.0	Logan SRR1146672
+Soli_Ere	logan	POLE1_Cnoncat	1	58.9	Logan SRR1146672
+Soli_Ere	logan	POLE1_CysBtail	0	45.8	Logan SRR1146672
+Soli_Ere	logan	POLE4	1	140.0	Logan SRR1146672
+Soli_Ere	logan	CTF18	1	105.0	Logan SRR1146672
+Soli_Ere	logan	DCC1	1	86.3	Logan SRR1146672
+Soli_Ere	logan	CTF8	1	102.0	Logan SRR1146672
+Soli_Ere	logan	POLE2	0	0.0	Logan SRR1146672
+Soli_Ere	logan	POLE3	1	153.0	Logan SRR1146672
+Soli_Ere	logan	CHRAC15	1	134.0	Logan SRR1146672
+Soli_Ere	logan	POLD1	1	786.0	Logan SRR1146672
+Soli_Ere	logan	POLA1	1	254.0	Logan SRR1146672
+Soli_Ere	logan	MCM2	1	300.0	Logan SRR1146672
+Soli_Ere	logan	PSF1	1	251.0	Logan SRR1146672
+Soli_Sol	logan	POLE1_Ncat	1	129.0	Logan SRR9332019
+Soli_Sol	logan	POLE1_Cnoncat	1	154.0	Logan SRR9332019
+Soli_Sol	logan	POLE1_CysBtail	1	134.0	Logan SRR9332019
+Soli_Sol	logan	POLE4	1	133.0	Logan SRR9332019
+Soli_Sol	logan	CTF18	1	105.0	Logan SRR9332019
+Soli_Sol	logan	DCC1	1	116.0	Logan SRR9332019
+Soli_Sol	logan	CTF8	1	79.7	Logan SRR9332019
+Soli_Sol	logan	POLE2	1	522.0	Logan SRR9332019
+Soli_Sol	logan	POLE3	1	171.0	Logan SRR9332019
+Soli_Sol	logan	CHRAC15	1	143.0	Logan SRR9332019
+Soli_Sol	logan	POLD1	1	424.0	Logan SRR9332019
+Soli_Sol	logan	POLA1	1	182.0	Logan SRR9332019
+Soli_Sol	logan	MCM2	1	261.0	Logan SRR9332019
+Soli_Sol	logan	PSF1	1	270.0	Logan SRR9332019
+Rici_SRR1145743	logan	POLE1_Ncat	1	323.0	Logan SRR1145743
+Rici_SRR1145743	logan	POLE1_Cnoncat	1	270.0	Logan SRR1145743
+Rici_SRR1145743	logan	POLE1_CysBtail	1	105.0	Logan SRR1145743
+Rici_SRR1145743	logan	POLE4	1	124.0	Logan SRR1145743
+Rici_SRR1145743	logan	CTF18	1	389.0	Logan SRR1145743
+Rici_SRR1145743	logan	DCC1	1	326.0	Logan SRR1145743
+Rici_SRR1145743	logan	CTF8	1	108.0	Logan SRR1145743
+Rici_SRR1145743	logan	POLE2	1	550.0	Logan SRR1145743
+Rici_SRR1145743	logan	POLE3	1	145.0	Logan SRR1145743
+Rici_SRR1145743	logan	CHRAC15	1	107.0	Logan SRR1145743
+Rici_SRR1145743	logan	POLD1	1	1684.0	Logan SRR1145743
+Rici_SRR1145743	logan	POLA1	1	1536.0	Logan SRR1145743
+Rici_SRR1145743	logan	MCM2	1	1407.0	Logan SRR1145743
+Rici_SRR1145743	logan	PSF1	1	231.0	Logan SRR1145743
+Rici_SRR13590368	logan	POLE1_Ncat	1	320.0	Logan SRR13590368
+Rici_SRR13590368	logan	POLE1_Cnoncat	1	80.9	Logan SRR13590368
+Rici_SRR13590368	logan	POLE1_CysBtail	1	123.0	Logan SRR13590368
+Rici_SRR13590368	logan	POLE4	1	107.0	Logan SRR13590368
+Rici_SRR13590368	logan	CTF18	1	79.7	Logan SRR13590368
+Rici_SRR13590368	logan	DCC1	1	122.0	Logan SRR13590368
+Rici_SRR13590368	logan	CTF8	0	0.0	Logan SRR13590368
+Rici_SRR13590368	logan	POLE2	0	0.0	Logan SRR13590368
+Rici_SRR13590368	logan	POLE3	0	0.0	Logan SRR13590368
+Rici_SRR13590368	logan	CHRAC15	0	0.0	Logan SRR13590368
+Rici_SRR13590368	logan	POLD1	1	170.0	Logan SRR13590368
+Rici_SRR13590368	logan	POLA1	1	152.0	Logan SRR13590368
+Rici_SRR13590368	logan	MCM2	1	127.0	Logan SRR13590368
+Rici_SRR13590368	logan	PSF1	0	0.0	Logan SRR13590368
+Palp_SRR18036350	logan	POLE1_Ncat	3	0.0	Logan SRR18036350
+Palp_SRR18036350	logan	POLE1_Cnoncat	3	0.0	Logan SRR18036350
+Palp_SRR18036350	logan	POLE1_CysBtail	3	0.0	Logan SRR18036350
+Palp_SRR18036350	logan	POLE4	1	122.0	Logan SRR18036350
+Palp_SRR18036350	logan	CTF18	3	0.0	Logan SRR18036350
+Palp_SRR18036350	logan	DCC1	3	0.0	Logan SRR18036350
+Palp_SRR18036350	logan	CTF8	3	0.0	Logan SRR18036350
+Palp_SRR18036350	logan	POLE2	3	0.0	Logan SRR18036350
+Palp_SRR18036350	logan	POLE3	3	0.0	Logan SRR18036350
+Palp_SRR18036350	logan	CHRAC15	3	0.0	Logan SRR18036350
+Palp_SRR18036350	logan	POLD1	7	94.4	Logan SRR18036350
+Palp_SRR18036350	logan	POLA1	0	0.0	Logan SRR18036350
+Palp_SRR18036350	logan	MCM2	0	0.0	Logan SRR18036350
+Palp_SRR18036350	logan	PSF1	0	0.0	Logan SRR18036350

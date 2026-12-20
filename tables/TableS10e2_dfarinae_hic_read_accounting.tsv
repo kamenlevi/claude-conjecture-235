@@ -1,0 +1,2 @@
+reads_mate1	reads_mate2	mapq20_mate1	mapq20_mate2	frac_mate1_mapq20	pairs_both_mapq20	unplaced_ends_observed	wgs_unplaced_read_share	unplaced_ends_expected_from_wgs
+2194166	2194166	11604	11633	0.005288569780043989	9279	0	0.011118849087645826	206.34360136853124

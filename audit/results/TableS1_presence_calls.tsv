@@ -1,0 +1,53 @@
+row	short_id	clade	group	source	pipeline	POLE1_Ncat	POLE1_Cnoncat	POLE1_CysBtail	POLE4	CTF18	DCC1	CTF8	POLE2	POLE3	CHRAC15	POLD1	POLA1	MCM2	PSF1	run
+Tetranychus urticae	Tur_urt	Trombidiformes_Prostigmata	Acariformes	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	0	0	0	0	0	0	0	0	0	0	1	1	1	1	
+Panonychus citri	Pcr_cit	Trombidiformes_Prostigmata	Acariformes	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	0	0	0	0	0	0	0	0	0	0	1	1	1	1	
+Tetranychus evansi	Tev_eva	Trombidiformes_Prostigmata	Acariformes	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	0	0	0	0	0	0	0	0	0	0	1	1	1	1	
+Brevipalpus obovatus	Bob_obo	Trombidiformes_Prostigmata	Acariformes	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	0	0	0	0	0	0	0	0	0	0	1	1	1	1	
+Dinothrombium tinctorium	Dti_tin	Trombidiformes_Parasitengona	Acariformes	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	0	0	0	0	0	0	0	1	1	1	1	1	1	1	
+Leptotrombidium deliense	Lde_del	Trombidiformes_Parasitengona	Acariformes	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	0	0	0	0	0	0	0	6	1	1	1	1	1	1	
+Fragariocoptes setiger	Fse_set	Trombidiformes_Eriophyoidea	Acariformes	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	0	0	0	0	0	0	0	6	1	6	1	1	1	1	
+Dermatophagoides farinae	Dfa_far	Sarcoptiformes_Astigmata	Acariformes	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	0	0	0	0	0	0	0	1	1	1	1	1	1	1	
+Dermatophagoides pteronyssinus	Dpt_pte	Sarcoptiformes_Astigmata	Acariformes	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	0	0	0	0	0	0	0	1	1	1	1	1	1	1	
+Blomia tropicalis	Btr_tro	Sarcoptiformes_Astigmata	Acariformes	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	0	0	0	0	0	0	0	1	1	1	1	1	1	1	
+Sarcoptes scabiei	Ssc_sca	Sarcoptiformes_Astigmata	Acariformes	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	0	0	0	0	0	0	0	1	1	1	1	1	1	1	
+Psoroptes ovis	Pov_ovi	Sarcoptiformes_Astigmata	Acariformes	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	0	0	0	0	0	0	0	1	1	1	1	1	1	1	
+Tyrophagus putrescentiae	Tpu_put	Sarcoptiformes_Astigmata	Acariformes	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	0	0	0	0	0	0	0	1	1	1	1	1	1	1	
+Euroglyphus maynei	Ema_may	Sarcoptiformes_Astigmata	Acariformes	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	0	0	0	0	0	0	0	2	1	1	1	1	1	1	
+Oppia nitens	Oni_nit	Sarcoptiformes_Oribatida	Acariformes	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	0	0	0	0	0	0	0	1	1	1	1	1	1	1	
+Oppiella nova	Ono_nov	Sarcoptiformes_Oribatida	Acariformes	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	0	0	0	0	0	0	0	1	1	1	1	1	1	1	
+Paragaleodes judaicus	Pju_jud	Solifugae	Control_Chelicerate	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	0	0	0	1	0	1	1	1	1	1	1	1	1	1	
+Cordylochernes scorpioides	Csc_pse	Pseudoscorpiones	Control_Chelicerate	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	1	0	0	0	0	1	0	1	1	0	1	1	1	0	
+Leiobunum rupestre	Lru_rup	Opiliones	Control_Chelicerate	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	1	1	1	1	1	1	0	1	1	1	1	1	1	1	
+Galendromus occidentalis	Goc_occ	Parasitiformes_Mesostigmata	Control_Chelicerate	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	1	1	1	1	1	1	1	1	1	1	1	1	1	1	
+Varroa destructor	Vde_des	Parasitiformes_Mesostigmata	Control_Chelicerate	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	1	1	1	1	1	1	1	1	1	1	1	1	1	1	
+Varroa jacobsoni	Vja_jac	Parasitiformes_Mesostigmata	Control_Chelicerate	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	1	1	1	1	1	1	1	1	1	1	1	1	1	1	
+Ixodes scapularis	Isc_sca	Parasitiformes_Ixodida	Control_Chelicerate	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	1	1	1	1	1	1	1	1	1	1	1	1	1	1	
+Ornithodoros turicata	Otu_tur	Parasitiformes_Ixodida	Control_Chelicerate	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	1	1	1	1	1	1	1	1	0	1	1	1	1	1	
+Rhipicephalus sanguineus	Rsa_san	Parasitiformes_Ixodida	Control_Chelicerate	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	1	1	1	1	1	1	1	1	1	1	1	1	1	1	
+Parasteatoda tepidariorum	Pte_tep	Araneae	Control_Chelicerate	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	1	1	1	1	1	1	1	1	1	1	1	1	1	1	
+Argiope bruennichi	Abr_bru	Araneae	Control_Chelicerate	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	1	1	1	1	1	1	0	1	1	1	1	1	1	1	
+Stegodyphus dumicola	Sdu_dum	Araneae	Control_Chelicerate	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	1	1	1	1	1	1	0	1	1	1	1	1	1	1	
+Centruroides sculpturatus	Csc_sco	Scorpiones	Control_Chelicerate	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	1	1	1	1	1	1	1	1	1	1	1	1	1	1	
+Tachypleus tridentatus	Ttr_tri	Xiphosura	Control_Chelicerate	proteome	proteome: reciprocal best hits + profile assignment (scripts/04, a01); genome rescue: a13	1	1	1	1	1	1	1	1	1	1	1	1	1	1	
+Osperalycus tenerphagus	Ote_ten	Endeostigmata	Acariformes	genome	genome: tblastn + re-assignment with paralog decoys (a13)	0	0	0	5	0	0	0	1	1	1	1	1	1	1	
+Speleorchestes sp. AD1671	Ssp_end	Endeostigmata	Acariformes	genome	genome: tblastn + re-assignment with paralog decoys (a13)	0	0	0	5	0	0	0	1	1	5	1	1	1	0	
+Hypochthonius rufulus	Hru_ruf	Sarcoptiformes_Enarthronota	Acariformes	genome	genome: tblastn + re-assignment with paralog decoys (a13)	0	0	0	5	0	0	0	1	1	1	1	1	1	1	
+Nothrus palustris	Npa_pal	Sarcoptiformes_Desmonomata	Acariformes	genome	genome: tblastn + re-assignment with paralog decoys (a13)	0	0	0	5	0	0	0	1	1	1	1	1	1	1	
+Archegozetes longisetosus	Alo_lon	Sarcoptiformes_Desmonomata	Acariformes	genome	genome: tblastn + re-assignment with paralog decoys (a13)	0	0	0	5	0	0	0	1	1	1	1	1	1	1	
+Halotydeus destructor	Hde_des	Trombidiformes_Eupodoidea	Acariformes	genome	genome: tblastn + re-assignment with paralog decoys (a13)	0	0	0	5	0	0	0	0	5	5	1	1	1	1	
+Aculops lycopersici	Aly_lyc	Trombidiformes_Eriophyoidea	Acariformes	genome	genome: tblastn + re-assignment with paralog decoys (a13)	0	0	0	5	0	0	0	1	1	1	1	1	1	1	
+Floracarus perrepae	Fpe_per	Trombidiformes_Eriophyoidea	Acariformes	genome	genome: tblastn + re-assignment with paralog decoys (a13)	0	0	0	5	0	0	0	2	1	1	1	1	1	1	
+Polyphagotarsonemus latus	Pla_lat	Trombidiformes_Heterostigmata	Acariformes	genome	genome: tblastn + re-assignment with paralog decoys (a13)	0	0	0	5	0	0	0	1	5	5	1	1	1	1	
+Neomolgus littoralis (WGS, Logan)	Bdell_Nli	Acariformes_Bdellidae	Acariformes	logan	Logan contigs: DIAMOND, human/DERPC filters, completeness gate, depth rule (scripts/09, a04)	3	3	3	3	3	3	3	3	3	1	1	7	1	7	SRR3932788
+Demodex folliculorum (RNA, Logan)	Demo_Dfo	Acariformes_Demodicidae	Acariformes	logan	Logan contigs: DIAMOND, human/DERPC filters, completeness gate, depth rule (scripts/09, a04)	0	0	0	0	0	0	0	1	0	0	1	1	1	1	SRR8351662
+Demodex brevis (RNA, Logan)	Demo_Dbr	Acariformes_Demodicidae	Acariformes	logan	Logan contigs: DIAMOND, human/DERPC filters, completeness gate, depth rule (scripts/09, a04)	0	0	0	0	0	0	0	0	0	0	1	1	1	1	SRR8351661
+Demodex canis (RNA, Logan)	Demo_Dca	Acariformes_Demodicidae	Acariformes	logan	Logan contigs: DIAMOND, human/DERPC filters, completeness gate, depth rule (scripts/09, a04)	0	0	0	0	0	0	0	0	0	0	1	1	1	1	SRR11695916
+Hypochthonius rufulus (RNA, Logan)	Enar_Hru	Acariformes_Enarthronota	Acariformes	logan	Logan contigs: DIAMOND, human/DERPC filters, completeness gate, depth rule (scripts/09, a04)	0	0	0	0	0	0	0	1	1	1	1	1	1	1	SRR4039020
+Mesoplophora pulchra (WGS, Logan)	Enar_Mpu	Acariformes_Enarthronota	Acariformes	logan	Logan contigs: DIAMOND, human/DERPC filters, completeness gate, depth rule (scripts/09, a04)	4	0	0	0	0	0	0	1	1	1	1	1	1	1	SRR22812176
+Eniochthonius minutissimus (WGS, Logan)	Enar_Emi	Acariformes_Enarthronota	Acariformes	logan	Logan contigs: DIAMOND, human/DERPC filters, completeness gate, depth rule (scripts/09, a04)	0	0	0	0	0	0	0	0	1	1	1	1	1	1	SRR22812157
+Galeodes sulfuripes (RNA, Logan)	Soli_Gsu	Control_Solifugae	Control_Chelicerate	logan	Logan contigs: DIAMOND, human/DERPC filters, completeness gate, depth rule (scripts/09, a04)	1	1	1	1	1	1	1	1	1	1	1	1	1	1	SRR22177533
+Eremobates sp. (RNA, Logan)	Soli_Ere	Control_Solifugae	Control_Chelicerate	logan	Logan contigs: DIAMOND, human/DERPC filters, completeness gate, depth rule (scripts/09, a04)	1	1	0	1	1	1	1	0	1	1	1	1	1	1	SRR1146672
+Solpugema sp. (RNA, Logan)	Soli_Sol	Control_Solifugae	Control_Chelicerate	logan	Logan contigs: DIAMOND, human/DERPC filters, completeness gate, depth rule (scripts/09, a04)	1	1	1	1	1	1	1	1	1	1	1	1	1	1	SRR9332019
+Ricinoides atewa (RNA, Logan)	Rici_SRR1145743	Control_Ricinulei	Control_Chelicerate	logan	Logan contigs: DIAMOND, human/DERPC filters, completeness gate, depth rule (scripts/09, a04)	1	1	1	1	1	1	1	1	1	1	1	1	1	1	SRR1145743
+Cryptocellus sp. (RNA, Logan)	Rici_SRR13590368	Control_Ricinulei	Control_Chelicerate	logan	Logan contigs: DIAMOND, human/DERPC filters, completeness gate, depth rule (scripts/09, a04)	1	1	1	1	1	1	0	0	0	0	1	1	1	0	SRR13590368
+Eukoenenia hanseni (RNA, Logan)	Palp_SRR18036350	Control_Palpigradi	Control_Chelicerate	logan	Logan contigs: DIAMOND, human/DERPC filters, completeness gate, depth rule (scripts/09, a04)	3	3	3	1	3	3	3	3	3	3	7	0	0	0	SRR18036350

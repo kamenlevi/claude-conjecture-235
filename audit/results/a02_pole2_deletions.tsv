@@ -1,0 +1,41 @@
+variant	start	end	length	min_dist_POLE1	min_dist_CMG	contact_le_4A	gene_control	n_control_deletions
+V1_original_matched	83.0	97.0	15.0	3.78	7.4	True		
+V1_original_matched	115.0	118.0	4.0	2.89	13.91	True		
+V1_original_matched	148.0	154.0	7.0	24.67	2.89	True		
+V1_original_matched	266.0	271.0	6.0	21.93	7.33	False		
+V1_original_matched	453.0	458.0	6.0	3.52	21.52	True		
+V1_original_matched							PSF1	0.0
+V1_original_matched							POLE3	0.0
+V1_original_matched							POLD1	1.0
+V1_original_matched							POLD2	2.0
+V1_original_matched							POLA2	3.0
+V2_matched_no_fragments	83.0	97.0	15.0	3.78	7.4	True		
+V2_matched_no_fragments	115.0	118.0	4.0	2.89	13.91	True		
+V2_matched_no_fragments	148.0	154.0	7.0	24.67	2.89	True		
+V2_matched_no_fragments	266.0	271.0	6.0	21.93	7.33	False		
+V2_matched_no_fragments	453.0	458.0	6.0	3.52	21.52	True		
+V2_matched_no_fragments							PSF1	0.0
+V2_matched_no_fragments							POLE3	0.0
+V2_matched_no_fragments							POLD1	1.0
+V2_matched_no_fragments							POLD2	2.0
+V2_matched_no_fragments							POLA2	4.0
+V3_trimmed_realigned_no_fragments	95.0	109.0	15.0	11.74	3.47	True		
+V3_trimmed_realigned_no_fragments	114.0	121.0	8.0	2.89	11.3	True		
+V3_trimmed_realigned_no_fragments	148.0	154.0	7.0	24.67	2.89	True		
+V3_trimmed_realigned_no_fragments	266.0	272.0	7.0	21.93	7.33	False		
+V3_trimmed_realigned_no_fragments	453.0	458.0	6.0	3.52	21.52	True		
+V3_trimmed_realigned_no_fragments							PSF1	0.0
+V3_trimmed_realigned_no_fragments							POLE3	0.0
+V3_trimmed_realigned_no_fragments							POLD1	2.0
+V3_trimmed_realigned_no_fragments							POLD2	2.0
+V3_trimmed_realigned_no_fragments							POLA2	5.0
+V0_original_all_species	83.0	97.0	15.0	3.78	7.4	True		
+V0_original_all_species	115.0	118.0	4.0	2.89	13.91	True		
+V0_original_all_species	148.0	151.0	4.0	24.67	2.89	True		
+V0_original_all_species	266.0	272.0	7.0	21.93	7.33	False		
+V0_original_all_species	453.0	458.0	6.0	3.52	21.52	True		
+V0_original_all_species							PSF1	0.0
+V0_original_all_species							POLE3	0.0
+V0_original_all_species							POLD1	1.0
+V0_original_all_species							POLD2	1.0
+V0_original_all_species							POLA2	2.0

@@ -14,7 +14,7 @@ import subprocess
 import numpy as np
 import pandas as pd
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-235"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repository root
 SEED_DIR = os.path.join(BASE, "data", "seeds")
 PROT_DIR = os.path.join(BASE, "data", "proteomes")
 GEN_DIR = os.path.join(BASE, "data", "genomes")

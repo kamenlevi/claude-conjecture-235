@@ -1,0 +1,45 @@
+accession	short_id	species	role	submitter	bioproject	assembly_level	sequencing_tech	total_length_mb	contig_n50_kb	scaffold_n50_kb	n_contigs	ncbi_busco_lineage	ncbi_busco_complete_pct	control_genes_found_by_a13	also_on_conjecture_page
+GCF_039701765.1	Tur_urt	Tetranychus urticae	acariform, annotated proteome + genome	Nanjing agricultural university	PRJNA914488	Chromosome	PacBio Sequel	89.3	22430.0	29475.0	25.0	arachnida_odb10	95.0	4/4	False
+GCF_014898815.1	Pcr_cit	Panonychus citri	acariform, annotated proteome + genome	Citrus Research Institute, Southwest University/Chinese Academy of Agricultural Sciences	PRJNA600043	Contig	Oxford Nanopore PromethION; Illumina HiSeq	84.0	1807.2	1807.2	144.0	arachnida_odb10	92.6	4/4	True
+GCA_057930795.1	Tev_eva	Tetranychus evansi	acariform, annotated proteome + genome	Ghent University	PRJNA1185618	Contig	Oxford Nanopore MinION	89.3	18641.3	18641.3	11.0			4/4	False
+GCF_050580445.1	Bob_obo	Brevipalpus obovatus	acariform, annotated proteome + genome	Guizhou University	PRJNA1257969	Chromosome	PacBio	67.3	33737.7	33737.7	5.0	arachnida_odb10	89.1	4/4	True
+GCA_003675995.1	Dti_tin	Dinothrombium tinctorium	acariform, annotated proteome + genome	University of Liverpool	PRJNA377800	Scaffold	Illumina HiSeq	180.4	16.1	16.5	25783.0			4/4	True
+GCA_003675905.2	Lde_del	Leptotrombidium deliense	acariform, annotated proteome + genome	University of Liverpool	PRJNA377801	Scaffold	Illumina MiSeq	117.3	2.9	2.9	66964.0			4/4	True
+GCA_019968535.1	Fse_set	Fragariocoptes setiger	acariform, annotated proteome + genome	University of Tyumen	PRJNA604463	Contig	Illumina HiSeq	40.9	31.6	31.6	3582.0			4/4	True
+GCF_024713945.1	Dfa_far	Dermatophagoides farinae	acariform, annotated proteome + genome	Wuxi People's Hospital Affiliated to Nanjing Medical University	PRJNA756521	Chromosome	PacBio; Illumina HiSeq; Hi-C	62.4	5241.9	7118.0	22.0	arachnida_odb10	96.1	4/4	False
+GCF_027571235.1	Dpt_pte	Dermatophagoides pteronyssinus	acariform, annotated proteome + genome	VIB - UGent	PRJNA843460	Scaffold	Oxford Nanopore MinION; Illumina MiSeq	56.7	2670.5	2729.8	113.0	arachnida_odb10	97.0	4/4	False
+GCA_029204025.1	Btr_tro	Blomia tropicalis	acariform, annotated proteome + genome	The Affiliated Wuxi People's Hospital of Nanjing Medical University	PRJNA911905	Chromosome	Oxford Nanopore PromethION	64.8	8000.9	15739.4	29.0			4/4	True
+GCA_020844145.1	Ssc_sca	Sarcoptes scabiei	acariform, annotated proteome + genome	College of Veterinary Medicine, Sichuan Agricultural University	PRJNA749654	Chromosome	Illumina HiSeq; PacBio Sequel	57.3	5924.0	6519.2	21.0			4/4	False
+GCA_982319595.1	Pov_ovi	Psoroptes ovis	acariform, annotated proteome + genome	Centro Nacional de Análisis Genómico	PRJEB110042	Chromosome	ONT, 10X Genomics	62.6	7334.7	7334.7	12.0			4/4	False
+GCA_021730765.1	Tpu_put	Tyrophagus putrescentiae	acariform, annotated proteome + genome	The Chinese University of Hong Kong	PRJNA706095	Scaffold	Illumina HiSeq; PacBio Sequel	97.4	543.4	2913.1	664.0			4/4	True
+GCA_002135145.1	Ema_may	Euroglyphus maynei	acariform, annotated proteome + genome	Wright State University	PRJNA350546	Scaffold	Illumina	43.4	0.8	0.8	72856.0			4/4	True
+GCF_028296485.1	Oni_nit	Oppia nitens	acariform, annotated proteome + genome	University of Saskatchewan	PRJNA905106	Scaffold	Illumina HiSeq; Oxford Nanopore GridION	126.1	4409.5	4409.5	67.0	arachnida_odb10	96.9	4/4	True
+GCA_905397405.1	Ono_nov	Oppiella nova	acariform, annotated proteome + genome	University of Lausanne	PRJEB39968	Scaffold	Illumina	196.7	6.2	6.8	66666.0			4/4	True
+GCA_022876805.1	Ote_ten	Osperalycus tenerphagus	acariform, genome only	The Ohio State University	PRJNA716698	Scaffold	Illumina	63.8	3.9	25.4	36924.0			4/4	True
+GCA_022884545.1	Ssp_end	Speleorchestes sp. AD1671	acariform, genome only	The Ohio State University	PRJNA716728	Scaffold	Illumina	74.2	1.3	1.8	73992.0			3/4	False
+GCA_988293125.1	Hru_ruf	Hypochthonius rufulus	acariform, genome only	university of cologne	PRJEB104491	Scaffold	PacBio HiFi	184.7	957.3	4133.8	327.0			4/4	False
+GCA_988291575.1	Npa_pal	Nothrus palustris	acariform, genome only	university of cologne	PRJEB104491	Scaffold	PacBio HiFi, TELL-Seq	254.7	1592.7	6875.0	366.0			4/4	False
+GCA_018873245.2	Alo_lon	Archegozetes longisetosus	acariform, genome only	California Institute of Technology	PRJNA683935	Scaffold	Illumina NextSeq	141.8	1720.0	14778.0	332.0			4/4	False
+GCA_022750525.2	Hde_des	Halotydeus destructor	acariform, genome only	The University of Melbourne	PRJNA756307	Chromosome	PacBio; Hi-C	48.6	797.0	4988.5	143.0			4/4	True
+GCA_015350385.1	Aly_lyc	Aculops lycopersici	acariform, genome only	Tomato Russet Mite Consortium	PRJNA588358	Scaffold	454	32.5	71.3	10499.5	826.0			4/4	True
+GCA_062075706.1	Fpe_per	Floracarus perrepae	acariform, genome only	University of Arizona	PRJNA1492114	Contig	PacBio	23.1	10182.8	10182.8	7.0			4/4	False
+GCA_040055235.1	Pla_lat	Polyphagotarsonemus latus	acariform, genome only	ICAR-National Bureau of Agricultural Insect Resources	PRJNA904956	Contig	PacBio Sequel II	49.1	30903.3	30903.3	2.0			4/4	True
+GCA_986921225.1	Pju_jud	Paragaleodes judaicus	control, annotated proteome	Swiss Institute of Bioinformatics	PRJEB120989	Contig	PacBio	1570.6	3066.3	3066.3	1807.0				False
+GCA_030710605.1	Csc_pse	Cordylochernes scorpioides	control, annotated proteome	University of Nevada, Reno	PRJNA763624	Chromosome	PacBio RSII; Illumina MiSeq	2619.4	170.1	103967.6	30900.0				False
+GCF_980474605.1	Lru_rup	Leiobunum rupestre	control, annotated proteome	Centro Nacional de Analisis Genomico	PRJEB108432	Chromosome	ONT, Illumina, Hi-C	788.7	12592.2	74207.9	126.0	arachnida_odb10	96.9		False
+GCF_000255335.2	Goc_occ	Galendromus occidentalis	control, annotated proteome	Baylor College of Medicine	PRJNA62309	Scaffold	454 XLR	151.5	201.4	896.8	3840.0	arachnida_odb10	98.2		True
+GCF_002443255.2	Vde_des	Varroa destructor	control, annotated proteome	Ecology and Evolution Lab, Mikheyev Unit, Okinawa Institute of Science and Technology	PRJDB6279	Scaffold	PacBio RSII; Illumina Sequencing	368.8	201.9	58536.7	4426.0	arachnida_odb10	98.6		False
+GCF_002532875.1	Vja_jac	Varroa jacobsoni	control, annotated proteome					0.0	0.0	0.0					False
+GCF_016920785.2	Isc_sca	Ixodes scapularis	control, annotated proteome	University of Maryland	PRJNA678334	Scaffold	PacBio HiFi; Hi-C	2226.9	1422.3	132052.7	3313.0	arachnida_odb10	98.8		False
+GCF_037126465.1	Otu_tur	Ornithodoros turicata	control, annotated proteome	United States Department of Agriculture	PRJNA832905	Chromosome	PacBio Sequel IIe	1071.3	2677.4	84440.1	1223.0	arachnida_odb10	97.8		False
+GCF_013339695.2	Rsa_san	Rhipicephalus sanguineus	control, annotated proteome	TIGMIC Group	PRJNA633311	Chromosome	PacBio Sequel	2365.5	541.1	208696.2	12685.0	arachnida_odb10	96.6		False
+GCF_982258835.1	Pte_tep	Parasteatoda tepidariorum	control, annotated proteome	Justus Liebig University Giessen (Prpic Lab)	PRJEB101786	Chromosome	PACBIO_SMRT	1419.9	16652.0	116423.8	386.0	arachnida_odb10	99.0		False
+GCF_947563725.1	Abr_bru	Argiope bruennichi	control, annotated proteome	WELLCOME SANGER INSTITUTE	PRJEB58172	Chromosome	PacBio,Arima2	1778.4	13170.0	139055.2	221.0	arachnida_odb10	99.5		False
+GCF_044657685.1	Sdu_dum	Stegodyphus dumicola	control, annotated proteome	Aarhus University	PRJNA994315	Chromosome	PacBio Sequel	3146.5	19488.3	237792.5	549.0	arachnida_odb10	99.1		False
+GCF_000671375.1	Csc_sco	Centruroides sculpturatus	control, annotated proteome	The i5k Initiative	PRJNA168116	Scaffold	Illumina HiSeq	925.5	52.3	537.5	35614.0	arachnida_odb10	96.8		False
+GCF_004210375.1	Ttr_tri	Tachypleus tridentatus	control, annotated proteome	Center for Ecological and Environmental Sciences	PRJNA505565	Chromosome	Oxford Nanopore	2167.5	1644.2	169002.2	7577.0	arthropoda_odb10	99.3		False
+GCA_001901225.2		Dermatophagoides pteronyssinus	D. pteronyssinus 2017 assembly used by Greenhalgh et al. 2020 (a11)	Maynooth University	PRJNA353927	Scaffold	Illumina HiSeq	70.8	68.1	450.4	4459.0				False
+GCA_021650745.2		Blomia tropicalis	second B. tropicalis assembly (a19)	The Chinese University of Hong Kong	PRJNA702011	Scaffold	IonTorrent; Illumina NovaSeq; PacBio Sequel	63.7	1279.7	3687.8	201.0				False
+GCA_032466075.1		Blomia tropicalis	third B. tropicalis assembly (a19)	University of Michigan	PRJNA625856	Contig	Illumina HiSeq; PacBio	61.5	234.9	234.9	1060.0				False
+GCA_034697745.1		Nothrus palustris	MetaInvert N. palustris (a18)	LOEWE Centre for Translational Biodiversity Genomics	PRJNA758215	Contig	Illumina NovaSeq	200.0	1.9	1.9	256624.0				False
+GCA_034698185.1		Platynothrus peltifer	MetaInvert P. peltifer (a18)	LOEWE Centre for Translational Biodiversity Genomics	PRJNA758215	Contig	Illumina NovaSeq	221.6	0.4	0.4	536423.0				False

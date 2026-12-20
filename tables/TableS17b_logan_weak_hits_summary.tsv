@@ -1,0 +1,28 @@
+dataset_set	gene	band	contigs	datasets	confirmed	reassigned_to
+Blomia forensic	CTF18	40-50 bits	48	9	0	other:48
+Blomia forensic	CTF18	>=50 bits	1	1	1	CTF18:1
+Blomia forensic	DCC1	>=50 bits	1	1	1	DCC1:1
+Blomia forensic	POLE1_CysBtail	40-50 bits	1	1	1	POLE1:1
+Blomia forensic	POLE1_CysBtail	>=50 bits	3	2	3	POLE1:3
+Blomia forensic	POLE1_Ncat	40-50 bits	4	2	4	POLE1:4
+Blomia forensic	POLE1_Ncat	>=50 bits	17	6	17	POLE1:17
+Blomia forensic	POLE2	40-50 bits	2	2	2	POLE2:2
+Blomia forensic	POLE2	>=50 bits	14	9	11	POLE2:11;other:3
+Blomia forensic	POLE4	40-50 bits	1	1	1	POLE4:1
+acariform survey	CTF18	40-50 bits	43	7	2	other:38;ambiguous(CTF18/RAD17):2;CTF18:2;no hit:1
+acariform survey	POLE1_Ncat	40-50 bits	1	1	1	POLE1:1
+acariform survey	POLE1_Ncat	>=50 bits	1	1	1	POLE1:1
+acariform survey	POLE2	40-50 bits	1	1	1	POLE2:1
+acariform survey	POLE2	>=50 bits	3	3	2	POLE2:2;other:1
+control survey	CTF18	40-50 bits	22	5	1	other:21;CTF18:1
+control survey	CTF18	>=50 bits	12	5	12	CTF18:12
+control survey	CTF8	40-50 bits	1	1	1	CTF8:1
+control survey	CTF8	>=50 bits	5	4	5	CTF8:5
+control survey	DCC1	>=50 bits	10	5	10	DCC1:10
+control survey	POLE1_Cnoncat	40-50 bits	2	2	2	POLE1:2
+control survey	POLE1_Cnoncat	>=50 bits	12	5	12	POLE1:12
+control survey	POLE1_CysBtail	40-50 bits	2	1	1	other:1;POLE1:1
+control survey	POLE1_CysBtail	>=50 bits	6	4	6	POLE1:6
+control survey	POLE1_Ncat	>=50 bits	15	5	15	POLE1:15
+control survey	POLE2	>=50 bits	9	3	9	POLE2:9
+control survey	POLE4	>=50 bits	6	6	6	POLE4:6

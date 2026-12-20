@@ -1,34 +1,36 @@
-Structured Independent Computational Verification & Extension of Claude Conjecture #235
-Author: Kamen Petrov Levi (Independent Researcher; kamenlevi@gmail.com; ORCID: 0009-0003-1626-5919)
-Conjecture: #235 — "Acariform mites may replicate their genomes without POLE1, the large subunit of DNA polymerase ε"
-Date: December 20, 2026
+=== TEXT FOR "SEND FEEDBACK" ON https://conjectures.claude.com/genome-gazing/235 ===
+(also suitable for email; insert the links before sending)
 
-OVERALL VERDICT: STRONGLY CONFIRMED & EXTENDED
-We independently audited Conjecture #235 across 39 chelicerate genome assemblies, 22 Logan v1.2 contig assemblies spanning all 10 chelicerate orders, 5.96 million unfiltered WGS DNA reads, and the human CMG–Pol ε cryo-EM structure (PDB 7PFO). All five admitted computational limitations are closed and both Potential Follow-up questions are directly resolved:
+Subject: Independent test of Conjecture #235: POLE1 loss confirmed, and POLE4 and the whole CTF18-RFC clamp loader are lost too
 
-1. CO-LOSS OF POLE4 (DPB3) & CTF18 WITH SELECTIVE RETENTION OF CHRAC-SHARED POLE3 (RESOLVES FOLLOW-UP #2):
-   - Using bidirectional ultra-sensitive DIAMOND RBH with explicit histone-fold (NFYB/NFYC/DR1/DRAP1) and AAA+ clamp-loader (RFC1-5/RAD17/ATAD5) paralog decoys plus chelicerate-specific HMMER profiles across 30 annotated proteomes (16 Acariformes vs 14 non-acariform chelicerates across 7 sister orders):
-     * POLE4 (DPB3, Pol ε-exclusive histone fold): 0/16 Acariformes vs 13/14 controls (two-sided Fisher p = 1.17e-7; all raw HMM hits in Acariformes verified as NFYC/DR1).
-     * CTF18 (clamp-loader ATPase): 0/16 vs 12/14 controls (p = 1.05e-6; all Acariformes HMM hits verified as RFC1).
-     * DCC1: 0/16 vs 14/14 (p = 6.88e-9); CTF8: 0/16 vs 10/14 (p = 3.33e-5).
-     * POLE1 (C-noncatalytic & CysB-tail): 0/16 vs 12/14 (p = 1.05e-6; chelicerate HMM median 0.0 vs 1,328 and 399 bits).
-     * POLE3 (DPB4/CHRAC17, shared with CHRAC chromatin remodeler): RETAINED in 12/16 Acariformes vs 13/14 controls (p = 0.34), alongside CHRAC15 (11/16) and BAZ1A/ACF1 (16/16).
-   - Implication for Follow-up #2: Because POLE4 is universally lost while POLE3 survives strictly via CHRAC, the Pol ε (POLE3–POLE4) leading-strand parental histone chaperone is structurally dismantled across all Acariformes.
+Kamen Petrov Levi (independent researcher) · ORCID 0009-0003-1626-5919 · kamenlevi@gmail.com
+Preprint: [bioRxiv DOI]   Code and tables: https://github.com/kamenlevi/claude-conjecture-235 / [Zenodo DOI]
 
-2. EXACT SINGLE-ORIGIN DATING ACROSS ALL 10 CHELICERATE ORDERS (~410 MYA):
-   - Every non-acariform chelicerate order—including three genera of Solifugae (closest sister order to Acariformes: Galeodes, Solpugema, Eremobates), Ricinulei (Ricinoides, Cryptocellus), and Palpigradi—encodes intact Pol ε + CTF18–RFC.
-   - Even the deepest basal Acariformes—two Endeostigmata genomes (Osperalycus tenerphagus, Speleorchestes sp. AD1671), three Enarthronota (Hypochthonius rufulus, Mesoplophora pulchra, Eniochthonius minutissimus), Bdellidae snout mites (Neomolgus littoralis SRR3932788), and three Demodex species—already lack POLE1, POLE4, CTF18, DCC1, and CTF8 and carry collapsed POLE2 (59–74 bits vs 1,102–1,103 bits in Parasitiformes controls).
+I re-tested Conjecture #235 with public data: 30 annotated chelicerate proteomes (16 acariform), 25 acariform genome assemblies, 13 Logan v1.2 assemblies and 3.39 million raw acariform WGS reads. Your POLE1 result holds. What is new is below.
 
-3. CRYO-EM (7PFO) EROSION & SECONDARY LOSS OF POLE2 IN SPIDER MITES (RESOLVES FOLLOW-UP #1):
-   - On identical matched species (7 Acariformes vs 11 controls), acariform POLE2 loses ancestral identity nearly twice as fast (Δid = -0.419) as its homologous B-subunit paralogs POLD2 (-0.223, two-sided MWU p = 2.03e-21) and POLA2 (-0.269, p = 1.81e-15), and is the ONLY replisome subunit whose within-clade Shannon entropy increases in Acariformes (ΔH = +0.066 vs -0.251 in POLD2, p = 1.14e-4).
-   - Mapped to PDB 7PFO, both the 44 POLE1-contacting residues (BLOSUM62 = -0.161) and 44 CMG/GINS-contacting residues (-0.133, 28% gaps) have eroded, and 4 of 5 acariform-specific deletions in POLE2 excise direct 2.89–3.81 Å POLE1/GINS contact loops.
-   - All four sampled Tetranychoidea (Tetranychus urticae, T. evansi, Panonychus citri, Brevipalpus obovatus) and Halotydeus destructor have secondarily lost POLE2 completely (alongside POLE3 and CHRAC15), proving that free-living animals can replicate DNA without ANY of the four Pol ε subunits (POLE1–POLE4) or CTF18–DCC1–CTF8.
+1. POLE4 and all three CTF18-RFC-specific subunits (CTF18, DCC1, CTF8) are absent from every acariform proteome, genome and informative Logan dataset. Controls retain them (e.g. DCC1 in 14/14 control proteomes). Calls are made against paralog decoys (histone folds, RFC1-5, RAD17, ATAD5). No acariform protein is assigned to these profiles above 32.6 bits, against control medians of 160-1,003. With the whole clade withheld from the profiles, the searches still recover 83/83 known orthologs.
 
-4. CLOSURE OF THE RAW-DNA C-TERMINAL GAP (ev-dna LIMITATION):
-   - Across 3,387,530 unfiltered Illumina WGS reads from four acariform mites (T. urticae, D. pteronyssinus, D. farinae, B. tropicalis), we detect 0 POLE1 N-cat, 0 C-noncat (1201–2000), and 0 CysB-tail (2001–2286) reads against 499 positive-control reads (POLD1+POLA1+MCM2), vs 39 POLE1 reads (23 N-cat, 13 C-noncat, 3 CysB-tail) against 67 control reads in Varroa destructor WGS (two-sided Fisher p = 7.69e-15 for C-noncat + CysB-tail alone; p = 3.57e-33 full-length).
+2. Earlier candidates.
+   - The two TrEMBL dust-mite POLE1 entries you flagged (A0A6P6YC66, A0A6P6Y4D8) are the POLE1 models of the 2017 D. pteronyssinus assembly. Greenhalgh et al. 2020 (eLife) counted them as a POLE1 orthogroup member.
+   - Both lie on foreign scaffolds, absent from the current assembly.
+   - One foreign genome is shared at 98% identity with the 11 unplaced D. farinae RefSeq scaffolds. It is sequenced at 0.12-0.23x depth and absent from the project's Hi-C reads (0 of ~206 expected ends).
+   - In a POLE1 tree, all three foreign POLE1 sequences group with a gregarine (UFBoot 100).
+   - Greenhalgh's CTF18 orthogroup member is an RFC paralog.
 
-5. FORENSIC RESOLUTION OF THE RECURRING BLOMIA POLE1 TAIL & CTF8–DERPC FUSIONS:
-   - The recurring Blomia tropicalis RNA contig (SRR13742047_17233, 1,322 bp, 150-aa CysA/CysB/DLWDFVV ORF) has 0 BLASTN hits in the chromosome-level B. tropicalis genome (GCA_029204025.1) and 0 hits in 1.59M WGS reads (SRR13742053), elevated GC (44.9–46.9% vs endogenous 33.9–38.4%), and non-arthropod alveolate protist (Perkinsus/Chromera, 29–32% id) affinity—confirming a co-cultured colony parasite (while PRJNA702011 runs SRR13742050/SRR13742052 carry 90–100% human contamination).
-   - Apparent CTF8 hits in basal mites (Hypochthonius, Demodex) are caused by bicistronic CTF8–DERPC RefSeq readthrough fusions in ixodid ticks (XP_029848686.2, 348 aa vs normal 112–127 aa CTF8); acariform mites cleanly deleted CTF8 while preserving DERPC (Swiss-Prot YMH6/P34473, E = 4e-9).
+3. Each lost gene maps to a single loss on the acariform stem under Dollo parsimony. This includes Endeostigmata and Enarthronota, and also holds when absences from RNA-only and fragmented datasets are ignored. No date or order is claimed.
 
-AI Assistance Disclosure: Computations, statistical verification, figures, and report drafting were directed and validated by K.P.L. with AI coding and analysis assistance from Antigravity (Google DeepMind). All scripts, tables, and reproducible outputs are archived in the accompanying repository.
+4. POLE2 (your follow-up 1).
+   - POLE2 is retained in most mites, including MetaInvert's own N. palustris and P. peltifer assemblies, where MetaInvert listed it as missing.
+   - It is not detected in Tetranychoidea, Halotydeus destructor or a few Logan datasets. Tetranychoidea also lack POLE3 and CHRAC15.
+   - Where retained, the acariform-to-control tree-length ratio of POLE2 is 2.04 times that of POLD2 (95% CI 1.79-2.38). This holds under three species-tree topologies and with long branches removed.
+   - This points to relaxed constraint. It does not test partner switching.
+
+5. Raw reads: 0 POLE1 C-terminal reads in four further WGS runs (T. urticae, D. pteronyssinus, D. farinae, B. tropicalis), against 3.4-5.4 expected under diverged-gene scenarios (P(0) = 0.005-0.035). This is a small sample next to your 333 million reads.
+
+6. Blomia and the tick "CTF8".
+   - None of the 22 Blomia lost-gene Logan contigs matches any of three B. tropicalis assemblies, while same-run control contigs do. They sit at a median 0.05x of control depth, so they are contaminants of unknown source.
+   - The tick "CTF8" RefSeq models are DERPC-CTF8 fusions, and mite contigs match only the DERPC part.
+
+Bottom line: the conjecture holds, and the loss extends to POLE4 and CTF18-RFC. Whether Pol delta replicates both strands in mites needs experiments.
+
+AI disclosure: the original analysis used Google Antigravity (Gemini). The audit and revision used Anthropic Claude, under my direction. Details are in the paper.

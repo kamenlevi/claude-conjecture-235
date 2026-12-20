@@ -1,0 +1,137 @@
+gene	branch	n_tips	partition	length
+POLE2	Abr_bru..(17 tips)	17	control	0.6505232286
+POLE2	Abr_bru..(16 tips)	16	control	0.0300177554
+POLE2	Btr_tro..(12 tips)	12	control	0.0308611007
+POLE2	Btr_tro..(7 tips)	7	control	2.4702e-06
+POLE2	Btr_tro..(6 tips)	6	acariform stem	1.8003410858
+POLE2	Btr_tro..(5 tips)	5	acariform crown	0.4645525063
+POLE2	Dfa_far+Dpt_pte+Ssc_sca	3	acariform crown	0.2272468328
+POLE2	Dfa_far+Dpt_pte	2	acariform crown	0.2780309094
+POLE2	Dfa_far	1	acariform crown	0.0660375603
+POLE2	Dpt_pte	1	acariform crown	0.12827076
+POLE2	Ssc_sca	1	acariform crown	0.7497247527
+POLE2	Btr_tro+Tpu_put	2	acariform crown	0.2079537851
+POLE2	Btr_tro	1	acariform crown	0.6178886401
+POLE2	Tpu_put	1	acariform crown	0.4162680359
+POLE2	Oni_nit	1	acariform crown	0.8328518995
+POLE2	Pju_jud	1	control	0.4130582792
+POLE2	Goc_occ..(5 tips)	5	control	0.1924921791
+POLE2	Goc_occ+Vde_des+Vja_jac	3	control	0.4646137623
+POLE2	Goc_occ	1	control	0.1607273503
+POLE2	Vde_des+Vja_jac	2	control	0.2139349625
+POLE2	Vde_des	1	control	1e-06
+POLE2	Vja_jac	1	control	1e-06
+POLE2	Isc_sca+Rsa_san	2	control	0.3847072883
+POLE2	Isc_sca	1	control	0.2540135325
+POLE2	Rsa_san	1	control	0.5155394312
+POLE2	Abr_bru..(4 tips)	4	control	0.0350158841
+POLE2	Abr_bru+Pte_tep+Sdu_dum	3	control	0.3868215278
+POLE2	Abr_bru+Pte_tep	2	control	0.0160595268
+POLE2	Pte_tep	1	control	0.2020102355
+POLE2	Abr_bru	1	control	0.1747493406
+POLE2	Sdu_dum	1	control	0.1846822721
+POLE2	Csc_sco	1	control	0.4007227429
+POLE2	Ttr_tri	1	control	0.3525304646
+POLE2	HUMAN	1	outgroup (HUMAN)	0.0
+POLD2	Abr_bru..(17 tips)	17	control	0.7135115056
+POLD2	Abr_bru..(16 tips)	16	control	0.085372859
+POLD2	Btr_tro..(12 tips)	12	control	2.6326e-06
+POLD2	Btr_tro..(7 tips)	7	control	0.1098201135
+POLD2	Btr_tro..(6 tips)	6	acariform stem	0.7835078383
+POLD2	Btr_tro..(5 tips)	5	acariform crown	0.2916919506
+POLD2	Dfa_far+Dpt_pte+Ssc_sca	3	acariform crown	0.2861160491
+POLD2	Dfa_far+Dpt_pte	2	acariform crown	0.2695976874
+POLD2	Dfa_far	1	acariform crown	0.075009006
+POLD2	Dpt_pte	1	acariform crown	0.1247683858
+POLD2	Ssc_sca	1	acariform crown	0.3016213502
+POLD2	Btr_tro+Tpu_put	2	acariform crown	0.0930639686
+POLD2	Btr_tro	1	acariform crown	0.3439186552
+POLD2	Tpu_put	1	acariform crown	0.4944789164
+POLD2	Oni_nit	1	acariform crown	0.5509668329
+POLD2	Pju_jud	1	control	0.4694608453
+POLD2	Goc_occ..(5 tips)	5	control	0.3653565887
+POLD2	Goc_occ+Vde_des+Vja_jac	3	control	0.8283971698
+POLD2	Goc_occ	1	control	0.3851372926
+POLD2	Vde_des+Vja_jac	2	control	0.2342341391
+POLD2	Vde_des	1	control	1e-06
+POLD2	Vja_jac	1	control	1e-06
+POLD2	Isc_sca+Rsa_san	2	control	0.1804460655
+POLD2	Isc_sca	1	control	0.2350057959
+POLD2	Rsa_san	1	control	0.2070792732
+POLD2	Abr_bru..(4 tips)	4	control	0.0540857088
+POLD2	Abr_bru+Pte_tep+Sdu_dum	3	control	0.4216300194
+POLD2	Abr_bru+Pte_tep	2	control	0.0634361177
+POLD2	Pte_tep	1	control	0.4274485251
+POLD2	Abr_bru	1	control	0.4190236201
+POLD2	Sdu_dum	1	control	0.2512069523
+POLD2	Csc_sco	1	control	0.6358638552
+POLD2	Ttr_tri	1	control	0.3643162611
+POLD2	HUMAN	1	outgroup (HUMAN)	0.0
+POLA2	Abr_bru..(17 tips)	17	control	1.0919236053
+POLA2	Abr_bru..(16 tips)	16	control	0.050956959
+POLA2	Btr_tro..(12 tips)	12	control	0.0836897342
+POLA2	Btr_tro..(7 tips)	7	control	0.0345943979
+POLA2	Btr_tro..(6 tips)	6	acariform stem	0.7567432415
+POLA2	Btr_tro..(5 tips)	5	acariform crown	0.7988364209
+POLA2	Dfa_far+Dpt_pte+Ssc_sca	3	acariform crown	0.303939899
+POLA2	Dfa_far+Dpt_pte	2	acariform crown	0.2748975995
+POLA2	Dfa_far	1	acariform crown	0.0938432148
+POLA2	Dpt_pte	1	acariform crown	0.1182618887
+POLA2	Ssc_sca	1	acariform crown	0.4593208953
+POLA2	Btr_tro+Tpu_put	2	acariform crown	0.1208676514
+POLA2	Btr_tro	1	acariform crown	0.5654584971
+POLA2	Tpu_put	1	acariform crown	0.8106606283
+POLA2	Oni_nit	1	acariform crown	0.7492987299
+POLA2	Pju_jud	1	control	0.6375015993
+POLA2	Goc_occ..(5 tips)	5	control	0.1509597547
+POLA2	Goc_occ+Vde_des+Vja_jac	3	control	1.9325224332
+POLA2	Goc_occ	1	control	0.337876904
+POLA2	Vde_des+Vja_jac	2	control	0.3863512738
+POLA2	Vde_des	1	control	0.0019391327
+POLA2	Vja_jac	1	control	1e-06
+POLA2	Isc_sca+Rsa_san	2	control	0.3460196152
+POLA2	Isc_sca	1	control	0.385817475
+POLA2	Rsa_san	1	control	0.3268417576
+POLA2	Abr_bru..(4 tips)	4	control	0.0497028532
+POLA2	Abr_bru+Pte_tep+Sdu_dum	3	control	0.4118480003
+POLA2	Abr_bru+Pte_tep	2	control	0.0534138287
+POLA2	Pte_tep	1	control	0.3250221156
+POLA2	Abr_bru	1	control	0.2573278546
+POLA2	Sdu_dum	1	control	0.273640521
+POLA2	Csc_sco	1	control	0.6877075421
+POLA2	Ttr_tri	1	control	0.3743039808
+POLA2	HUMAN	1	outgroup (HUMAN)	0.0
+PSF1	Abr_bru..(17 tips)	17	control	0.7268987267
+PSF1	Abr_bru..(16 tips)	16	control	2.3904e-06
+PSF1	Btr_tro..(12 tips)	12	control	0.0299722107
+PSF1	Btr_tro..(7 tips)	7	control	0.1410734834
+PSF1	Btr_tro..(6 tips)	6	acariform stem	0.6095894254
+PSF1	Btr_tro..(5 tips)	5	acariform crown	0.3463323223
+PSF1	Dfa_far+Dpt_pte+Ssc_sca	3	acariform crown	0.0380032447
+PSF1	Dfa_far+Dpt_pte	2	acariform crown	0.1833791914
+PSF1	Dfa_far	1	acariform crown	0.0288046671
+PSF1	Dpt_pte	1	acariform crown	0.0526446919
+PSF1	Ssc_sca	1	acariform crown	0.3511772931
+PSF1	Btr_tro+Tpu_put	2	acariform crown	0.0548091336
+PSF1	Btr_tro	1	acariform crown	0.1822194018
+PSF1	Tpu_put	1	acariform crown	0.1923197988
+PSF1	Oni_nit	1	acariform crown	0.290238325
+PSF1	Pju_jud	1	control	0.3516892198
+PSF1	Goc_occ..(5 tips)	5	control	0.1377090215
+PSF1	Goc_occ+Vde_des+Vja_jac	3	control	0.4887623922
+PSF1	Goc_occ	1	control	0.1450854759
+PSF1	Vde_des+Vja_jac	2	control	0.1196432763
+PSF1	Vde_des	1	control	1e-06
+PSF1	Vja_jac	1	control	1e-06
+PSF1	Isc_sca+Rsa_san	2	control	0.2014091036
+PSF1	Isc_sca	1	control	0.0977985485
+PSF1	Rsa_san	1	control	0.3860152569
+PSF1	Abr_bru..(4 tips)	4	control	0.0621508667
+PSF1	Abr_bru+Pte_tep+Sdu_dum	3	control	0.2023353393
+PSF1	Abr_bru+Pte_tep	2	control	0.0250388616
+PSF1	Pte_tep	1	control	0.0810549812
+PSF1	Abr_bru	1	control	0.1182835042
+PSF1	Sdu_dum	1	control	0.0623235486
+PSF1	Csc_sco	1	control	0.4728694551
+PSF1	Ttr_tri	1	control	0.2655147711
+PSF1	HUMAN	1	outgroup (HUMAN)	0.0

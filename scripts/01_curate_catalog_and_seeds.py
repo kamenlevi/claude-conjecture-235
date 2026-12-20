@@ -11,7 +11,7 @@ import urllib.parse
 import requests
 import pandas as pd
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-235"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repository root
 DATA = os.path.join(BASE, "data")
 RES = os.path.join(BASE, "results")
 os.makedirs(DATA, exist_ok=True)

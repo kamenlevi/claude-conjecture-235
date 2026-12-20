@@ -1,0 +1,21 @@
+dataset	gene	n_tips	acariform_tips_known	acariform_tips_present	dollo_losses	loss_positions	fitch_steps
+all datasets	POLE1_Ncat	51	29	0	2	Paragaleodes;Acariformes	3
+all datasets	POLE1_Cnoncat	51	30	0	3	Cordylochernes;Paragaleodes;Acariformes	3
+all datasets	POLE1_CysBtail	51	30	0	4	Cordylochernes;Paragaleodes;Eremobates;Acariformes	4
+all datasets	POLE4	51	22	0	2	Cordylochernes;Acariformes	2
+all datasets	CTF18	51	30	0	3	Cordylochernes;Paragaleodes;Acariformes	3
+all datasets	DCC1	51	30	0	1	Acariformes	1
+all datasets	CTF8	51	30	0	6	Stegodyphus;Argiope;Leiobunum;Cryptocellus;Cordylochernes;Acariformes	6
+all datasets	POLE2	51	30	22	6	Cryptocellus;Eremobates;Eupodides;Tetranychoidea;Demodex_brevis+Demodex_canis;Eniochthonius	6
+all datasets	POLE3	51	28	21	3	Cryptocellus;Ornithodoros;Eleutherengona	3
+all datasets	CHRAC15	51	28	21	3	Cryptocellus;Cordylochernes;Eleutherengona	3
+strict (absences from RNA-only Logan and contig N50 <10 kb assemblies not used)	POLE1_Ncat	51	24	0	2	Paragaleodes;Acariformes	3
+strict (absences from RNA-only Logan and contig N50 <10 kb assemblies not used)	POLE1_Cnoncat	51	25	0	3	Cordylochernes;Paragaleodes;Acariformes	3
+strict (absences from RNA-only Logan and contig N50 <10 kb assemblies not used)	POLE1_CysBtail	51	25	0	3	Cordylochernes;Paragaleodes;Acariformes	3
+strict (absences from RNA-only Logan and contig N50 <10 kb assemblies not used)	POLE4	51	18	0	2	Cordylochernes;Acariformes	2
+strict (absences from RNA-only Logan and contig N50 <10 kb assemblies not used)	CTF18	51	25	0	3	Cordylochernes;Paragaleodes;Acariformes	3
+strict (absences from RNA-only Logan and contig N50 <10 kb assemblies not used)	DCC1	51	25	0	1	Acariformes	1
+strict (absences from RNA-only Logan and contig N50 <10 kb assemblies not used)	CTF8	51	25	0	5	Stegodyphus;Argiope;Leiobunum;Cordylochernes;Acariformes	5
+strict (absences from RNA-only Logan and contig N50 <10 kb assemblies not used)	POLE2	51	28	22	3	Eupodides;Tetranychoidea;Eniochthonius	3
+strict (absences from RNA-only Logan and contig N50 <10 kb assemblies not used)	POLE3	51	25	21	2	Ornithodoros;Eleutherengona	2
+strict (absences from RNA-only Logan and contig N50 <10 kb assemblies not used)	CHRAC15	51	25	21	2	Cordylochernes;Eleutherengona	2

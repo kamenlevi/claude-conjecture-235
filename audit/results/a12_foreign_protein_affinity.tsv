@@ -1,0 +1,750 @@
+query	source	best_group	best_bits	best_chelicerate_bits	best_chelicerate_pid	best_nonchelicerate_bits	best_nonchelicerate_pid	best_nonchelicerate_group
+Dfa|NW_027461514.1|XP_075590997.1	Dfa|NW_027461514.1	alveolate_gregarine	77.8	71.6	27.2	77.8	25.9	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591000.1	Dfa|NW_027461514.1	chelicerate	122.0	122.0	39.0	115.0	35.8	alveolate_apicomplexan
+Dfa|NW_027461514.1|XP_075591001.1	Dfa|NW_027461514.1	alveolate_gregarine	384.0	320.0	63.7	384.0	77.1	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591002.1	Dfa|NW_027461514.1	alveolate_gregarine	331.0	0.0		331.0	56.3	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591003.1	Dfa|NW_027461514.1	fungus	211.0	179.0	38.9	211.0	42.3	fungus
+Dfa|NW_027461514.1|XP_075591004.1	Dfa|NW_027461514.1	alveolate_apicomplexan	169.0	150.0	44.2	169.0	46.3	alveolate_apicomplexan
+Dfa|NW_027461514.1|XP_075591005.1	Dfa|NW_027461514.1	alveolate_apicomplexan	231.0	213.0	45.8	231.0	48.5	alveolate_apicomplexan
+Dfa|NW_027461514.1|XP_075591006.1	Dfa|NW_027461514.1	alveolate_gregarine	187.0	152.0	35.4	187.0	42.7	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591007.1	Dfa|NW_027461514.1	alveolate_apicomplexan	246.0	220.0	51.0	246.0	59.0	alveolate_apicomplexan
+Dfa|NW_027461514.1|XP_075591008.1	Dfa|NW_027461514.1	alveolate_perkinsid	108.0	0.0		108.0	39.3	alveolate_perkinsid
+Dfa|NW_027461514.1|XP_075591009.1	Dfa|NW_027461514.1	alveolate_gregarine	110.0	87.4	25.2	110.0	27.7	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591010.1	Dfa|NW_027461514.1	alveolate_apicomplexan	76.6	72.4	26.8	76.6	44.2	alveolate_apicomplexan
+Dfa|NW_027461514.1|XP_075591037.1	Dfa|NW_027461514.1	alveolate_perkinsid	199.0	198.0	59.5	199.0	57.5	alveolate_perkinsid
+Dfa|NW_027461514.1|XP_075591011.1	Dfa|NW_027461514.1	alveolate_gregarine	235.0	142.0	37.8	235.0	39.6	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591012.1	Dfa|NW_027461514.1	alveolate_gregarine	271.0	197.0	39.3	271.0	43.2	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591013.1	Dfa|NW_027461514.1	alveolate_apicomplexan	545.0	482.0	60.3	545.0	66.5	alveolate_apicomplexan
+Dfa|NW_027461514.1|XP_075591038.1	Dfa|NW_027461514.1	alveolate_gregarine	112.0	59.7	44.1	112.0	24.8	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591036.1	Dfa|NW_027461514.1	alveolate_gregarine	1332.0	1031.0	59.7	1332.0	78.9	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591014.1	Dfa|NW_027461514.1	alveolate_gregarine	280.0	249.0	53.4	280.0	53.5	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591015.1	Dfa|NW_027461514.1	alveolate_gregarine	130.0	102.0	47.7	130.0	53.6	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591016.1	Dfa|NW_027461514.1	alveolate_gregarine	373.0	323.0	49.3	373.0	58.6	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591017.1	Dfa|NW_027461514.1	alveolate_gregarine	756.0	600.0	63.3	756.0	81.3	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591018.1	Dfa|NW_027461514.1	alveolate_apicomplexan	389.0	389.0	63.6	389.0	63.1	alveolate_apicomplexan
+Dfa|NW_027461514.1|XP_075591020.1	Dfa|NW_027461514.1	alveolate_gregarine	100.0	87.0	31.8	100.0	26.4	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591021.1	Dfa|NW_027461514.1	alveolate_gregarine	217.0	139.0	39.4	217.0	53.1	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591022.1	Dfa|NW_027461514.1	alveolate_gregarine	261.0	209.0	39.2	261.0	44.3	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591023.1	Dfa|NW_027461514.1	alveolate_gregarine	166.0	102.0	38.7	166.0	42.5	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591035.1	Dfa|NW_027461514.1	alveolate_gregarine	514.0	449.0	59.7	514.0	64.7	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591024.1	Dfa|NW_027461514.1	alveolate_gregarine	526.0	387.0	46.7	526.0	55.1	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591025.1	Dfa|NW_027461514.1	alveolate_gregarine	273.0	226.0	32.3	273.0	32.6	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075590999.1	Dfa|NW_027461514.1	alveolate_gregarine	339.0	282.0	62.8	339.0	75.0	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591026.1	Dfa|NW_027461514.1	alveolate_gregarine	216.0	198.0	36.7	216.0	36.1	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591027.1	Dfa|NW_027461514.1	alveolate_gregarine	439.0	316.0	50.2	439.0	65.9	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591028.1	Dfa|NW_027461514.1	alveolate_gregarine	153.0	125.0	36.4	153.0	40.1	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591029.1	Dfa|NW_027461514.1	alveolate_gregarine	315.0	297.0	61.3	315.0	63.4	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591030.1	Dfa|NW_027461514.1	alveolate_gregarine	1522.0	1084.0	49.0	1522.0	64.6	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591031.1	Dfa|NW_027461514.1	alveolate_ciliate	89.0	81.6	42.1	89.0	37.9	alveolate_ciliate
+Dfa|NW_027461514.1|XP_075591032.1	Dfa|NW_027461514.1	alveolate_gregarine	166.0	114.0	30.3	166.0	39.1	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075590998.1	Dfa|NW_027461514.1	alveolate_gregarine	475.0	445.0	67.5	475.0	70.7	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591033.1	Dfa|NW_027461514.1	alveolate_gregarine	229.0	192.0	50.5	229.0	55.1	alveolate_gregarine
+Dfa|NW_027461514.1|XP_075591034.1	Dfa|NW_027461514.1	chelicerate	258.0	258.0	54.4	248.0	53.0	alveolate_ciliate
+Dfa|NW_027461515.1|XP_075591039.1	Dfa|NW_027461515.1	alveolate_gregarine	172.0	111.0	35.8	172.0	48.0	alveolate_gregarine
+Dfa|NW_027461515.1|XP_075591042.1	Dfa|NW_027461515.1	no hit	0.0	0.0		0.0		
+Dfa|NW_027461515.1|XP_075591043.1	Dfa|NW_027461515.1	alveolate_gregarine	340.0	273.0	46.0	340.0	55.5	alveolate_gregarine
+Dfa|NW_027461515.1|XP_075591044.1	Dfa|NW_027461515.1	alveolate_apicomplexan	322.0	118.0	32.3	322.0	50.6	alveolate_apicomplexan
+Dfa|NW_027461515.1|XP_075591041.1	Dfa|NW_027461515.1	alveolate_apicomplexan	694.0	647.0	72.3	694.0	77.8	alveolate_apicomplexan
+Dfa|NW_027461515.1|XP_075591045.1	Dfa|NW_027461515.1	alveolate_gregarine	501.0	0.0		501.0	39.5	alveolate_gregarine
+Dfa|NW_027461515.1|XP_075591046.1	Dfa|NW_027461515.1	alveolate_gregarine	208.0	127.0	33.3	208.0	38.4	alveolate_gregarine
+Dfa|NW_027461515.1|XP_075591040.1	Dfa|NW_027461515.1	alveolate_perkinsid	251.0	250.0	66.1	251.0	64.8	alveolate_perkinsid
+Dfa|NW_027461515.1|XP_075591047.1	Dfa|NW_027461515.1	alveolate_gregarine	240.0	212.0	55.3	240.0	62.4	alveolate_gregarine
+Dfa|NW_027461516.1|XP_075591049.1	Dfa|NW_027461516.1	alveolate_gregarine	384.0	318.0	64.9	384.0	72.6	alveolate_gregarine
+Dfa|NW_027461516.1|XP_075591052.1	Dfa|NW_027461516.1	alveolate_apicomplexan	400.0	377.0	57.4	400.0	60.1	alveolate_apicomplexan
+Dfa|NW_027461516.1|XP_075591050.1	Dfa|NW_027461516.1	fungus	243.0	223.0	50.2	243.0	55.1	fungus
+Dfa|NW_027461516.1|XP_075591051.1	Dfa|NW_027461516.1	alveolate_gregarine	234.0	229.0	51.7	234.0	54.6	alveolate_gregarine
+Dfa|NW_027461516.1|XP_075591048.1	Dfa|NW_027461516.1	alveolate_apicomplexan	232.0	192.0	42.0	232.0	45.3	alveolate_apicomplexan
+Dfa|NW_027461517.1|XP_075591083.1	Dfa|NW_027461517.1	alveolate_gregarine	290.0	199.0	39.3	290.0	49.4	alveolate_gregarine
+Dfa|NW_027461517.1|XP_075591053.1	Dfa|NW_027461517.1	alveolate_gregarine	368.0	340.0	57.6	368.0	58.7	alveolate_gregarine
+Dfa|NW_027461517.1|XP_075591056.1	Dfa|NW_027461517.1	alveolate_gregarine	111.0	99.0	33.8	111.0	31.1	alveolate_gregarine
+Dfa|NW_027461517.1|XP_075591057.1	Dfa|NW_027461517.1	alveolate_gregarine	116.0	62.4	30.7	116.0	35.5	alveolate_gregarine
+Dfa|NW_027461517.1|XP_075591058.1	Dfa|NW_027461517.1	alveolate_gregarine	220.0	161.0	37.8	220.0	43.2	alveolate_gregarine
+Dfa|NW_027461517.1|XP_075591059.1	Dfa|NW_027461517.1	alveolate_gregarine	469.0	400.0	46.1	469.0	51.3	alveolate_gregarine
+Dfa|NW_027461517.1|XP_075591060.1	Dfa|NW_027461517.1	alveolate_apicomplexan	1026.0	1007.0	53.5	1026.0	53.6	alveolate_apicomplexan
+Dfa|NW_027461517.1|XP_075591061.1	Dfa|NW_027461517.1	alveolate_gregarine	104.0	79.7	28.7	104.0	27.5	alveolate_gregarine
+Dfa|NW_027461517.1|XP_075591062.1	Dfa|NW_027461517.1	alveolate_apicomplexan	204.0	179.0	45.7	204.0	49.5	alveolate_apicomplexan
+Dfa|NW_027461517.1|XP_075591063.1	Dfa|NW_027461517.1	alveolate_gregarine	457.0	366.0	47.2	457.0	57.0	alveolate_gregarine
+Dfa|NW_027461517.1|XP_075591064.1	Dfa|NW_027461517.1	alveolate_gregarine	59.7	0.0		59.7	27.7	alveolate_gregarine
+Dfa|NW_027461517.1|XP_075591066.1	Dfa|NW_027461517.1	chelicerate	127.0	127.0	35.1	117.0	36.2	alveolate_perkinsid
+Dfa|NW_027461517.1|XP_075591067.1	Dfa|NW_027461517.1	alveolate_gregarine	242.0	217.0	72.1	242.0	84.3	alveolate_gregarine
+Dfa|NW_027461517.1|XP_075591068.1	Dfa|NW_027461517.1	fungus	203.0	200.0	35.0	203.0	34.2	fungus
+Dfa|NW_027461517.1|XP_075591069.1	Dfa|NW_027461517.1	alveolate_apicomplexan	85.5	73.9	42.2	85.5	47.2	alveolate_apicomplexan
+Dfa|NW_027461517.1|XP_075591070.1	Dfa|NW_027461517.1	alveolate_gregarine	340.0	285.0	54.8	340.0	60.2	alveolate_gregarine
+Dfa|NW_027461517.1|XP_075591082.1	Dfa|NW_027461517.1	alveolate_gregarine	179.0	131.0	42.1	179.0	53.4	alveolate_gregarine
+Dfa|NW_027461517.1|XP_075591080.1	Dfa|NW_027461517.1	chelicerate	404.0	404.0	91.2	404.0	91.2	alveolate_apicomplexan
+Dfa|NW_027461517.1|XP_075591071.1	Dfa|NW_027461517.1	chelicerate	404.0	404.0	30.9	359.0	27.4	alveolate_apicomplexan
+Dfa|NW_027461517.1|XP_075591072.1	Dfa|NW_027461517.1	chelicerate	75.5	75.5	34.1	70.9	31.7	alveolate_apicomplexan
+Dfa|NW_027461517.1|XP_075591073.1	Dfa|NW_027461517.1	alveolate_gregarine	198.0	120.0	38.8	198.0	38.3	alveolate_gregarine
+Dfa|NW_027461517.1|XP_075591074.1	Dfa|NW_027461517.1	alveolate_gregarine	118.0	101.0	36.3	118.0	35.5	alveolate_gregarine
+Dfa|NW_027461517.1|XP_075591076.1	Dfa|NW_027461517.1	alveolate_gregarine	757.0	663.0	54.2	757.0	62.5	alveolate_gregarine
+Dfa|NW_027461517.1|XP_075591077.1	Dfa|NW_027461517.1	alveolate_apicomplexan	487.0	394.0	51.7	487.0	62.1	alveolate_apicomplexan
+Dfa|NW_027461517.1|XP_075591078.1	Dfa|NW_027461517.1	alveolate_gregarine	113.0	85.9	29.3	113.0	39.8	alveolate_gregarine
+Dfa|NW_027461517.1|XP_075591079.1	Dfa|NW_027461517.1	alveolate_gregarine	159.0	147.0	30.2	159.0	33.8	alveolate_gregarine
+Dfa|NW_027461517.1|XP_075591055.1	Dfa|NW_027461517.1	alveolate_gregarine	223.0	175.0	63.4	223.0	75.2	alveolate_gregarine
+Dfa|NW_027461518.1|XP_075591084.1	Dfa|NW_027461518.1	alveolate_gregarine	159.0	90.9	33.0	159.0	43.3	alveolate_gregarine
+Dfa|NW_027461518.1|XP_075591086.1	Dfa|NW_027461518.1	chelicerate	513.0	513.0	47.0	506.0	46.9	fungus
+Dfa|NW_027461518.1|XP_075591087.1	Dfa|NW_027461518.1	alveolate_gregarine	464.0	253.0	40.0	464.0	34.2	alveolate_gregarine
+Dfa|NW_027461518.1|XP_075591088.1	Dfa|NW_027461518.1	alveolate_gregarine	364.0	249.0	27.8	364.0	31.7	alveolate_gregarine
+Dfa|NW_027461518.1|XP_075591089.1	Dfa|NW_027461518.1	alveolate_gregarine	234.0	101.0	40.9	234.0	30.6	alveolate_gregarine
+Dfa|NW_027461518.1|XP_075591111.1	Dfa|NW_027461518.1	alveolate_gregarine	494.0	0.0		494.0	66.8	alveolate_gregarine
+Dfa|NW_027461518.1|XP_075591090.1	Dfa|NW_027461518.1	alveolate_gregarine	318.0	237.0	33.6	318.0	32.8	alveolate_gregarine
+Dfa|NW_027461518.1|XP_075591091.1	Dfa|NW_027461518.1	alveolate_gregarine	716.0	629.0	44.7	716.0	47.6	alveolate_gregarine
+Dfa|NW_027461518.1|XP_075591092.1	Dfa|NW_027461518.1	alveolate_gregarine	255.0	184.0	32.3	255.0	34.4	alveolate_gregarine
+Dfa|NW_027461518.1|XP_075591093.1	Dfa|NW_027461518.1	chelicerate	240.0	240.0	58.0	236.0	49.8	alveolate_perkinsid
+Dfa|NW_027461518.1|XP_075591094.1	Dfa|NW_027461518.1	alveolate_apicomplexan	277.0	267.0	57.0	277.0	58.4	alveolate_apicomplexan
+Dfa|NW_027461518.1|XP_075591095.1	Dfa|NW_027461518.1	alveolate_gregarine	257.0	237.0	53.0	257.0	54.6	alveolate_gregarine
+Dfa|NW_027461518.1|XP_075591096.1	Dfa|NW_027461518.1	alveolate_ciliate	164.0	147.0	34.2	164.0	37.5	alveolate_ciliate
+Dfa|NW_027461518.1|XP_075591097.1	Dfa|NW_027461518.1	chelicerate	173.0	173.0	45.7	167.0	46.3	alveolate_perkinsid
+Dfa|NW_027461518.1|XP_075591098.1	Dfa|NW_027461518.1	alveolate_ciliate	68.9	64.7	32.7	68.9	37.0	alveolate_ciliate
+Dfa|NW_027461518.1|XP_075591085.1	Dfa|NW_027461518.1	alveolate_gregarine	359.0	324.0	62.7	359.0	67.7	alveolate_gregarine
+Dfa|NW_027461518.1|XP_075591099.1	Dfa|NW_027461518.1	chelicerate	189.0	189.0	61.6	188.0	58.2	alveolate_gregarine
+Dfa|NW_027461518.1|XP_075591100.1	Dfa|NW_027461518.1	alveolate_gregarine	513.0	390.0	44.2	513.0	51.1	alveolate_gregarine
+Dfa|NW_027461518.1|XP_075591110.1	Dfa|NW_027461518.1	alveolate_apicomplexan	229.0	215.0	54.9	229.0	66.9	alveolate_apicomplexan
+Dfa|NW_027461518.1|XP_075591101.1	Dfa|NW_027461518.1	amoebozoan	130.0	112.0	28.3	130.0	30.7	amoebozoan
+Dfa|NW_027461518.1|XP_075591112.1	Dfa|NW_027461518.1	chelicerate	861.0	861.0	69.2	840.0	67.4	alveolate_gregarine
+Dfa|NW_027461518.1|XP_075591102.1	Dfa|NW_027461518.1	alveolate_gregarine	496.0	197.0	35.8	496.0	66.1	alveolate_gregarine
+Dfa|NW_027461518.1|XP_075591103.1	Dfa|NW_027461518.1	alveolate_perkinsid	176.0	161.0	44.2	176.0	46.4	alveolate_perkinsid
+Dfa|NW_027461518.1|XP_075591104.1	Dfa|NW_027461518.1	alveolate_gregarine	250.0	0.0		250.0	60.8	alveolate_gregarine
+Dfa|NW_027461518.1|XP_075591105.1	Dfa|NW_027461518.1	alveolate_gregarine	307.0	0.0		307.0	39.4	alveolate_gregarine
+Dfa|NW_027461518.1|XP_075591106.1	Dfa|NW_027461518.1	alveolate_gregarine	1128.0	783.0	31.9	1128.0	43.5	alveolate_gregarine
+Dfa|NW_027461518.1|XP_075591107.1	Dfa|NW_027461518.1	alveolate_gregarine	432.0	414.0	79.2	432.0	80.8	alveolate_gregarine
+Dfa|NW_027461518.1|XP_075591108.1	Dfa|NW_027461518.1	alveolate_gregarine	89.0	65.9	41.3	89.0	47.8	alveolate_gregarine
+Dfa|NW_027461518.1|XP_075591109.1	Dfa|NW_027461518.1	alveolate_gregarine	722.0	515.0	53.7	722.0	62.8	alveolate_gregarine
+Dfa|NW_027461519.1|XP_075591113.1	Dfa|NW_027461519.1	alveolate_gregarine	474.0	376.0	42.5	474.0	49.8	alveolate_gregarine
+Dfa|NW_027461519.1|XP_075591114.1	Dfa|NW_027461519.1	alveolate_gregarine	271.0	197.0	40.3	271.0	53.3	alveolate_gregarine
+Dfa|NW_027461519.1|XP_075591115.1	Dfa|NW_027461519.1	alveolate_gregarine	148.0	146.0	40.0	148.0	40.4	alveolate_gregarine
+Dfa|NW_027461519.1|XP_075591116.1	Dfa|NW_027461519.1	alveolate_ciliate	81.6	77.0	29.9	81.6	33.6	alveolate_ciliate
+Dfa|NW_027461519.1|XP_075591117.1	Dfa|NW_027461519.1	alveolate_gregarine	237.0	0.0		237.0	48.9	alveolate_gregarine
+Dfa|NW_027461519.1|XP_075591118.1	Dfa|NW_027461519.1	alveolate_gregarine	191.0	159.0	38.8	191.0	43.8	alveolate_gregarine
+Dfa|NW_027461519.1|XP_075591119.1	Dfa|NW_027461519.1	alveolate_ciliate	261.0	251.0	30.9	261.0	32.2	alveolate_ciliate
+Dfa|NW_027461519.1|XP_075591120.1	Dfa|NW_027461519.1	alveolate_gregarine	181.0	144.0	35.2	181.0	37.4	alveolate_gregarine
+Dfa|NW_027461519.1|XP_075591121.1	Dfa|NW_027461519.1	alveolate_gregarine	225.0	182.0	43.6	225.0	48.4	alveolate_gregarine
+Dfa|NW_027461519.1|XP_075591122.1	Dfa|NW_027461519.1	alveolate_gregarine	440.0	108.0	23.7	440.0	44.2	alveolate_gregarine
+Dfa|NW_027461519.1|XP_075591123.1	Dfa|NW_027461519.1	alveolate_gregarine	459.0	397.0	40.1	459.0	46.0	alveolate_gregarine
+Dfa|NW_027461519.1|XP_075591124.1	Dfa|NW_027461519.1	alveolate_gregarine	1150.0	0.0		1150.0	41.0	alveolate_gregarine
+Dfa|NW_027461519.1|XP_075591125.1	Dfa|NW_027461519.1	alveolate_gregarine	215.0	88.2	27.5	215.0	40.7	alveolate_gregarine
+Dfa|NW_027461519.1|XP_075591126.1	Dfa|NW_027461519.1	alveolate_gregarine	202.0	154.0	39.6	202.0	49.7	alveolate_gregarine
+Dfa|NW_027461519.1|XP_075591127.1	Dfa|NW_027461519.1	alveolate_gregarine	523.0	466.0	59.8	523.0	66.6	alveolate_gregarine
+Dfa|NW_027461519.1|XP_075591128.1	Dfa|NW_027461519.1	alveolate_gregarine	192.0	142.0	37.6	192.0	46.5	alveolate_gregarine
+Dfa|NW_027461519.1|XP_075591129.1	Dfa|NW_027461519.1	alveolate_gregarine	249.0	163.0	42.2	249.0	58.9	alveolate_gregarine
+Dfa|NW_027461519.1|XP_075591130.1	Dfa|NW_027461519.1	alveolate_gregarine	173.0	161.0	38.5	173.0	35.7	alveolate_gregarine
+Dfa|NW_027461520.1|XP_075591131.1	Dfa|NW_027461520.1	alveolate_gregarine	310.0	255.0	66.8	310.0	75.6	alveolate_gregarine
+Dfa|NW_027461520.1|XP_075591133.1	Dfa|NW_027461520.1	alveolate_gregarine	656.0	546.0	52.6	656.0	61.2	alveolate_gregarine
+Dfa|NW_027461520.1|XP_075591134.1	Dfa|NW_027461520.1	alveolate_gregarine	540.0	503.0	63.0	540.0	69.2	alveolate_gregarine
+Dfa|NW_027461520.1|XP_075591135.1	Dfa|NW_027461520.1	alveolate_apicomplexan	288.0	263.0	47.9	288.0	49.3	alveolate_apicomplexan
+Dfa|NW_027461520.1|XP_075591132.1	Dfa|NW_027461520.1	chelicerate	74.3	74.3	69.1	71.2	78.7	alveolate_apicomplexan
+Dfa|NW_027461520.1|XP_075591136.1	Dfa|NW_027461520.1	alveolate_gregarine	607.0	501.0	47.9	607.0	57.3	alveolate_gregarine
+Dfa|NW_027461520.1|XP_075591137.1	Dfa|NW_027461520.1	alveolate_gregarine	231.0	179.0	27.3	231.0	29.6	alveolate_gregarine
+Dfa|NW_027461520.1|XP_075591138.1	Dfa|NW_027461520.1	alveolate_gregarine	982.0	953.0	59.6	982.0	59.6	alveolate_gregarine
+Dfa|NW_027461520.1|XP_075591139.1	Dfa|NW_027461520.1	alveolate_gregarine	848.0	724.0	56.6	848.0	62.2	alveolate_gregarine
+Dfa|NW_027461520.1|XP_075591140.1	Dfa|NW_027461520.1	alveolate_apicomplexan	75.1	0.0		75.1	29.4	alveolate_apicomplexan
+Dfa|NW_027461520.1|XP_075591141.1	Dfa|NW_027461520.1	alveolate_perkinsid	530.0	177.0	37.4	530.0	37.8	alveolate_perkinsid
+Dfa|NW_027461520.1|XP_075591142.1	Dfa|NW_027461520.1	amoebozoan	130.0	125.0	26.2	130.0	27.0	amoebozoan
+Dfa|NW_027461520.1|XP_075591143.1	Dfa|NW_027461520.1	alveolate_gregarine	224.0	174.0	35.2	224.0	52.2	alveolate_gregarine
+Dfa|NW_027461520.1|XP_075591144.1	Dfa|NW_027461520.1	alveolate_gregarine	210.0	0.0		210.0	52.7	alveolate_gregarine
+Dfa|NW_027461520.1|XP_075591145.1	Dfa|NW_027461520.1	alveolate_gregarine	266.0	179.0	40.1	266.0	48.6	alveolate_gregarine
+Dfa|NW_027461520.1|XP_075591146.1	Dfa|NW_027461520.1	fungus	53.5	46.2	58.1	53.5	32.3	fungus
+Dfa|NW_027461520.1|XP_075591147.1	Dfa|NW_027461520.1	alveolate_ciliate	107.0	105.0	30.8	107.0	31.2	alveolate_ciliate
+Dfa|NW_027461520.1|XP_075591148.1	Dfa|NW_027461520.1	alveolate_gregarine	199.0	186.0	51.2	199.0	49.7	alveolate_gregarine
+Dfa|NW_027461520.1|XP_075591149.1	Dfa|NW_027461520.1	alveolate_gregarine	377.0	315.0	53.6	377.0	63.4	alveolate_gregarine
+Dfa|NW_027461521.1|XP_075591171.1	Dfa|NW_027461521.1	alveolate_gregarine	929.0	780.0	58.4	929.0	64.6	alveolate_gregarine
+Dfa|NW_027461521.1|XP_075591155.1	Dfa|NW_027461521.1	alveolate_ciliate	336.0	336.0	39.4	336.0	39.4	alveolate_ciliate
+Dfa|NW_027461521.1|XP_075591156.1	Dfa|NW_027461521.1	alveolate_gregarine	403.0	327.0	54.7	403.0	67.1	alveolate_gregarine
+Dfa|NW_027461521.1|XP_075591152.1	Dfa|NW_027461521.1	alveolate_gregarine	612.0	572.0	60.4	612.0	69.6	alveolate_gregarine
+Dfa|NW_027461521.1|XP_075591150.1	Dfa|NW_027461521.1	alveolate_gregarine	302.0	190.0	29.2	302.0	37.8	alveolate_gregarine
+Dfa|NW_027461521.1|XP_075591154.1	Dfa|NW_027461521.1	alveolate_gregarine	444.0	147.0	28.2	444.0	61.4	alveolate_gregarine
+Dfa|NW_027461521.1|XP_075591157.1	Dfa|NW_027461521.1	alveolate_gregarine	511.0	360.0	30.8	511.0	37.5	alveolate_gregarine
+Dfa|NW_027461521.1|XP_075591158.1	Dfa|NW_027461521.1	alveolate_gregarine	278.0	254.0	53.2	278.0	55.8	alveolate_gregarine
+Dfa|NW_027461521.1|XP_075591159.1	Dfa|NW_027461521.1	alveolate_gregarine	264.0	224.0	58.4	264.0	65.6	alveolate_gregarine
+Dfa|NW_027461521.1|XP_075591160.1	Dfa|NW_027461521.1	alveolate_perkinsid	206.0	0.0		206.0	42.5	alveolate_perkinsid
+Dfa|NW_027461521.1|XP_075591161.1	Dfa|NW_027461521.1	alveolate_gregarine	107.0	52.0	32.4	107.0	40.1	alveolate_gregarine
+Dfa|NW_027461521.1|XP_075591162.1	Dfa|NW_027461521.1	alveolate_gregarine	63.9	59.3	25.5	63.9	34.4	alveolate_gregarine
+Dfa|NW_027461521.1|XP_075591163.1	Dfa|NW_027461521.1	alveolate_gregarine	580.0	251.0	31.9	580.0	45.1	alveolate_gregarine
+Dfa|NW_027461521.1|XP_075591164.1	Dfa|NW_027461521.1	alveolate_gregarine	557.0	537.0	61.0	557.0	64.2	alveolate_gregarine
+Dfa|NW_027461521.1|XP_075591165.1	Dfa|NW_027461521.1	alveolate_gregarine	823.0	722.0	58.2	823.0	66.8	alveolate_gregarine
+Dfa|NW_027461521.1|XP_075591153.1	Dfa|NW_027461521.1	alveolate_gregarine	295.0	238.0	59.0	295.0	71.7	alveolate_gregarine
+Dfa|NW_027461521.1|XP_075591167.1	Dfa|NW_027461521.1	alveolate_gregarine	410.0	208.0	33.1	410.0	36.4	alveolate_gregarine
+Dfa|NW_027461521.1|XP_075591151.1	Dfa|NW_027461521.1	alveolate_gregarine	268.0	189.0	49.7	268.0	62.9	alveolate_gregarine
+Dfa|NW_027461521.1|XP_075591168.1	Dfa|NW_027461521.1	alveolate_gregarine	507.0	416.0	64.6	507.0	80.4	alveolate_gregarine
+Dfa|NW_027461521.1|XP_075591169.1	Dfa|NW_027461521.1	alveolate_gregarine	79.0	50.4	27.7	79.0	32.7	alveolate_gregarine
+Dfa|NW_027461521.1|XP_075591170.1	Dfa|NW_027461521.1	alveolate_apicomplexan	120.0	100.0	27.0	120.0	33.8	alveolate_apicomplexan
+Dfa|NW_027461522.1|XP_075591176.1	Dfa|NW_027461522.1	alveolate_apicomplexan	1405.0	0.0		1405.0	30.4	alveolate_apicomplexan
+Dfa|NW_027461522.1|XP_075591177.1	Dfa|NW_027461522.1	alveolate_apicomplexan	340.0	285.0	30.6	340.0	33.6	alveolate_apicomplexan
+Dfa|NW_027461522.1|XP_075591178.1	Dfa|NW_027461522.1	alveolate_gregarine	113.0	87.8	28.7	113.0	39.1	alveolate_gregarine
+Dfa|NW_027461522.1|XP_075591180.1	Dfa|NW_027461522.1	alveolate_apicomplexan	380.0	338.0	50.4	380.0	55.2	alveolate_apicomplexan
+Dfa|NW_027461522.1|XP_075591181.1	Dfa|NW_027461522.1	alveolate_gregarine	378.0	306.0	39.8	378.0	54.7	alveolate_gregarine
+Dfa|NW_027461522.1|XP_075591182.1	Dfa|NW_027461522.1	alveolate_gregarine	206.0	154.0	41.4	206.0	53.2	alveolate_gregarine
+Dfa|NW_027461522.1|XP_075591173.1	Dfa|NW_027461522.1	alveolate_gregarine	230.0	218.0	63.3	230.0	64.9	alveolate_gregarine
+Dfa|NW_027461522.1|XP_075591183.1	Dfa|NW_027461522.1	alveolate_gregarine	957.0	523.0	42.9	957.0	64.0	alveolate_gregarine
+Dfa|NW_027461522.1|XP_075591184.1	Dfa|NW_027461522.1	alveolate_apicomplexan	52.8	0.0		52.8	77.8	alveolate_apicomplexan
+Dfa|NW_027461522.1|XP_075591185.1	Dfa|NW_027461522.1	alveolate_gregarine	387.0	273.0	37.6	387.0	44.0	alveolate_gregarine
+Dfa|NW_027461522.1|XP_075591187.1	Dfa|NW_027461522.1	chelicerate	69.7	69.7	36.3	62.8	37.0	fungus
+Dfa|NW_027461522.1|XP_075591188.1	Dfa|NW_027461522.1	alveolate_gregarine	357.0	330.0	53.2	357.0	57.6	alveolate_gregarine
+Dfa|NW_027461522.1|XP_075591175.1	Dfa|NW_027461522.1	alveolate_apicomplexan	519.0	479.0	63.8	519.0	68.1	alveolate_apicomplexan
+Dfa|NW_027461522.1|XP_075591189.1	Dfa|NW_027461522.1	alveolate_apicomplexan	293.0	268.0	61.7	293.0	63.9	alveolate_apicomplexan
+Dfa|NW_027461522.1|XP_075591174.1	Dfa|NW_027461522.1	alveolate_gregarine	631.0	550.0	66.0	631.0	71.8	alveolate_gregarine
+Dfa|NW_027461522.1|XP_075591190.1	Dfa|NW_027461522.1	alveolate_gregarine	168.0	145.0	47.0	168.0	49.1	alveolate_gregarine
+Dfa|NW_027461522.1|XP_075591191.1	Dfa|NW_027461522.1	alveolate_gregarine	135.0	123.0	28.2	135.0	25.1	alveolate_gregarine
+Dfa|NW_027461522.1|XP_075591192.1	Dfa|NW_027461522.1	alveolate_gregarine	304.0	298.0	76.4	304.0	80.0	alveolate_gregarine
+Dfa|NW_027461523.1|XP_075591193.1	Dfa|NW_027461523.1	chelicerate	120.0	120.0	34.5	107.0	29.9	amoebozoan
+Dfa|NW_027461523.1|XP_075591197.1	Dfa|NW_027461523.1	alveolate_gregarine	206.0	105.0	34.7	206.0	48.1	alveolate_gregarine
+Dfa|NW_027461523.1|XP_075591198.1	Dfa|NW_027461523.1	alveolate_perkinsid	157.0	136.0	36.8	157.0	42.3	alveolate_perkinsid
+Dfa|NW_027461523.1|XP_075591196.1	Dfa|NW_027461523.1	alveolate_apicomplexan	222.0	200.0	34.8	222.0	34.0	alveolate_apicomplexan
+Dfa|NW_027461523.1|XP_075591199.1	Dfa|NW_027461523.1	alveolate_perkinsid	146.0	126.0	37.8	146.0	41.6	alveolate_perkinsid
+Dfa|NW_027461523.1|XP_075591200.1	Dfa|NW_027461523.1	alveolate_gregarine	325.0	288.0	48.6	325.0	51.6	alveolate_gregarine
+Dfa|NW_027461523.1|XP_075591201.1	Dfa|NW_027461523.1	alveolate_gregarine	70.1	50.8	35.4	70.1	48.3	alveolate_gregarine
+Dfa|NW_027461523.1|XP_075591202.1	Dfa|NW_027461523.1	alveolate_gregarine	137.0	50.4	35.8	137.0	42.9	alveolate_gregarine
+Dfa|NW_027461523.1|XP_075591203.1	Dfa|NW_027461523.1	alveolate_gregarine	367.0	279.0	51.9	367.0	58.7	alveolate_gregarine
+Dfa|NW_027461523.1|XP_075591204.1	Dfa|NW_027461523.1	alveolate_gregarine	991.0	891.0	58.3	991.0	65.9	alveolate_gregarine
+Dfa|NW_027461523.1|XP_075591194.1	Dfa|NW_027461523.1	alveolate_gregarine	246.0	217.0	67.1	246.0	70.1	alveolate_gregarine
+Dfa|NW_027461523.1|XP_075591205.1	Dfa|NW_027461523.1	alveolate_gregarine	157.0	130.0	27.7	157.0	29.9	alveolate_gregarine
+Dfa|NW_027461523.1|XP_075591206.1	Dfa|NW_027461523.1	alveolate_apicomplexan	198.0	134.0	42.8	198.0	55.0	alveolate_apicomplexan
+Dfa|NW_027461523.1|XP_075591207.1	Dfa|NW_027461523.1	alveolate_gregarine	149.0	129.0	35.3	149.0	33.0	alveolate_gregarine
+Dfa|NW_027461523.1|XP_075591208.1	Dfa|NW_027461523.1	alveolate_gregarine	238.0	217.0	50.7	238.0	47.2	alveolate_gregarine
+Dfa|NW_027461523.1|XP_075591209.1	Dfa|NW_027461523.1	alveolate_gregarine	510.0	60.1	25.2	510.0	57.0	alveolate_gregarine
+Dfa|NW_027461523.1|XP_075591210.1	Dfa|NW_027461523.1	alveolate_gregarine	170.0	150.0	29.8	170.0	27.7	alveolate_gregarine
+Dfa|NW_027461523.1|XP_075591211.1	Dfa|NW_027461523.1	alveolate_gregarine	258.0	231.0	53.5	258.0	54.8	alveolate_gregarine
+Dfa|NW_027461523.1|XP_075591212.1	Dfa|NW_027461523.1	alveolate_gregarine	302.0	197.0	35.3	302.0	46.5	alveolate_gregarine
+Dfa|NW_027461523.1|XP_075591213.1	Dfa|NW_027461523.1	alveolate_apicomplexan	204.0	198.0	51.0	204.0	58.9	alveolate_apicomplexan
+Dfa|NW_027461523.1|XP_075591195.1	Dfa|NW_027461523.1	alveolate_gregarine	488.0	471.0	59.5	488.0	63.6	alveolate_gregarine
+Dfa|NW_027461524.1|XP_075591215.1	Dfa|NW_027461524.1	alveolate_gregarine	280.0	179.0	50.8	280.0	68.4	alveolate_gregarine
+Dfa|NW_027461524.1|XP_075591219.1	Dfa|NW_027461524.1	alveolate_gregarine	193.0	178.0	53.4	193.0	55.4	alveolate_gregarine
+Dfa|NW_027461524.1|XP_075591218.1	Dfa|NW_027461524.1	alveolate_gregarine	462.0	272.0	40.6	462.0	59.5	alveolate_gregarine
+Dfa|NW_027461524.1|XP_075591220.1	Dfa|NW_027461524.1	alveolate_gregarine	246.0	212.0	57.4	246.0	38.5	alveolate_gregarine
+Dfa|NW_027461524.1|XP_075591221.1	Dfa|NW_027461524.1	alveolate_gregarine	476.0	0.0		476.0	49.2	alveolate_gregarine
+Dfa|NW_027461524.1|XP_075591223.1	Dfa|NW_027461524.1	alveolate_gregarine	480.0	300.0	40.6	480.0	54.3	alveolate_gregarine
+Dfa|NW_027461524.1|XP_075591217.1	Dfa|NW_027461524.1	alveolate_gregarine	399.0	360.0	63.4	399.0	67.6	alveolate_gregarine
+Dfa|NW_027461524.1|XP_075591235.1	Dfa|NW_027461524.1	alveolate_gregarine	238.0	207.0	54.9	238.0	61.5	alveolate_gregarine
+Dfa|NW_027461524.1|XP_075591224.1	Dfa|NW_027461524.1	alveolate_gregarine	182.0	143.0	28.7	182.0	27.6	alveolate_gregarine
+Dfa|NW_027461524.1|XP_075591225.1	Dfa|NW_027461524.1	alveolate_gregarine	793.0	560.0	38.8	793.0	45.7	alveolate_gregarine
+Dfa|NW_027461524.1|XP_075591226.1	Dfa|NW_027461524.1	alveolate_gregarine	137.0	137.0	27.2	137.0	26.7	alveolate_gregarine
+Dfa|NW_027461524.1|XP_075591214.1	Dfa|NW_027461524.1	alveolate_gregarine	116.0	82.4	29.9	116.0	32.6	alveolate_gregarine
+Dfa|NW_027461524.1|XP_075591227.1	Dfa|NW_027461524.1	amoebozoan	254.0	231.0	28.9	254.0	31.3	amoebozoan
+Dfa|NW_027461524.1|XP_075591228.1	Dfa|NW_027461524.1	alveolate_gregarine	641.0	572.0	70.6	641.0	80.9	alveolate_gregarine
+Dfa|NW_027461524.1|XP_075591229.1	Dfa|NW_027461524.1	alveolate_gregarine	303.0	122.0	28.0	303.0	48.9	alveolate_gregarine
+Dfa|NW_027461524.1|XP_075591230.1	Dfa|NW_027461524.1	alveolate_gregarine	578.0	304.0	31.9	578.0	48.7	alveolate_gregarine
+Dfa|NW_027461524.1|XP_075591216.1	Dfa|NW_027461524.1	no hit	0.0	0.0		0.0		
+Dfa|NW_027461524.1|XP_075591231.1	Dfa|NW_027461524.1	alveolate_ciliate	239.0	54.3	33.0	239.0	51.1	alveolate_ciliate
+Dfa|NW_027461524.1|XP_075591232.1	Dfa|NW_027461524.1	alveolate_gregarine	503.0	379.0	51.0	503.0	63.3	alveolate_gregarine
+Dfa|NW_027461524.1|XP_075591233.1	Dfa|NW_027461524.1	chelicerate	197.0	197.0	45.9	196.0	45.4	alveolate_apicomplexan
+Dfa|NW_027461524.1|XP_075591234.1	Dfa|NW_027461524.1	alveolate_gregarine	248.0	241.0	45.2	248.0	44.0	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202802.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	537.0	499.0	63.2	537.0	68.9	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202761.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	358.0	323.0	62.4	358.0	67.3	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200431.1	Dpt2017|MQNO02000005.1	alveolate_apicomplexan	265.0	228.0	47.7	265.0	52.9	alveolate_apicomplexan
+Dpt2017|MQNO02000005.1|XP_027200402.1	Dpt2017|MQNO02000005.1	amoebozoan	276.0	248.0	44.5	276.0	47.0	amoebozoan
+Dpt2017|MQNO02000008.1|XP_027202795.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	608.0	503.0	48.3	608.0	57.5	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200340.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	211.0	196.0	51.5	211.0	55.3	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200369.1	Dpt2017|MQNO02000005.1	amoebozoan	58.9	58.5	39.7	58.9	44.7	amoebozoan
+Dpt2017|MQNO02000008.1|XP_027202827.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	251.0	244.0	32.3	251.0	29.2	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202893.1	Dpt2017|MQNO02000008.1	alveolate_apicomplexan	246.0	189.0	39.6	246.0	45.3	alveolate_apicomplexan
+Dpt2017|MQNO02000005.1|XP_027200368.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	564.0	421.0	48.7	564.0	64.5	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200444.1	Dpt2017|MQNO02000005.1	alveolate_ciliate	263.0	238.0	33.5	263.0	36.4	alveolate_ciliate
+Dpt2017|MQNO02000005.1|XP_027200370.1	Dpt2017|MQNO02000005.1	alveolate_apicomplexan	224.0	207.0	58.1	224.0	71.6	alveolate_apicomplexan
+Dpt2017|MQNO02000008.1|XP_027202861.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	349.0	296.0	47.6	349.0	54.2	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202805.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	171.0	88.6	33.0	171.0	39.0	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200382.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	555.0	423.0	46.1	555.0	57.8	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200409.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	392.0	318.0	42.8	392.0	48.7	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202810.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	196.0	145.0	46.1	196.0	55.8	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200362.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	880.0	280.0	31.3	880.0	53.5	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202882.1	Dpt2017|MQNO02000008.1	alveolate_ciliate	55.8	0.0		55.8	46.3	alveolate_ciliate
+Dpt2017|MQNO02000005.1|XP_027200419.1	Dpt2017|MQNO02000005.1	alveolate_apicomplexan	333.0	289.0	40.4	333.0	54.3	alveolate_apicomplexan
+Dpt2017|MQNO02000008.1|XP_027202772.1	Dpt2017|MQNO02000008.1	alveolate_apicomplexan	162.0	141.0	29.4	162.0	36.7	alveolate_apicomplexan
+Dpt2017|MQNO02000008.1|XP_027202889.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	234.0	229.0	51.7	234.0	54.6	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202866.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	370.0	306.0	49.4	370.0	50.8	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202886.1	Dpt2017|MQNO02000008.1	alveolate_apicomplexan	347.0	284.0	40.5	347.0	38.5	alveolate_apicomplexan
+Dpt2017|MQNO02000005.1|XP_027200405.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	141.0	129.0	29.8	141.0	28.8	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200374.1	Dpt2017|MQNO02000005.1	no hit	0.0	0.0		0.0		
+Dpt2017|MQNO02000008.1|XP_027202789.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	986.0	952.0	57.2	986.0	59.0	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202817.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	253.0	185.0	32.8	253.0	34.4	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202777.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	246.0	129.0	46.9	246.0	75.3	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200413.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	139.0	92.4	32.7	139.0	40.2	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200414.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	387.0	183.0	36.7	387.0	60.8	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202815.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	496.0	0.0		496.0	67.0	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200446.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	322.0	67.8	26.7	322.0	62.2	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200390.1	Dpt2017|MQNO02000005.1	fungus	67.0	62.0	47.8	67.0	50.0	fungus
+Dpt2017|MQNO02000008.1|XP_027202851.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	322.0	191.0	36.7	322.0	39.7	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202863.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	172.0	118.0	33.8	172.0	40.2	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202884.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	525.0	395.0	49.3	525.0	60.6	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202764.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	309.0	256.0	67.4	309.0	75.1	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200400.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	373.0	304.0	38.7	373.0	44.0	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202873.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	151.0	116.0	27.5	151.0	28.1	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202859.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	102.0	92.8	32.9	102.0	32.8	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200365.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	1364.0	1079.0	51.7	1364.0	62.2	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200411.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	591.0	428.0	50.1	591.0	64.4	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200404.1	Dpt2017|MQNO02000005.1	no hit	0.0	0.0		0.0		
+Dpt2017|MQNO02000008.1|XP_027202785.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	823.0	692.0	52.8	823.0	62.8	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202766.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	312.0	269.0	54.3	312.0	63.5	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200394.1	Dpt2017|MQNO02000005.1	fungus	185.0	182.0	58.8	185.0	58.2	fungus
+Dpt2017|MQNO02000008.1|XP_027202790.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	268.0	0.0		268.0	51.0	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202776.1	Dpt2017|MQNO02000008.1	alveolate_ciliate	57.0	54.7	43.2	57.0	48.5	alveolate_ciliate
+Dpt2017|MQNO02000005.1|XP_027200393.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	191.0	118.0	34.5	191.0	43.3	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202871.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	568.0	353.0	30.2	568.0	35.3	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202847.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	1382.0	1055.0	48.1	1382.0	58.3	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202819.1	Dpt2017|MQNO02000008.1	alveolate_apicomplexan	573.0	560.0	53.4	573.0	51.9	alveolate_apicomplexan
+Dpt2017|MQNO02000008.1|XP_027202870.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	543.0	473.0	46.1	543.0	53.6	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200421.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	243.0	171.0	39.4	243.0	45.9	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202765.1	Dpt2017|MQNO02000008.1	alveolate_perkinsid	398.0	378.0	57.7	398.0	58.6	alveolate_perkinsid
+Dpt2017|MQNO02000005.1|XP_027200437.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	243.0	205.0	34.2	243.0	38.8	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200345.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	275.0	255.0	65.4	275.0	71.5	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202834.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	219.0	139.0	34.6	219.0	34.6	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202837.1	Dpt2017|MQNO02000008.1	alveolate_perkinsid	410.0	384.0	39.7	410.0	42.0	alveolate_perkinsid
+Dpt2017|MQNO02000008.1|XP_027202876.1	Dpt2017|MQNO02000008.1	chelicerate	219.0	219.0	37.0	215.0	35.4	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202874.1	Dpt2017|MQNO02000008.1	alveolate_perkinsid	169.0	144.0	42.5	169.0	46.2	alveolate_perkinsid
+Dpt2017|MQNO02000005.1|XP_027200356.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	353.0	290.0	49.1	353.0	51.0	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200443.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	531.0	365.0	42.0	531.0	57.5	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200378.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	75.1	68.6	32.1	75.1	30.9	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202865.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	322.0	234.0	43.9	322.0	46.8	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200385.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	513.0	410.0	46.7	513.0	51.5	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202807.1	Dpt2017|MQNO02000008.1	chelicerate	512.0	512.0	47.0	505.0	46.9	fungus
+Dpt2017|MQNO02000008.1|XP_027202856.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	461.0	94.0	29.4	461.0	43.0	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200434.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	314.0	290.0	68.4	314.0	70.7	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200344.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	87.8	87.0	60.9	87.8	50.0	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202788.1	Dpt2017|MQNO02000008.1	alveolate_apicomplexan	483.0	337.0	41.8	483.0	50.1	alveolate_apicomplexan
+Dpt2017|MQNO02000008.1|XP_027202848.1	Dpt2017|MQNO02000008.1	alveolate_ciliate	84.0	83.2	36.0	84.0	35.5	alveolate_ciliate
+Dpt2017|MQNO02000008.1|XP_027202816.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	501.0	444.0	55.2	501.0	58.4	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202769.1	Dpt2017|MQNO02000008.1	alveolate_ciliate	82.8	82.4	24.3	82.8	28.5	alveolate_ciliate
+Dpt2017|MQNO02000008.1|XP_027202809.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	308.0	219.0	48.1	308.0	52.9	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200429.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	216.0	196.0	34.6	216.0	38.3	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200358.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	431.0	355.0	52.3	431.0	58.6	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202811.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	493.0	391.0	41.8	493.0	44.5	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200351.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	367.0	236.0	24.1	367.0	30.2	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202836.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	702.0	228.0	26.6	702.0	48.8	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202779.1	Dpt2017|MQNO02000008.1	no hit	0.0	0.0		0.0		
+Dpt2017|MQNO02000008.1|XP_027202839.1	Dpt2017|MQNO02000008.1	alveolate_apicomplexan	468.0	427.0	46.7	468.0	39.0	alveolate_apicomplexan
+Dpt2017|MQNO02000008.1|XP_027202808.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	444.0	251.0	40.0	444.0	33.6	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202832.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	399.0	348.0	40.9	399.0	38.7	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202852.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	273.0	200.0	35.5	273.0	42.9	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200350.1	Dpt2017|MQNO02000005.1	chelicerate	143.0	143.0	41.8	137.0	38.9	fungus
+Dpt2017|MQNO02000008.1|XP_027202862.1	Dpt2017|MQNO02000008.1	chelicerate	323.0	323.0	38.5	322.0	41.2	alveolate_apicomplexan
+Dpt2017|MQNO02000008.1|XP_027202773.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	221.0	176.0	35.2	221.0	51.6	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200341.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	180.0	174.0	45.8	180.0	47.8	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202826.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	295.0	217.0	32.9	295.0	30.1	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200372.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	125.0	78.2	40.4	125.0	65.9	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202797.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	255.0	221.0	49.8	255.0	57.9	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200366.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	261.0	230.0	52.0	261.0	58.7	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202885.1	Dpt2017|MQNO02000008.1	chelicerate	196.0	196.0	45.9	194.0	44.5	alveolate_apicomplexan
+Dpt2017|MQNO02000008.1|XP_027202868.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	1010.0	202.0	24.9	1010.0	46.6	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202775.1	Dpt2017|MQNO02000008.1	fungus	84.7	76.3	30.4	84.7	34.4	fungus
+Dpt2017|MQNO02000008.1|XP_027202883.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	819.0	371.0	32.5	819.0	51.1	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202813.1	Dpt2017|MQNO02000008.1	alveolate_apicomplexan	421.0	122.0	24.7	421.0	29.9	alveolate_apicomplexan
+Dpt2017|MQNO02000008.1|XP_027202793.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	229.0	182.0	27.1	229.0	29.5	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202891.1	Dpt2017|MQNO02000008.1	chelicerate	799.0	799.0	65.2	778.0	62.7	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200347.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	443.0	394.0	50.8	443.0	56.3	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200373.1	Dpt2017|MQNO02000005.1	fungus	72.8	0.0		72.8	38.7	fungus
+Dpt2017|MQNO02000005.1|XP_027200420.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	84.7	0.0		84.7	61.5	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200422.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	571.0	474.0	44.4	571.0	52.7	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200363.1	Dpt2017|MQNO02000005.1	fungus	228.0	204.0	45.8	228.0	48.0	fungus
+Dpt2017|MQNO02000008.1|XP_027202878.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	200.0	174.0	37.3	200.0	39.8	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202881.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	303.0	124.0	27.8	303.0	48.6	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202830.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	465.0	349.0	41.2	465.0	48.1	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200399.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	203.0	161.0	36.3	203.0	52.7	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200406.1	Dpt2017|MQNO02000005.1	alveolate_apicomplexan	378.0	336.0	68.3	378.0	72.8	alveolate_apicomplexan
+Dpt2017|MQNO02000008.1|XP_027202820.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	510.0	436.0	46.4	510.0	52.9	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202818.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	344.0	273.0	49.3	344.0	54.3	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202849.1	Dpt2017|MQNO02000008.1	fungus	244.0	223.0	51.2	244.0	55.3	fungus
+Dpt2017|MQNO02000005.1|XP_027200354.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	191.0	137.0	39.7	191.0	51.5	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200380.1	Dpt2017|MQNO02000005.1	no hit	0.0	0.0		0.0		
+Dpt2017|MQNO02000005.1|XP_027200384.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	43.9	0.0		43.9	57.1	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202825.1	Dpt2017|MQNO02000008.1	fungus	198.0	160.0	31.8	198.0	37.4	fungus
+Dpt2017|MQNO02000008.1|XP_027202869.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	525.0	325.0	40.6	525.0	53.6	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200424.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	254.0	215.0	49.1	254.0	54.2	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200388.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	310.0	268.0	41.1	310.0	47.7	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202840.1	Dpt2017|MQNO02000008.1	amoebozoan	370.0	0.0		370.0	40.9	amoebozoan
+Dpt2017|MQNO02000008.1|XP_027202828.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	355.0	330.0	53.1	355.0	53.9	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202786.1	Dpt2017|MQNO02000008.1	alveolate_apicomplexan	122.0	92.4	25.9	122.0	28.8	alveolate_apicomplexan
+Dpt2017|MQNO02000008.1|XP_027202806.1	Dpt2017|MQNO02000008.1	alveolate_apicomplexan	83.6	0.0		83.6	28.8	alveolate_apicomplexan
+Dpt2017|MQNO02000005.1|XP_027200342.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	489.0	381.0	48.8	489.0	56.5	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200339.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	372.0	330.0	62.0	372.0	69.3	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200387.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	174.0	119.0	32.8	174.0	49.7	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202829.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	102.0	101.0	58.7	102.0	68.6	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202858.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	417.0	234.0	37.2	417.0	51.7	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202796.1	Dpt2017|MQNO02000008.1	amoebozoan	152.0	144.0	38.0	152.0	39.9	amoebozoan
+Dpt2017|MQNO02000005.1|XP_027200427.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	402.0	317.0	50.1	402.0	58.1	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200375.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	788.0	304.0	37.4	788.0	44.1	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200440.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	194.0	188.0	76.1	194.0	81.8	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202857.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	165.0	160.0	40.0	165.0	37.8	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202760.1	Dpt2017|MQNO02000008.1	alveolate_apicomplexan	276.0	238.0	40.7	276.0	42.0	alveolate_apicomplexan
+Dpt2017|MQNO02000008.1|XP_027202845.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	48.5	0.0		48.5	45.5	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202841.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	709.0	502.0	38.9	709.0	49.3	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202768.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	193.0	180.0	52.2	193.0	50.5	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202791.1	Dpt2017|MQNO02000008.1	amoebozoan	86.7	63.9	36.5	86.7	38.9	amoebozoan
+Dpt2017|MQNO02000005.1|XP_027200416.1	Dpt2017|MQNO02000005.1	alveolate_ciliate	95.5	85.5	55.1	95.5	62.9	alveolate_ciliate
+Dpt2017|MQNO02000008.1|XP_027202778.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	410.0	332.0	46.0	410.0	53.7	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202835.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	74.7	63.9	31.0	74.7	38.4	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202782.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	353.0	172.0	39.4	353.0	64.5	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202770.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	427.0	292.0	35.5	427.0	42.5	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200398.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	52.0	49.7	47.5	52.0	56.9	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202880.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	341.0	309.0	61.4	341.0	67.5	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200415.1	Dpt2017|MQNO02000005.1	no hit	0.0	0.0		0.0		
+Dpt2017|MQNO02000005.1|XP_027200343.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	925.0	390.0	34.7	925.0	57.7	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200383.1	Dpt2017|MQNO02000005.1	alveolate_perkinsid	173.0	162.0	47.1	173.0	58.9	alveolate_perkinsid
+Dpt2017|MQNO02000008.1|XP_027202762.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	235.0	209.0	55.8	235.0	61.5	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200423.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	553.0	353.0	50.4	553.0	66.9	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200401.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	1252.0	927.0	45.4	1252.0	54.8	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200407.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	77.0	60.8	31.6	77.0	69.4	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202812.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	803.0	580.0	40.0	803.0	49.0	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202781.1	Dpt2017|MQNO02000008.1	amoebozoan	132.0	129.0	27.0	132.0	26.8	amoebozoan
+Dpt2017|MQNO02000008.1|XP_027202801.1	Dpt2017|MQNO02000008.1	no hit	0.0	0.0		0.0		
+Dpt2017|MQNO02000005.1|XP_027200392.1	Dpt2017|MQNO02000005.1	no hit	0.0	0.0		0.0		
+Dpt2017|MQNO02000005.1|XP_027200371.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	459.0	402.0	43.3	459.0	44.7	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200353.1	Dpt2017|MQNO02000005.1	amoebozoan	281.0	279.0	56.2	281.0	56.2	amoebozoan
+Dpt2017|MQNO02000008.1|XP_027202850.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	296.0	254.0	41.4	296.0	48.4	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200379.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	428.0	0.0		428.0	50.5	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200403.1	Dpt2017|MQNO02000005.1	alveolate_apicomplexan	442.0	397.0	52.4	442.0	57.0	alveolate_apicomplexan
+Dpt2017|MQNO02000008.1|XP_027202767.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	214.0	166.0	46.0	214.0	57.3	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200395.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	85.1	75.5	48.1	85.1	55.3	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200396.1	Dpt2017|MQNO02000005.1	alveolate_perkinsid	80.9	61.6	31.3	80.9	32.9	alveolate_perkinsid
+Dpt2017|MQNO02000005.1|XP_027200430.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	149.0	114.0	35.2	149.0	39.3	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202821.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	253.0	240.0	41.4	253.0	42.6	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202853.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	370.0	318.0	67.7	370.0	73.7	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202780.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	563.0	469.0	47.2	563.0	52.6	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200389.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	321.0	306.0	57.3	321.0	59.4	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202831.1	Dpt2017|MQNO02000008.1	alveolate_apicomplexan	229.0	214.0	54.1	229.0	67.6	alveolate_apicomplexan
+Dpt2017|MQNO02000008.1|XP_027202854.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	166.0	127.0	35.0	166.0	38.9	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202888.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	188.0	178.0	40.5	188.0	36.9	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200359.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	178.0	160.0	42.6	178.0	40.6	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200436.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	268.0	193.0	41.5	268.0	53.3	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200352.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	520.0	426.0	47.4	520.0	55.4	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200376.1	Dpt2017|MQNO02000005.1	fungus	315.0	304.0	52.6	315.0	52.4	fungus
+Dpt2017|MQNO02000008.1|XP_027202783.1	Dpt2017|MQNO02000008.1	alveolate_apicomplexan	88.2	51.6	28.5	88.2	32.6	alveolate_apicomplexan
+Dpt2017|MQNO02000008.1|XP_027202798.1	Dpt2017|MQNO02000008.1	alveolate_apicomplexan	217.0	155.0	40.0	217.0	50.2	alveolate_apicomplexan
+Dpt2017|MQNO02000008.1|XP_027202843.1	Dpt2017|MQNO02000008.1	alveolate_apicomplexan	182.0	169.0	54.0	182.0	55.3	alveolate_apicomplexan
+Dpt2017|MQNO02000005.1|XP_027200433.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	67.4	57.0	26.1	67.4	60.3	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202823.1	Dpt2017|MQNO02000008.1	alveolate_ciliate	54.7	50.8	34.4	54.7	42.1	alveolate_ciliate
+Dpt2017|MQNO02000008.1|XP_027202846.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	774.0	525.0	51.1	774.0	57.0	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202824.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	187.0	164.0	38.5	187.0	39.7	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202875.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	769.0	541.0	38.4	769.0	45.8	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200410.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	217.0	202.0	41.1	217.0	41.1	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200442.1	Dpt2017|MQNO02000005.1	alveolate_perkinsid	318.0	298.0	47.0	318.0	59.6	alveolate_perkinsid
+Dpt2017|MQNO02000005.1|XP_027200447.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	256.0	225.0	65.2	256.0	75.8	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202892.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	162.0	154.0	81.6	162.0	82.7	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202822.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	235.0	176.0	47.7	235.0	45.1	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200435.1	Dpt2017|MQNO02000005.1	alveolate_apicomplexan	159.0	136.0	45.5	159.0	49.4	alveolate_apicomplexan
+Dpt2017|MQNO02000005.1|XP_027200432.1	Dpt2017|MQNO02000005.1	alveolate_apicomplexan	422.0	397.0	56.0	422.0	58.7	alveolate_apicomplexan
+Dpt2017|MQNO02000005.1|XP_027200425.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	207.0	186.0	56.1	207.0	60.1	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202890.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	547.0	499.0	65.9	547.0	69.8	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200355.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	484.0	320.0	43.9	484.0	59.2	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200448.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	164.0	157.0	39.6	164.0	39.1	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202842.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	1147.0	655.0	40.2	1147.0	43.4	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200348.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	318.0	243.0	44.5	318.0	47.6	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200364.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	86.3	71.6	26.4	86.3	50.0	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200391.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	51.6	49.7	39.3	51.6	36.4	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200361.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	308.0	232.0	37.4	308.0	48.4	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202872.1	Dpt2017|MQNO02000008.1	chelicerate	155.0	155.0	45.8	152.0	43.5	alveolate_perkinsid
+Dpt2017|MQNO02000008.1|XP_027202800.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	439.0	323.0	46.0	439.0	55.7	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200441.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	53.9	0.0		53.9	42.9	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202787.1	Dpt2017|MQNO02000008.1	no hit	0.0	0.0		0.0		
+Dpt2017|MQNO02000008.1|XP_027202792.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	520.0	275.0	34.1	520.0	51.1	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200412.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	934.0	715.0	42.4	934.0	53.4	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200445.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	464.0	271.0	42.7	464.0	63.7	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202879.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	499.0	423.0	50.6	499.0	59.6	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202864.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	521.0	299.0	37.9	521.0	54.8	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200349.1	Dpt2017|MQNO02000005.1	alveolate_perkinsid	167.0	151.0	44.3	167.0	46.3	alveolate_perkinsid
+Dpt2017|MQNO02000005.1|XP_027200381.1	Dpt2017|MQNO02000005.1	alveolate_perkinsid	377.0	0.0		377.0	38.7	alveolate_perkinsid
+Dpt2017|MQNO02000005.1|XP_027200426.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	144.0	119.0	51.6	144.0	53.6	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202771.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	297.0	0.0		297.0	48.0	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202799.1	Dpt2017|MQNO02000008.1	alveolate_apicomplexan	368.0	343.0	43.6	368.0	45.3	alveolate_apicomplexan
+Dpt2017|MQNO02000005.1|XP_027200418.1	Dpt2017|MQNO02000005.1	alveolate_apicomplexan	384.0	347.0	50.0	384.0	58.2	alveolate_apicomplexan
+Dpt2017|MQNO02000008.1|XP_027202838.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	269.0	0.0		269.0	65.7	alveolate_gregarine
+Dpt2017|MQNO02000005.1|XP_027200360.1	Dpt2017|MQNO02000005.1	alveolate_gregarine	378.0	311.0	66.5	378.0	75.9	alveolate_gregarine
+Dpt2017|MQNO02000008.1|XP_027202803.1	Dpt2017|MQNO02000008.1	alveolate_gregarine	658.0	543.0	52.2	658.0	61.2	alveolate_gregarine
+Dfa_host|NC_134682.1|XP_046912567.2	Dfa_host|NC_134682.1	chelicerate	626.0	626.0	85.8	360.0	51.0	amoebozoan
+Dfa_host|NC_134679.1|XP_046918097.1	Dfa_host|NC_134679.1	chelicerate	256.0	256.0	83.4	79.3	49.4	amoebozoan
+Dfa_host|NC_134678.1|XP_046918756.1	Dfa_host|NC_134678.1	chelicerate	1282.0	1282.0	77.6	0.0		
+Dfa_host|NC_134677.1|XP_046912256.1	Dfa_host|NC_134677.1	chelicerate	409.0	409.0	92.2	0.0		
+Dfa_host|NC_134685.1|XP_075590327.1	Dfa_host|NC_134685.1	chelicerate	976.0	976.0	62.5	0.0		
+Dfa_host|NC_134682.1|XP_046912723.2	Dfa_host|NC_134682.1	chelicerate	474.0	474.0	97.0	231.0	51.7	amoebozoan
+Dfa_host|NC_134680.1|XP_075586932.1	Dfa_host|NC_134680.1	no hit	0.0	0.0		0.0		
+Dfa_host|NC_134678.1|XP_046916278.1	Dfa_host|NC_134678.1	chelicerate	1050.0	1050.0	69.4	0.0		
+Dfa_host|NC_134680.1|XP_075586914.1	Dfa_host|NC_134680.1	chelicerate	72.0	72.0	53.4	0.0		
+Dfa_host|NC_134679.1|XP_046914626.2	Dfa_host|NC_134679.1	chelicerate	872.0	872.0	77.1	0.0		
+Dfa_host|NC_134682.1|XP_046912374.2	Dfa_host|NC_134682.1	chelicerate	1685.0	1685.0	83.1	148.0	32.7	alveolate_ciliate
+Dfa_host|NC_134678.1|XP_046919561.2	Dfa_host|NC_134678.1	chelicerate	146.0	146.0	54.5	0.0		
+Dfa_host|NC_134680.1|XP_046908457.1	Dfa_host|NC_134680.1	chelicerate	456.0	456.0	69.9	95.5	36.0	amoebozoan
+Dfa_host|NC_134683.1|XP_075588560.1	Dfa_host|NC_134683.1	chelicerate	280.0	280.0	68.7	0.0		
+Dfa_host|NC_134680.1|XP_046908195.2	Dfa_host|NC_134680.1	chelicerate	2535.0	2535.0	80.2	0.0		
+Dfa_host|NC_134681.1|XP_046919810.2	Dfa_host|NC_134681.1	chelicerate	1088.0	1088.0	76.0	0.0		
+Dfa_host|NC_134678.1|XP_046913012.1	Dfa_host|NC_134678.1	chelicerate	390.0	390.0	82.8	168.0	51.6	amoebozoan
+Dfa_host|NC_134678.1|XP_046918635.1	Dfa_host|NC_134678.1	chelicerate	629.0	629.0	65.9	143.0	33.1	amoebozoan
+Dfa_host|NC_134679.1|XP_046913847.1	Dfa_host|NC_134679.1	chelicerate	430.0	430.0	81.4	56.6	22.9	fungus
+Dfa_host|NC_134682.1|XP_046912568.2	Dfa_host|NC_134682.1	chelicerate	527.0	527.0	89.6	74.3	24.6	alveolate_ciliate
+Dfa_host|NC_134685.1|XP_046917451.2	Dfa_host|NC_134685.1	chelicerate	671.0	671.0	74.6	0.0		
+Dfa_host|NC_134679.1|XP_046914310.1	Dfa_host|NC_134679.1	chelicerate	529.0	529.0	89.2	96.7	30.0	alveolate_ciliate
+Dfa_host|NC_134679.1|XP_046913699.2	Dfa_host|NC_134679.1	chelicerate	1148.0	1148.0	73.6	0.0		
+Dfa_host|NC_134684.1|XP_075589675.1	Dfa_host|NC_134684.1	chelicerate	330.0	330.0	68.0	0.0		
+Dfa_host|NC_134684.1|XP_046915805.2	Dfa_host|NC_134684.1	chelicerate	1060.0	1060.0	75.2	0.0		
+Dfa_host|NC_134680.1|XP_046920404.1	Dfa_host|NC_134680.1	chelicerate	720.0	720.0	90.4	0.0		
+Dfa_host|NC_134683.1|XP_046916515.2	Dfa_host|NC_134683.1	chelicerate	681.0	681.0	67.6	0.0		
+Dfa_host|NC_134677.1|XP_046911002.1	Dfa_host|NC_134677.1	chelicerate	405.0	405.0	99.0	290.0	73.0	fungus
+Dfa_host|NC_134678.1|XP_046908482.2	Dfa_host|NC_134678.1	chelicerate	1019.0	1019.0	77.4	0.0		
+Dfa_host|NC_134683.1|XP_046916704.1	Dfa_host|NC_134683.1	chelicerate	175.0	175.0	50.2	0.0		
+Dfa_host|NC_134685.1|XP_046917439.1	Dfa_host|NC_134685.1	chelicerate	229.0	229.0	77.6	102.0	54.3	amoebozoan
+Dfa_host|NC_134685.1|XP_075590450.1	Dfa_host|NC_134685.1	chelicerate	3953.0	3953.0	79.7	0.0		
+Dfa_host|NC_134682.1|XP_075587734.1	Dfa_host|NC_134682.1	chelicerate	737.0	737.0	71.2	0.0		
+Dfa_host|NC_134677.1|XP_046912131.2	Dfa_host|NC_134677.1	chelicerate	567.0	567.0	70.2	0.0		
+Dfa_host|NC_134677.1|XP_075584607.1	Dfa_host|NC_134677.1	chelicerate	355.0	355.0	97.8	184.0	50.6	fungus
+Dfa_host|NC_134680.1|XP_046909493.2	Dfa_host|NC_134680.1	chelicerate	245.0	245.0	77.4	93.6	34.7	alveolate_perkinsid
+Dfa_host|NC_134682.1|XP_046913435.1	Dfa_host|NC_134682.1	chelicerate	426.0	426.0	73.2	60.5	22.9	amoebozoan
+Dfa_host|NC_134681.1|XP_046919010.2	Dfa_host|NC_134681.1	chelicerate	2245.0	2245.0	74.4	0.0		
+Dfa_host|NC_134677.1|XP_046910848.1	Dfa_host|NC_134677.1	chelicerate	898.0	898.0	75.6	0.0		
+Dfa_host|NC_134685.1|XP_046917335.2	Dfa_host|NC_134685.1	chelicerate	841.0	841.0	74.0	98.2	26.1	fungus
+Dfa_host|NC_134678.1|XP_075591814.1	Dfa_host|NC_134678.1	chelicerate	1004.0	1004.0	88.4	0.0		
+Dfa_host|NC_134681.1|XP_046917499.1	Dfa_host|NC_134681.1	chelicerate	1486.0	1486.0	87.4	525.0	39.7	fungus
+Dfa_host|NC_134680.1|XP_046908964.2	Dfa_host|NC_134680.1	chelicerate	384.0	384.0	80.9	0.0		
+Dfa_host|NC_134679.1|XP_046914643.2	Dfa_host|NC_134679.1	chelicerate	1246.0	1246.0	82.3	0.0		
+Dfa_host|NC_134682.1|XP_046912733.2	Dfa_host|NC_134682.1	chelicerate	879.0	879.0	93.0	134.0	30.2	alveolate_ciliate
+Dfa_host|NC_134678.1|XP_046919369.2	Dfa_host|NC_134678.1	chelicerate	575.0	575.0	77.6	146.0	30.2	amoebozoan
+Dfa_host|NC_134677.1|XP_075589478.1	Dfa_host|NC_134677.1	chelicerate	755.0	755.0	92.1	67.0	22.8	fungus
+Dfa_host|NC_134677.1|XP_046909968.1	Dfa_host|NC_134677.1	chelicerate	241.0	241.0	73.1	66.6	32.1	fungus
+Dfa_host|NC_134680.1|XP_075586374.1	Dfa_host|NC_134680.1	chelicerate	1274.0	1274.0	81.5	0.0		
+Dfa_host|NC_134680.1|XP_046920395.2	Dfa_host|NC_134680.1	chelicerate	288.0	288.0	56.8	0.0		
+Dfa_host|NC_134679.1|XP_046918078.2	Dfa_host|NC_134679.1	chelicerate	913.0	913.0	82.4	58.2	32.5	amoebozoan
+Dfa_host|NC_134682.1|XP_046913298.1	Dfa_host|NC_134682.1	chelicerate	105.0	105.0	60.0	0.0		
+Dfa_host|NC_134680.1|XP_046909733.2	Dfa_host|NC_134680.1	chelicerate	772.0	772.0	97.7	0.0		
+Dfa_host|NC_134680.1|XP_075586570.1	Dfa_host|NC_134680.1	chelicerate	497.0	497.0	85.0	69.7	30.9	fungus
+Dfa_host|NC_134679.1|XP_046917980.2	Dfa_host|NC_134679.1	chelicerate	939.0	939.0	73.3	0.0		
+Dfa_host|NC_134685.1|XP_075590382.1	Dfa_host|NC_134685.1	no hit	0.0	0.0		0.0		
+Dfa_host|NC_134679.1|XP_046913528.2	Dfa_host|NC_134679.1	chelicerate	1079.0	1079.0	79.8	0.0		
+Dfa_host|NC_134680.1|XP_046920510.2	Dfa_host|NC_134680.1	chelicerate	1321.0	1321.0	79.8	0.0		
+Dfa_host|NC_134682.1|XP_075588386.1	Dfa_host|NC_134682.1	chelicerate	1865.0	1865.0	87.7	87.4	23.5	alveolate_ciliate
+Dfa_host|NC_134679.1|XP_046914557.2	Dfa_host|NC_134679.1	chelicerate	349.0	349.0	73.2	0.0		
+Dfa_host|NC_134680.1|XP_075586053.1	Dfa_host|NC_134680.1	chelicerate	604.0	604.0	83.4	0.0		
+Dfa_host|NC_134678.1|XP_075592186.1	Dfa_host|NC_134678.1	chelicerate	1247.0	1247.0	73.1	0.0		
+Dfa_host|NC_134677.1|XP_046911702.2	Dfa_host|NC_134677.1	chelicerate	636.0	636.0	85.9	77.8	24.7	amoebozoan
+Dfa_host|NC_134686.1|XP_046920646.1	Dfa_host|NC_134686.1	chelicerate	427.0	427.0	83.4	87.8	25.1	amoebozoan
+Dfa_host|NC_134681.1|XP_046911379.2	Dfa_host|NC_134681.1	no hit	0.0	0.0		0.0		
+Dfa_host|NC_134680.1|XP_046908935.1	Dfa_host|NC_134680.1	chelicerate	2211.0	2211.0	73.4	0.0		
+Dfa_host|NC_134686.1|XP_046920555.2	Dfa_host|NC_134686.1	chelicerate	488.0	488.0	93.8	0.0		
+Dfa_host|NC_134681.1|XP_046919801.2	Dfa_host|NC_134681.1	chelicerate	1506.0	1506.0	73.6	86.3	23.4	amoebozoan
+Dfa_host|NC_134686.1|XP_075590926.1	Dfa_host|NC_134686.1	chelicerate	4235.0	4235.0	90.2	537.0	25.4	amoebozoan
+Dfa_host|NC_134683.1|XP_046916612.1	Dfa_host|NC_134683.1	chelicerate	802.0	802.0	83.5	102.0	27.1	alveolate_perkinsid
+Dfa_host|NC_134678.1|XP_046920016.2	Dfa_host|NC_134678.1	chelicerate	803.0	803.0	80.4	94.4	21.7	amoebozoan
+Dfa_host|NC_134678.1|XP_075584672.1	Dfa_host|NC_134678.1	chelicerate	307.0	307.0	57.0	0.0		
+Dfa_host|NC_134682.1|XP_046912796.2	Dfa_host|NC_134682.1	chelicerate	769.0	769.0	75.3	0.0		
+Dfa_host|NC_134678.1|XP_046917952.1	Dfa_host|NC_134678.1	chelicerate	1368.0	1368.0	89.4	810.0	52.6	amoebozoan
+Dfa_host|NC_134677.1|XP_046910196.2	Dfa_host|NC_134677.1	chelicerate	518.0	518.0	61.0	0.0		
+Dfa_host|NC_134677.1|XP_046910844.2	Dfa_host|NC_134677.1	chelicerate	500.0	500.0	73.1	0.0		
+Dfa_host|NC_134677.1|XP_046911646.2	Dfa_host|NC_134677.1	chelicerate	1336.0	1336.0	81.8	0.0		
+Dfa_host|NC_134680.1|XP_075586470.1	Dfa_host|NC_134680.1	chelicerate	115.0	115.0	83.3	75.9	66.7	alveolate_ciliate
+Dfa_host|NC_134679.1|XP_046914619.1	Dfa_host|NC_134679.1	chelicerate	304.0	304.0	82.9	0.0		
+Dfa_host|NC_134680.1|XP_075586394.1	Dfa_host|NC_134680.1	chelicerate	649.0	649.0	67.6	98.2	42.6	amoebozoan
+Dfa_host|NC_134684.1|XP_046915276.2	Dfa_host|NC_134684.1	chelicerate	2378.0	2378.0	58.9	0.0		
+Dfa_host|NC_134679.1|XP_046918029.1	Dfa_host|NC_134679.1	chelicerate	481.0	481.0	91.3	142.0	38.5	fungus
+Dfa_host|NC_134677.1|XP_046911667.2	Dfa_host|NC_134677.1	chelicerate	793.0	793.0	78.8	0.0		
+Dfa_host|NC_134681.1|XP_075587604.1	Dfa_host|NC_134681.1	chelicerate	1509.0	1509.0	78.4	0.0		
+Dfa_host|NC_134679.1|XP_075585040.1	Dfa_host|NC_134679.1	chelicerate	1156.0	1156.0	91.4	478.0	44.2	fungus
+Dfa_host|NC_134678.1|XP_046909375.1	Dfa_host|NC_134678.1	chelicerate	587.0	587.0	93.8	0.0		
+Dfa_host|NC_134685.1|XP_046917278.1	Dfa_host|NC_134685.1	chelicerate	256.0	256.0	98.5	90.1	40.0	amoebozoan
+Dfa_host|NC_134682.1|XP_046913120.2	Dfa_host|NC_134682.1	chelicerate	899.0	899.0	75.2	0.0		
+Dfa_host|NC_134680.1|XP_046909269.1	Dfa_host|NC_134680.1	chelicerate	365.0	365.0	73.6	0.0		
+Dfa_host|NC_134679.1|XP_046918152.2	Dfa_host|NC_134679.1	chelicerate	610.0	610.0	86.6	285.0	46.7	amoebozoan
+Dfa_host|NC_134680.1|XP_075586111.1	Dfa_host|NC_134680.1	chelicerate	123.0	123.0	45.8	0.0		
+Dfa_host|NC_134677.1|XP_046911619.2	Dfa_host|NC_134677.1	chelicerate	860.0	860.0	66.7	0.0		
+Dfa_host|NC_134677.1|XP_075585757.1	Dfa_host|NC_134677.1	chelicerate	1021.0	1021.0	88.4	0.0		
+Dfa_host|NC_134682.1|XP_046912560.2	Dfa_host|NC_134682.1	chelicerate	740.0	740.0	83.4	99.0	28.0	amoebozoan
+Dfa_host|NC_134678.1|XP_075591785.1	Dfa_host|NC_134678.1	chelicerate	520.0	520.0	73.3	0.0		
+Dfa_host|NC_134682.1|XP_046912675.2	Dfa_host|NC_134682.1	chelicerate	4302.0	4302.0	91.7	0.0		
+Dfa_host|NC_134679.1|XP_075585111.1	Dfa_host|NC_134679.1	chelicerate	747.0	747.0	73.1	0.0		
+Dfa_host|NC_134681.1|XP_046911200.1	Dfa_host|NC_134681.1	chelicerate	932.0	932.0	88.7	487.0	50.5	fungus
+Dfa_host|NC_134680.1|XP_046920483.2	Dfa_host|NC_134680.1	chelicerate	571.0	571.0	75.1	0.0		
+Dfa_host|NC_134685.1|XP_075590343.1	Dfa_host|NC_134685.1	chelicerate	1881.0	1881.0	89.0	612.0	38.1	amoebozoan
+Dfa_host|NC_134679.1|XP_046914450.1	Dfa_host|NC_134679.1	chelicerate	137.0	137.0	93.4	51.6	50.0	alveolate_perkinsid
+Dfa_host|NC_134682.1|XP_046913068.1	Dfa_host|NC_134682.1	chelicerate	711.0	711.0	94.3	288.0	52.2	amoebozoan
+Dfa_host|NC_134684.1|XP_046915478.1	Dfa_host|NC_134684.1	chelicerate	570.0	570.0	94.1	264.0	47.8	alveolate_ciliate
+Dfa_host|NC_134682.1|XP_075587954.1	Dfa_host|NC_134682.1	chelicerate	211.0	211.0	59.0	0.0		
+Dfa_host|NC_134678.1|XP_075584973.1	Dfa_host|NC_134678.1	chelicerate	341.0	341.0	47.1	0.0		
+Dfa_host|NC_134684.1|XP_046914746.1	Dfa_host|NC_134684.1	chelicerate	400.0	400.0	85.2	0.0		
+Dfa_host|NC_134681.1|XP_046919119.1	Dfa_host|NC_134681.1	chelicerate	741.0	741.0	56.3	0.0		
+Dfa_host|NC_134684.1|XP_046915797.2	Dfa_host|NC_134684.1	chelicerate	761.0	761.0	78.2	0.0		
+Dfa_host|NC_134677.1|XP_046910656.2	Dfa_host|NC_134677.1	chelicerate	199.0	199.0	68.8	48.5	33.8	fungus
+Dfa_host|NC_134678.1|XP_046914022.2	Dfa_host|NC_134678.1	chelicerate	343.0	343.0	80.9	0.0		
+Dfa_host|NC_134685.1|XP_046917490.2	Dfa_host|NC_134685.1	chelicerate	257.0	257.0	94.3	0.0		
+Dfa_host|NC_134684.1|XP_046914784.2	Dfa_host|NC_134684.1	chelicerate	372.0	372.0	82.3	55.5	31.5	alveolate_perkinsid
+Dfa_host|NC_134678.1|XP_046914227.2	Dfa_host|NC_134678.1	chelicerate	1094.0	1094.0	86.3	0.0		
+Dfa_host|NC_134683.1|XP_075588710.1	Dfa_host|NC_134683.1	chelicerate	1230.0	1230.0	77.5	92.0	30.4	amoebozoan
+Dfa_host|NC_134683.1|XP_046916443.2	Dfa_host|NC_134683.1	chelicerate	1971.0	1971.0	73.9	58.2	29.4	amoebozoan
+Dfa_host|NC_134686.1|XP_046920277.2	Dfa_host|NC_134686.1	chelicerate	371.0	371.0	55.9	0.0		
+Dfa_host|NC_134678.1|XP_075592045.1	Dfa_host|NC_134678.1	chelicerate	123.0	123.0	75.6	0.0		
+Dfa_host|NC_134684.1|XP_046915686.2	Dfa_host|NC_134684.1	chelicerate	154.0	154.0	33.6	0.0		
+Dfa_host|NC_134685.1|XP_075590529.1	Dfa_host|NC_134685.1	chelicerate	1535.0	1535.0	75.7	478.0	31.4	amoebozoan
+Dfa_host|NC_134678.1|XP_046918742.1	Dfa_host|NC_134678.1	chelicerate	493.0	493.0	78.6	0.0		
+Dfa_host|NC_134677.1|XP_046911819.2	Dfa_host|NC_134677.1	chelicerate	816.0	816.0	89.0	241.0	38.6	amoebozoan
+Dfa_host|NC_134683.1|XP_046916578.2	Dfa_host|NC_134683.1	chelicerate	1342.0	1342.0	78.1	0.0		
+Dfa_host|NC_134683.1|XP_075589098.1	Dfa_host|NC_134683.1	chelicerate	6358.0	6358.0	80.6	0.0		
+Dfa_host|NC_134684.1|XP_075589485.1	Dfa_host|NC_134684.1	chelicerate	1595.0	1595.0	72.7	0.0		
+Dfa_host|NC_134684.1|XP_046914853.2	Dfa_host|NC_134684.1	chelicerate	589.0	589.0	75.1	0.0		
+Dfa_host|NC_134682.1|XP_075588146.1	Dfa_host|NC_134682.1	chelicerate	364.0	364.0	70.2	0.0		
+Dfa_host|NC_134677.1|XP_075591401.1	Dfa_host|NC_134677.1	chelicerate	394.0	394.0	87.7	0.0		
+Dfa_host|NC_134680.1|XP_075586113.1	Dfa_host|NC_134680.1	chelicerate	417.0	417.0	51.8	0.0		
+Dfa_host|NC_134681.1|XP_075587218.1	Dfa_host|NC_134681.1	chelicerate	1385.0	1385.0	67.3	0.0		
+Dfa_host|NC_134677.1|XP_046912135.1	Dfa_host|NC_134677.1	chelicerate	295.0	295.0	93.6	144.0	48.7	amoebozoan
+Dfa_host|NC_134680.1|XP_046909833.1	Dfa_host|NC_134680.1	chelicerate	244.0	244.0	92.2	54.7	31.6	alveolate_apicomplexan
+Dfa_host|NC_134680.1|XP_075586174.1	Dfa_host|NC_134680.1	chelicerate	287.0	287.0	49.7	0.0		
+Dfa_host|NC_134678.1|XP_075584509.1	Dfa_host|NC_134678.1	chelicerate	1109.0	1109.0	95.4	346.0	35.1	amoebozoan
+Dfa_host|NC_134680.1|XP_075586227.1	Dfa_host|NC_134680.1	chelicerate	473.0	473.0	76.7	149.0	32.6	fungus
+Dfa_host|NC_134684.1|XP_075589507.1	Dfa_host|NC_134684.1	chelicerate	2132.0	2132.0	80.6	145.0	20.3	fungus
+Dfa_host|NC_134677.1|XP_075591531.1	Dfa_host|NC_134677.1	chelicerate	359.0	359.0	98.4	283.0	77.5	amoebozoan
+Dfa_host|NC_134677.1|XP_046911049.2	Dfa_host|NC_134677.1	chelicerate	664.0	664.0	89.4	245.0	42.5	amoebozoan
+Dfa_host|NC_134680.1|XP_046908704.1	Dfa_host|NC_134680.1	chelicerate	206.0	206.0	56.0	0.0		
+Dfa_host|NC_134677.1|XP_075590710.1	Dfa_host|NC_134677.1	chelicerate	1221.0	1221.0	90.2	0.0		
+Dfa_host|NC_134677.1|XP_046911941.2	Dfa_host|NC_134677.1	chelicerate	353.0	353.0	85.8	84.0	31.0	alveolate_ciliate
+Dfa_host|NC_134677.1|XP_075590535.1	Dfa_host|NC_134677.1	chelicerate	1561.0	1561.0	93.9	0.0		
+Dfa_host|NC_134678.1|XP_046910243.2	Dfa_host|NC_134678.1	chelicerate	160.0	160.0	62.1	0.0		
+Dfa_host|NC_134677.1|XP_046910178.2	Dfa_host|NC_134677.1	chelicerate	357.0	357.0	49.6	0.0		
+Dfa_host|NC_134677.1|XP_046911597.1	Dfa_host|NC_134677.1	chelicerate	980.0	980.0	89.5	0.0		
+Dfa_host|NC_134678.1|XP_046912461.1	Dfa_host|NC_134678.1	chelicerate	782.0	782.0	95.0	0.0		
+Dfa_host|NC_134686.1|XP_046909683.1	Dfa_host|NC_134686.1	chelicerate	534.0	534.0	84.1	156.0	32.0	alveolate_ciliate
+Dfa_host|NC_134681.1|XP_046919461.2	Dfa_host|NC_134681.1	chelicerate	2253.0	2253.0	89.1	1357.0	56.0	amoebozoan
+Dfa_host|NC_134680.1|XP_075586740.1	Dfa_host|NC_134680.1	chelicerate	1484.0	1484.0	82.3	117.0	24.4	alveolate_ciliate
+Dfa_host|NC_134683.1|XP_046915894.1	Dfa_host|NC_134683.1	chelicerate	843.0	843.0	80.7	0.0		
+Dfa_host|NC_134685.1|XP_046917735.2	Dfa_host|NC_134685.1	chelicerate	984.0	984.0	85.2	107.0	32.1	amoebozoan
+Dfa_host|NC_134678.1|XP_075591766.1	Dfa_host|NC_134678.1	chelicerate	1090.0	1090.0	69.3	82.0	27.0	amoebozoan
+Dfa_host|NC_134681.1|XP_075587512.1	Dfa_host|NC_134681.1	chelicerate	1090.0	1090.0	65.8	0.0		
+Dfa_host|NC_134685.1|XP_046917729.1	Dfa_host|NC_134685.1	chelicerate	333.0	333.0	75.7	0.0		
+Dfa_host|NC_134678.1|XP_046919452.2	Dfa_host|NC_134678.1	chelicerate	683.0	683.0	72.1	0.0		
+Dfa_host|NC_134677.1|XP_046910755.1	Dfa_host|NC_134677.1	chelicerate	669.0	669.0	76.4	58.5	21.9	amoebozoan
+Dfa_host|NC_134680.1|XP_046909142.1	Dfa_host|NC_134680.1	chelicerate	95.9	95.9	37.4	0.0		
+Dfa_host|NC_134682.1|XP_075588049.1	Dfa_host|NC_134682.1	chelicerate	744.0	744.0	99.2	0.0		
+Dfa_host|NC_134682.1|XP_075587972.1	Dfa_host|NC_134682.1	chelicerate	233.0	233.0	66.9	0.0		
+Dfa_host|NC_134682.1|XP_046913001.2	Dfa_host|NC_134682.1	chelicerate	432.0	432.0	57.3	110.0	26.2	alveolate_ciliate
+Dfa_host|NC_134679.1|XP_046914167.1	Dfa_host|NC_134679.1	chelicerate	422.0	422.0	90.7	165.0	44.5	fungus
+Dfa_host|NC_134678.1|XP_046919129.1	Dfa_host|NC_134678.1	chelicerate	173.0	173.0	73.9	0.0		
+Dfa_host|NC_134679.1|XP_075585765.1	Dfa_host|NC_134679.1	chelicerate	312.0	312.0	43.1	0.0		
+Dfa_host|NC_134677.1|XP_046910659.2	Dfa_host|NC_134677.1	chelicerate	278.0	278.0	64.9	0.0		
+Dfa_host|NC_134683.1|XP_046916165.2	Dfa_host|NC_134683.1	chelicerate	971.0	971.0	94.1	233.0	41.4	fungus
+Dfa_host|NC_134681.1|XP_075587438.1	Dfa_host|NC_134681.1	chelicerate	860.0	860.0	69.2	86.3	22.3	amoebozoan
+Dfa_host|NC_134679.1|XP_075585324.1	Dfa_host|NC_134679.1	chelicerate	1254.0	1254.0	77.4	158.0	31.5	amoebozoan
+Dfa_host|NC_134684.1|XP_046914689.1	Dfa_host|NC_134684.1	chelicerate	647.0	647.0	82.8	0.0		
+Dfa_host|NC_134683.1|XP_046916767.2	Dfa_host|NC_134683.1	chelicerate	154.0	154.0	34.5	0.0		
+Dfa_host|NC_134684.1|XP_075589816.1	Dfa_host|NC_134684.1	chelicerate	256.0	256.0	90.7	0.0		
+Dfa_host|NC_134682.1|XP_046912297.1	Dfa_host|NC_134682.1	chelicerate	905.0	905.0	78.8	402.0	38.9	amoebozoan
+Dfa_host|NC_134685.1|XP_046917155.2	Dfa_host|NC_134685.1	chelicerate	258.0	258.0	63.9	0.0		
+Dfa_host|NC_134680.1|XP_046920527.1	Dfa_host|NC_134680.1	chelicerate	441.0	441.0	89.8	69.7	25.9	amoebozoan
+Dfa_host|NC_134679.1|XP_075585387.1	Dfa_host|NC_134679.1	chelicerate	1574.0	1574.0	88.7	0.0		
+Dfa_host|NC_134685.1|XP_046917633.1	Dfa_host|NC_134685.1	chelicerate	232.0	232.0	99.2	0.0		
+Dfa_host|NC_134683.1|XP_075588559.1	Dfa_host|NC_134683.1	chelicerate	585.0	585.0	80.4	0.0		
+Dfa_host|NC_134679.1|XP_046918358.2	Dfa_host|NC_134679.1	chelicerate	868.0	868.0	81.3	0.0		
+Dfa_host|NC_134677.1|XP_046911048.2	Dfa_host|NC_134677.1	chelicerate	763.0	763.0	78.3	206.0	31.9	alveolate_ciliate
+Dfa_host|NC_134678.1|XP_046915754.1	Dfa_host|NC_134678.1	chelicerate	318.0	318.0	82.1	0.0		
+Dfa_host|NC_134678.1|XP_046917252.2	Dfa_host|NC_134678.1	chelicerate	1612.0	1612.0	85.6	107.0	27.7	amoebozoan
+Dfa_host|NC_134679.1|XP_046917905.2	Dfa_host|NC_134679.1	chelicerate	1663.0	1663.0	80.8	87.8	25.8	alveolate_ciliate
+Dfa_host|NC_134684.1|XP_046915792.2	Dfa_host|NC_134684.1	chelicerate	481.0	481.0	77.9	0.0		
+Dfa_host|NC_134680.1|XP_075586274.1	Dfa_host|NC_134680.1	chelicerate	422.0	422.0	58.5	0.0		
+Dfa_host|NC_134679.1|XP_075585409.1	Dfa_host|NC_134679.1	chelicerate	505.0	505.0	75.1	0.0		
+Dfa_host|NC_134677.1|XP_046911987.2	Dfa_host|NC_134677.1	chelicerate	595.0	595.0	90.4	259.0	41.9	alveolate_ciliate
+Dfa_host|NC_134678.1|XP_046919464.2	Dfa_host|NC_134678.1	chelicerate	1115.0	1115.0	66.7	119.0	26.0	alveolate_ciliate
+Dfa_host|NC_134677.1|XP_046910732.2	Dfa_host|NC_134677.1	chelicerate	1905.0	1905.0	88.8	712.0	48.3	amoebozoan
+Dfa_host|NC_134685.1|XP_046917476.2	Dfa_host|NC_134685.1	chelicerate	1792.0	1792.0	56.5	0.0		
+Dfa_host|NC_134679.1|XP_046914309.2	Dfa_host|NC_134679.1	chelicerate	442.0	442.0	71.8	75.9	27.9	fungus
+Dfa_host|NC_134678.1|XP_075584794.1	Dfa_host|NC_134678.1	chelicerate	705.0	705.0	66.4	0.0		
+Dfa_host|NC_134680.1|XP_075586264.1	Dfa_host|NC_134680.1	chelicerate	634.0	634.0	93.8	189.0	31.2	amoebozoan
+Dfa_host|NC_134677.1|XP_075591525.1	Dfa_host|NC_134677.1	chelicerate	2608.0	2608.0	72.2	0.0		
+Dfa_host|NC_134677.1|XP_046911834.1	Dfa_host|NC_134677.1	chelicerate	5631.0	5631.0	81.4	55.5	22.8	alveolate_ciliate
+Dfa_host|NC_134680.1|XP_075587057.1	Dfa_host|NC_134680.1	chelicerate	122.0	122.0	71.7	0.0		
+Dfa_host|NC_134680.1|XP_075585963.1	Dfa_host|NC_134680.1	chelicerate	949.0	949.0	78.9	0.0		
+Dfa_host|NC_134685.1|XP_046917548.2	Dfa_host|NC_134685.1	chelicerate	3937.0	3937.0	94.1	1964.0	49.1	amoebozoan
+Dfa_host|NC_134677.1|XP_046910978.2	Dfa_host|NC_134677.1	chelicerate	1356.0	1356.0	91.0	0.0		
+Dfa_host|NC_134682.1|XP_046913106.2	Dfa_host|NC_134682.1	chelicerate	813.0	813.0	83.0	240.0	43.2	amoebozoan
+Dfa_host|NC_134678.1|XP_075584728.1	Dfa_host|NC_134678.1	chelicerate	685.0	685.0	68.8	0.0		
+Dfa_host|NC_134681.1|XP_075587488.1	Dfa_host|NC_134681.1	chelicerate	635.0	635.0	67.0	77.4	33.1	alveolate_ciliate
+Dfa_host|NC_134684.1|XP_075589788.1	Dfa_host|NC_134684.1	chelicerate	1168.0	1168.0	79.1	0.0		
+Dfa_host|NC_134678.1|XP_075591664.1	Dfa_host|NC_134678.1	chelicerate	650.0	650.0	50.5	0.0		
+Dfa_host|NC_134682.1|XP_075588093.1	Dfa_host|NC_134682.1	chelicerate	557.0	557.0	67.2	58.5	26.2	amoebozoan
+Dfa_host|NC_134677.1|XP_075590155.1	Dfa_host|NC_134677.1	chelicerate	870.0	870.0	82.6	187.0	32.2	amoebozoan
+Dfa_host|NC_134680.1|XP_046908618.2	Dfa_host|NC_134680.1	chelicerate	1372.0	1372.0	78.3	0.0		
+Dfa_host|NC_134679.1|XP_046914620.2	Dfa_host|NC_134679.1	chelicerate	817.0	817.0	88.8	120.0	28.4	alveolate_ciliate
+Dfa_host|NC_134686.1|XP_075590603.1	Dfa_host|NC_134686.1	chelicerate	1803.0	1803.0	82.0	0.0		
+Dfa_host|NC_134678.1|XP_046914239.2	Dfa_host|NC_134678.1	chelicerate	525.0	525.0	85.8	0.0		
+Dfa_host|NC_134678.1|XP_075592010.1	Dfa_host|NC_134678.1	chelicerate	811.0	811.0	84.2	223.0	41.3	alveolate_ciliate
+Dfa_host|NC_134678.1|XP_046908787.1	Dfa_host|NC_134678.1	chelicerate	803.0	803.0	79.9	184.0	27.4	amoebozoan
+Dfa_host|NC_134683.1|XP_046916213.1	Dfa_host|NC_134683.1	chelicerate	555.0	555.0	91.7	295.0	50.9	amoebozoan
+Dfa_host|NC_134677.1|XP_046909980.2	Dfa_host|NC_134677.1	chelicerate	245.0	245.0	71.8	121.0	47.9	alveolate_ciliate
+Dfa_host|NC_134677.1|XP_046911447.1	Dfa_host|NC_134677.1	chelicerate	148.0	148.0	62.9	0.0		
+Dfa_host|NC_134685.1|XP_075589995.1	Dfa_host|NC_134685.1	chelicerate	4722.0	4722.0	68.9	80.5	29.6	amoebozoan
+Dfa_host|NC_134678.1|XP_046912930.2	Dfa_host|NC_134678.1	chelicerate	499.0	499.0	55.7	0.0		
+Dfa_host|NC_134683.1|XP_046916607.1	Dfa_host|NC_134683.1	chelicerate	860.0	860.0	81.4	0.0		
+Dfa_host|NC_134677.1|XP_046911341.2	Dfa_host|NC_134677.1	chelicerate	467.0	467.0	85.8	119.0	40.9	amoebozoan
+Dfa_host|NC_134686.1|XP_075590797.1	Dfa_host|NC_134686.1	chelicerate	574.0	574.0	81.9	291.0	45.4	amoebozoan
+Dfa_host|NC_134677.1|XP_075591308.1	Dfa_host|NC_134677.1	chelicerate	314.0	314.0	63.0	0.0		
+Dfa_host|NC_134679.1|XP_046913808.2	Dfa_host|NC_134679.1	chelicerate	2853.0	2853.0	87.4	0.0		
+Dfa_host|NC_134686.1|XP_046920150.2	Dfa_host|NC_134686.1	chelicerate	218.0	218.0	78.8	0.0		
+Dfa_host|NC_134680.1|XP_046909048.1	Dfa_host|NC_134680.1	chelicerate	1153.0	1153.0	88.2	575.0	53.3	fungus
+Dfa_host|NC_134681.1|XP_075587426.1	Dfa_host|NC_134681.1	chelicerate	505.0	505.0	50.5	0.0		
+Dfa_host|NC_134678.1|XP_046909256.1	Dfa_host|NC_134678.1	chelicerate	892.0	892.0	98.9	558.0	61.4	alveolate_perkinsid
+Dfa_host|NC_134683.1|XP_075588811.1	Dfa_host|NC_134683.1	chelicerate	439.0	439.0	48.0	0.0		
+Dfa_host|NC_134682.1|XP_046913321.1	Dfa_host|NC_134682.1	chelicerate	350.0	350.0	99.4	231.0	65.2	amoebozoan
+Dfa_host|NC_134679.1|XP_075585735.1	Dfa_host|NC_134679.1	chelicerate	896.0	896.0	79.9	183.0	28.1	amoebozoan
+Dfa_host|NC_134684.1|XP_046915822.2	Dfa_host|NC_134684.1	chelicerate	659.0	659.0	68.8	0.0		
+Dfa_host|NC_134683.1|XP_075589074.1	Dfa_host|NC_134683.1	chelicerate	432.0	432.0	67.3	0.0		
+Dfa_host|NC_134683.1|XP_075588737.1	Dfa_host|NC_134683.1	chelicerate	454.0	454.0	77.9	0.0		
+Dfa_host|NC_134684.1|XP_046915554.1	Dfa_host|NC_134684.1	chelicerate	748.0	748.0	85.1	223.0	34.0	alveolate_perkinsid
+Dfa_host|NC_134682.1|XP_046912419.2	Dfa_host|NC_134682.1	chelicerate	293.0	293.0	67.1	49.7	31.7	amoebozoan
+Dfa_host|NC_134680.1|XP_046908108.2	Dfa_host|NC_134680.1	no hit	0.0	0.0		0.0		
+Dfa_host|NC_134678.1|XP_046918725.1	Dfa_host|NC_134678.1	chelicerate	1082.0	1082.0	98.4	615.0	56.7	alveolate_perkinsid
+Dfa_host|NC_134684.1|XP_046914745.2	Dfa_host|NC_134684.1	chelicerate	686.0	686.0	80.9	186.0	32.8	fungus
+Dfa_host|NC_134685.1|XP_046917759.2	Dfa_host|NC_134685.1	chelicerate	302.0	302.0	40.4	0.0		
+Dfa_host|NC_134677.1|XP_046911352.2	Dfa_host|NC_134677.1	chelicerate	249.0	249.0	93.3	55.8	45.3	fungus
+Dfa_host|NC_134682.1|XP_046913439.2	Dfa_host|NC_134682.1	chelicerate	320.0	320.0	47.4	0.0		
+Dfa_host|NC_134679.1|XP_075585764.1	Dfa_host|NC_134679.1	chelicerate	947.0	947.0	77.2	0.0		
+Dfa_host|NC_134681.1|XP_075587198.1	Dfa_host|NC_134681.1	chelicerate	267.0	267.0	45.9	0.0		
+Dfa_host|NC_134680.1|XP_075586261.1	Dfa_host|NC_134680.1	chelicerate	329.0	329.0	62.8	0.0		
+Dfa_host|NC_134680.1|XP_046920705.2	Dfa_host|NC_134680.1	chelicerate	487.0	487.0	62.6	0.0		
+Dfa_host|NC_134678.1|XP_046918652.1	Dfa_host|NC_134678.1	chelicerate	853.0	853.0	85.6	340.0	40.3	amoebozoan
+Dfa_host|NC_134677.1|XP_046910486.1	Dfa_host|NC_134677.1	chelicerate	900.0	900.0	85.7	0.0		
+Dfa_host|NC_134682.1|XP_046913421.2	Dfa_host|NC_134682.1	chelicerate	665.0	665.0	74.2	0.0		
+Dfa_host|NC_134683.1|XP_046915887.2	Dfa_host|NC_134683.1	chelicerate	730.0	730.0	73.2	250.0	35.8	fungus
+Dfa_host|NC_134677.1|XP_046911673.2	Dfa_host|NC_134677.1	chelicerate	825.0	825.0	72.3	75.5	35.2	fungus
+Dfa_host|NC_134680.1|XP_075587063.1	Dfa_host|NC_134680.1	chelicerate	769.0	769.0	84.8	0.0		
+Dfa_host|NC_134686.1|XP_046920639.2	Dfa_host|NC_134686.1	chelicerate	487.0	487.0	62.9	0.0		
+Dfa_host|NC_134682.1|XP_075587927.1	Dfa_host|NC_134682.1	chelicerate	132.0	132.0	43.2	0.0		
+Dfa_host|NC_134678.1|XP_046919086.1	Dfa_host|NC_134678.1	chelicerate	1290.0	1290.0	63.2	0.0		
+Dfa_host|NC_134683.1|XP_046916209.2	Dfa_host|NC_134683.1	chelicerate	521.0	521.0	85.9	115.0	33.5	amoebozoan
+Dfa_host|NC_134677.1|XP_046911981.2	Dfa_host|NC_134677.1	chelicerate	1713.0	1713.0	71.6	435.0	32.9	amoebozoan
+Dfa_host|NC_134683.1|XP_046916034.2	Dfa_host|NC_134683.1	chelicerate	748.0	748.0	73.6	0.0		
+Dfa_host|NC_134677.1|XP_046911128.1	Dfa_host|NC_134677.1	chelicerate	1132.0	1132.0	86.4	0.0		
+Dfa_host|NC_134683.1|XP_075589114.1	Dfa_host|NC_134683.1	chelicerate	816.0	816.0	61.8	115.0	53.5	fungus
+Dfa_host|NC_134677.1|XP_075591503.1	Dfa_host|NC_134677.1	chelicerate	1069.0	1069.0	67.1	0.0		
+Dfa_host|NC_134681.1|XP_075587362.1	Dfa_host|NC_134681.1	chelicerate	3974.0	3974.0	65.3	0.0		
+Dfa_host|NC_134678.1|XP_046910469.1	Dfa_host|NC_134678.1	chelicerate	439.0	439.0	76.1	0.0		
+Dfa_host|NC_134681.1|XP_075587691.1	Dfa_host|NC_134681.1	chelicerate	721.0	721.0	56.5	0.0		
+Dfa_host|NC_134682.1|XP_046912824.2	Dfa_host|NC_134682.1	chelicerate	301.0	301.0	58.2	97.4	37.8	amoebozoan
+Dfa_host|NC_134680.1|XP_075586540.1	Dfa_host|NC_134680.1	chelicerate	224.0	224.0	65.7	0.0		
+Dfa_host|NC_134680.1|XP_075586819.1	Dfa_host|NC_134680.1	chelicerate	876.0	876.0	83.6	0.0		
+Dfa_host|NC_134677.1|XP_046910438.1	Dfa_host|NC_134677.1	chelicerate	253.0	253.0	83.3	0.0		
+Dfa_host|NC_134678.1|XP_046915582.1	Dfa_host|NC_134678.1	chelicerate	237.0	237.0	99.1	124.0	57.0	fungus
+Dfa_host|NC_134685.1|XP_075589937.1	Dfa_host|NC_134685.1	chelicerate	1811.0	1811.0	69.1	0.0		
+Dfa_host|NC_134681.1|XP_046909802.1	Dfa_host|NC_134681.1	chelicerate	270.0	270.0	60.5	68.2	43.0	fungus
+Dfa_host|NC_134678.1|XP_075584777.1	Dfa_host|NC_134678.1	chelicerate	702.0	702.0	83.3	0.0		
+Dfa_host|NC_134680.1|XP_046920610.1	Dfa_host|NC_134680.1	chelicerate	841.0	841.0	80.3	0.0		
+Dfa_host|NC_134682.1|XP_046913074.1	Dfa_host|NC_134682.1	chelicerate	305.0	305.0	97.4	174.0	51.6	fungus
+Dfa_host|NC_134678.1|XP_075592151.1	Dfa_host|NC_134678.1	chelicerate	405.0	405.0	55.9	0.0		
+Dfa_host|NC_134679.1|XP_046913615.2	Dfa_host|NC_134679.1	chelicerate	532.0	532.0	67.5	0.0		
+Dfa_host|NC_134677.1|XP_075591317.1	Dfa_host|NC_134677.1	chelicerate	667.0	667.0	71.1	0.0		
+Dfa_host|NC_134678.1|XP_075592061.1	Dfa_host|NC_134678.1	chelicerate	449.0	449.0	71.8	0.0		
+Dfa_host|NC_134679.1|XP_075585494.1	Dfa_host|NC_134679.1	chelicerate	1579.0	1579.0	55.0	80.5	26.6	alveolate_ciliate
+Dfa_host|NC_134679.1|XP_046913731.2	Dfa_host|NC_134679.1	chelicerate	2231.0	2231.0	82.0	229.0	27.2	amoebozoan
+Dfa_host|NC_134683.1|XP_046916851.2	Dfa_host|NC_134683.1	chelicerate	182.0	182.0	62.0	0.0		
+Dfa_host|NC_134679.1|XP_046914166.2	Dfa_host|NC_134679.1	chelicerate	431.0	431.0	51.1	131.0	31.8	alveolate_ciliate
+Dfa_host|NC_134678.1|XP_046915539.2	Dfa_host|NC_134678.1	chelicerate	228.0	228.0	94.5	0.0		
+Dfa_host|NC_134684.1|XP_075589459.1	Dfa_host|NC_134684.1	chelicerate	1360.0	1360.0	80.3	256.0	27.2	alveolate_ciliate
+Dfa_host|NC_134680.1|XP_046908849.2	Dfa_host|NC_134680.1	chelicerate	823.0	823.0	73.6	365.0	39.5	fungus
+Dfa_host|NC_134678.1|XP_046909443.2	Dfa_host|NC_134678.1	chelicerate	501.0	501.0	78.5	0.0		
+Dfa_host|NC_134686.1|XP_075590934.1	Dfa_host|NC_134686.1	no hit	0.0	0.0		0.0		
+Dfa_host|NC_134681.1|XP_075587655.1	Dfa_host|NC_134681.1	chelicerate	543.0	543.0	73.5	0.0		
+Dfa_host|NC_134680.1|XP_075587018.1	Dfa_host|NC_134680.1	chelicerate	826.0	826.0	83.9	131.0	25.3	alveolate_perkinsid
+Dfa_host|NC_134678.1|XP_075591946.1	Dfa_host|NC_134678.1	chelicerate	332.0	332.0	58.4	0.0		
+Dfa_host|NC_134683.1|XP_046916786.2	Dfa_host|NC_134683.1	chelicerate	933.0	933.0	75.9	0.0		
+Dfa_host|NC_134681.1|XP_046918709.2	Dfa_host|NC_134681.1	chelicerate	447.0	447.0	46.8	0.0		
+Dfa_host|NC_134685.1|XP_075590018.1	Dfa_host|NC_134685.1	chelicerate	206.0	206.0	63.7	0.0		
+Dfa_host|NC_134680.1|XP_046909506.2	Dfa_host|NC_134680.1	chelicerate	936.0	936.0	87.5	497.0	50.7	alveolate_perkinsid
+Dfa_host|NC_134678.1|XP_075591871.1	Dfa_host|NC_134678.1	chelicerate	337.0	337.0	73.8	0.0		
+Dfa_host|NC_134683.1|XP_046916063.2	Dfa_host|NC_134683.1	chelicerate	270.0	270.0	76.4	0.0		
+Dfa_host|NC_134677.1|XP_046911392.2	Dfa_host|NC_134677.1	chelicerate	725.0	725.0	76.2	54.3	28.9	fungus
+Dfa_host|NC_134685.1|XP_046917585.1	Dfa_host|NC_134685.1	chelicerate	478.0	478.0	87.2	0.0		
+Dfa_host|NC_134678.1|XP_046918400.1	Dfa_host|NC_134678.1	chelicerate	760.0	760.0	99.7	725.0	94.9	amoebozoan
+Dfa_host|NC_134684.1|XP_046915725.2	Dfa_host|NC_134684.1	chelicerate	1122.0	1122.0	88.5	216.0	29.7	amoebozoan
+Dfa_host|NC_134684.1|XP_075589803.1	Dfa_host|NC_134684.1	chelicerate	1091.0	1091.0	85.3	0.0		
+Dfa_host|NC_134684.1|XP_046915808.1	Dfa_host|NC_134684.1	chelicerate	346.0	346.0	54.5	0.0		
+Dfa_host|NC_134678.1|XP_046919491.1	Dfa_host|NC_134678.1	chelicerate	977.0	977.0	94.6	662.0	65.6	fungus
+Dfa_host|NC_134677.1|XP_075591289.1	Dfa_host|NC_134677.1	chelicerate	544.0	544.0	66.5	0.0		
+Dfa_host|NC_134686.1|XP_075590919.1	Dfa_host|NC_134686.1	chelicerate	1313.0	1313.0	73.3	0.0		

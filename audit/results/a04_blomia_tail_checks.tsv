@@ -1,0 +1,12 @@
+test	n_hits	top
+blastn_contigs_vs_genome	0.0	
+tblastn_peptide_vs_genome	0.0	
+Logan_Btr_RNA47_RNA_CysBtail_best_bits	63.0	
+Logan_Btr_RNA48_RNA_CysBtail_best_bits	47.0	
+Logan_Btr_RNA49_RNA_CysBtail_best_bits	0.0	
+Logan_Btr_RNA50_RNA_CysBtail_best_bits	250.0	
+Logan_Btr_WGS52_WGS_CysBtail_best_bits	127.0	
+Logan_Btr_WGS53_WGS_CysBtail_best_bits	0.0	
+Logan_Btr_ONT60_WGS_CysBtail_best_bits	0.0	
+Logan_Btr_HiC61_HiC_CysBtail_best_bits	0.0	
+Logan_Btr_Sym00_WGS_CysBtail_best_bits	0.0	

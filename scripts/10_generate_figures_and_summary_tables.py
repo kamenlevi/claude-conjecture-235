@@ -13,7 +13,7 @@ import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
 from matplotlib.colors import LinearSegmentedColormap
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-235"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repository root
 RES = os.path.join(BASE, "results")
 FIG = os.path.join(BASE, "figures")
 TAB = os.path.join(BASE, "tables")

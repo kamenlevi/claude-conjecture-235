@@ -59,9 +59,9 @@ XP_015794106.2       -          TIPIN                -            6.1e-47  160.6
 # Program:         hmmsearch
 # Version:         3.4 (Aug 2023)
 # Pipeline mode:   SEARCH
-# Query file:      /Users/kamen/.gemini/antigravity/scratch/conjecture-235/data/hmms/all_chelicerate_replisome.hmm
-# Target file:     /Users/kamen/.gemini/antigravity/scratch/conjecture-235/data/proteomes/Tur_urt_GCF_039701765.1.faa
-# Option settings: hmmsearch --tblout /Users/kamen/.gemini/antigravity/scratch/conjecture-235/results/diamond_tmp/Tur_urt_hmm.tbl -E 1e-2 --cpu 4 /Users/kamen/.gemini/antigravity/scratch/conjecture-235/data/hmms/all_chelicerate_replisome.hmm /Users/kamen/.gemini/antigravity/scratch/conjecture-235/data/proteomes/Tur_urt_GCF_039701765.1.faa 
-# Current dir:     /Users/kamen/.gemini/antigravity/brain/456d497b-df11-4a5a-9aac-12a98ce29b8d/scratch
+# Query file:      data/hmms/all_chelicerate_replisome.hmm
+# Target file:     data/proteomes/Tur_urt_GCF_039701765.1.faa
+# Option settings: hmmsearch --tblout results/diamond_tmp/Tur_urt_hmm.tbl -E 1e-2 --cpu 4 data/hmms/all_chelicerate_replisome.hmm data/proteomes/Tur_urt_GCF_039701765.1.faa 
+# Current dir:     .
 # Date:            Sun Dec 20 12:02:04 2026
 # [ok]

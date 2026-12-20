@@ -1,0 +1,4 @@
+class_pair	pairs	expected_if_random	obs_over_exp
+chromosome-chromosome	9188	9106.8	1.0089
+chromosome-mitochondrion	9	171.4	0.0525
+mitochondrion-mitochondrion	82	0.8	101.6911

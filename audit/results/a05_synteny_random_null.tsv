@@ -1,0 +1,13 @@
+source	target	n	rbh_bracketed	rbh_bracketed_focal_inside	onehit_bracketed	rbh_bracketed_focal_not_inside
+Goc_occ	Bob_obo	400	0.0375	0.0	0.1025	0.0375
+Goc_occ	Btr_tro	400	0.05	0.0	0.095	0.05
+Goc_occ	Dfa_far	400	0.0325	0.0	0.105	0.0325
+Goc_occ	Dpt_pte	400	0.0325	0.0	0.095	0.0325
+Goc_occ	Oni_nit	400	0.0425	0.0	0.095	0.0425
+Goc_occ	Tur_urt	400	0.0275	0.0	0.075	0.0275
+Isc_sca	Bob_obo	400	0.0225	0.0	0.2475	0.0225
+Isc_sca	Btr_tro	400	0.03	0.0	0.23	0.03
+Isc_sca	Dfa_far	400	0.0325	0.0025	0.285	0.030000000000000002
+Isc_sca	Dpt_pte	400	0.0325	0.005	0.24	0.0275
+Isc_sca	Oni_nit	400	0.0825	0.005	0.305	0.0775
+Isc_sca	Tur_urt	400	0.0025	0.0	0.21	0.0025

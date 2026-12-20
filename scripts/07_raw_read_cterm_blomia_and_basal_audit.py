@@ -12,10 +12,11 @@ Closes ALL THREE raw-read / clade limitations admitted in Anthropic Conjecture #
 """
 import concurrent.futures
 import os
+import sys
 import subprocess
 import pandas as pd
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-235"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repository root
 HMM_DIR = os.path.join(BASE, "data", "hmms")
 SEED_DIR = os.path.join(BASE, "data", "seeds")
 RES_DIR = os.path.join(BASE, "results")
@@ -101,8 +102,8 @@ def process_one_run(run_tuple, dmnd):
         cmd = (
             f"curl -sL --retry 3 --range 0-{max_bytes-1} '{url}' | "
             f"(gzip -dc 2>/dev/null || true) | "
-            f"/Users/kamen/.gemini/antigravity/scratch/conjecture-235/.venv/bin/python3 "
-            f"/Users/kamen/.gemini/antigravity/scratch/conjecture-235/scripts/fastq_sanitize.py '{cnt_txt}' | "
+            f"{sys.executable} "
+            f"{BASE}/scripts/fastq_sanitize.py '{cnt_txt}' | "
             f"diamond blastx -d '{dmnd}' -o '{out_tsv}' "
             f"--sensitive {fs_flag} -e 1e-4 --max-target-seqs 5 --threads 4 --quiet "
             f"--outfmt 6 qseqid sseqid pident length evalue bitscore qseq"

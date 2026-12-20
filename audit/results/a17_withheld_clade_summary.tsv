@@ -1,0 +1,11 @@
+test	gene	orthologs	recovered	median_target_bits
+A_withhold_Parasitiformes	CHRAC15	6	6	122.75
+A_withhold_Parasitiformes	CTF8	6	6	120.2
+A_withhold_Parasitiformes	DCC1	6	6	383.95
+A_withhold_Parasitiformes	POLE3	5	5	165.5
+A_withhold_Parasitiformes	POLE4	6	6	141.7
+A_withhold_Parasitiformes	PSF1	6	6	259.2
+B_withhold_Acariformes	CHRAC15	11	11	89.5
+B_withhold_Acariformes	POLE2	9	9	134.5
+B_withhold_Acariformes	POLE3	12	12	87.35
+B_withhold_Acariformes	PSF1	16	16	195.75

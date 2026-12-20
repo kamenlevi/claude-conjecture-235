@@ -32,7 +32,7 @@ from scipy import stats
 from Bio.PDB import MMCIFParser
 from Bio.Align import substitution_matrices
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-235"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repository root
 PROT_DIR = os.path.join(BASE, "data", "proteomes")
 SEED_DIR = os.path.join(BASE, "data", "seeds")
 PDB_DIR = os.path.join(BASE, "data", "pdb")

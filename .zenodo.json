@@ -1,0 +1,60 @@
+{
+  "title": "Comparative genomic evidence for loss of POLE1 and CTF18-RFC components in acariform mites: an independent test of Claude Conjecture #235 (code, tables and manuscript)",
+  "upload_type": "software",
+  "description": "Code, derived tables, trees, figures and manuscript for an independent test of Claude Conjecture #235 (https://conjectures.claude.com/genome-gazing/235), which proposes that acariform mites replicate their genomes without POLE1, the catalytic subunit of DNA polymerase epsilon. Uses only public data (NCBI genomes and proteomes, ENA reads, Ensembl Metazoa, UniProt, Logan v1.2 contig assemblies, PDB 7PFO). The study confirms the POLE1 result and extends it to POLE4 and the CTF18-RFC clamp loader with paralog-aware calls and withheld-clade sensitivity tests; traces earlier acariform POLE1 candidates to foreign (gregarine-related) genomes; maps the losses on a working species tree; and analyses POLE2 retention and divergence. It includes the original analysis and an independent audit and re-analysis. Code: MIT licence. Manuscript, figures and derived tables: CC BY 4.0. The original analysis was carried out with Google Antigravity (Gemini), and the audit and revision with Anthropic Claude, under the author's direction; see the manuscript's AI disclosure.",
+  "creators": [
+    {
+      "name": "Levi, Kamen Petrov",
+      "affiliation": "Independent researcher",
+      "orcid": "0009-0003-1626-5919"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "DNA polymerase epsilon",
+    "POLE1",
+    "DNA replication",
+    "gene loss",
+    "Acariformes",
+    "mites",
+    "comparative genomics",
+    "Claude Conjectures"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://conjectures.claude.com/genome-gazing/235",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1101/2025.09.02.673565",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.15252/embj.2021108819",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.7554/eLife.56689",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/s42003-023-05621-4",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1128/genomeA.00789-17",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1093/nar/gkaa760",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

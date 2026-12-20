@@ -1,0 +1,6 @@
+tree	alignment_columns	clade	n_tips	ufboot	paralogs_inside	candidates_outside	n_candidates	foreign_sequence	nearest_non_foreign_tips	node_ufboot
+B-subunits	487	POLE2 controls + acariform candidates	42.0	100.0			33.0			
+B-subunits	487	POLD2	9.0	100.0						
+POLE1 catalytic half	1276							FOREIGN__Dfa_XP_075591225.1	REF__Gregarina_XP_011133443.1	100.0
+POLE1 catalytic half	1276							FOREIGN__Dpt2017_XP_027202875.1	REF__Gregarina_XP_011133443.1	100.0
+POLE1 catalytic half	1276							FOREIGN__Dpt2017_XP_027200348.1	REF__Gregarina_XP_011133443.1	100.0

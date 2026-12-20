@@ -1,0 +1,7 @@
+label	run	species	version	reads_scanned	mean_read_len_bp	POLE1_Ncat	POLE1_Cnoncat	POLE1_CysBtail	POLE2	POLE3	POLE4	CTF18	DCC1	CTF8	CHRAC15	POLD1	POLD2	POLA1	MCM2	PSF1	ctrl_reads	POLE1_Cterm	POLE1_all
+Tur_WGS	SRR22077240	Tur_urt	original	364534	151.0	0	0	0	0	0	0	1	0	0	0	25	10	10	18	2	53	0	0
+Dpt_WGS	SRR7617918	Dpt_pte	original	684872	89.4	0	0	0	0	0	0	0	0	0	0	5	7	6	18	0	29	0	0
+Dfa_WGS	SRR3098964	Dfa_far	original	749137	97.0	0	0	0	1	0	0	0	0	0	0	43	5	11	83	0	137	0	0
+Btr_WGS	SRR13742053	Btr_tro	original	1588987		0	0	0	1	1	0	0	0	0	0	76	8	63	141	7	280	0	0
+Vde_WGS	SRR11497757	Vde_des	original	2570753	150.0	23	13	3	5	4	2	21	6	1	1	21	13	28	18	6	67	16	39
+Vde_WGS	SRR11497757	Vde_des	leave_Varroa_out	2570753	150.0	23	10	2	5	4	1	6	6	1	0	21	9	21	18	6	60	12	35

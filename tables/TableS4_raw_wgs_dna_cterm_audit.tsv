@@ -1,6 +1,0 @@
-label	run	species	clade	reads_scanned	POLE1_Ncat	POLE1_Cnoncat	POLE1_CysBtail	POLE2	POLE3	POLE4	CTF18	DCC1	CTF8	CHRAC15	POLD1	POLD2	POLA1	MCM2	PSF1
-Tur_WGS	SRR22077240	Tetranychus urticae	Acariformes_Trombidiformes	364534	0	0	0	0	0	0	1	0	0	0	25	10	10	18	2
-Dpt_WGS	SRR7617918	Dermatophagoides pteronyssinus	Acariformes_Astigmata	684872	0	0	0	0	0	0	0	0	0	0	5	7	6	18	0
-Dfa_WGS	SRR3098964	Dermatophagoides farinae	Acariformes_Astigmata	749137	0	0	0	1	0	0	0	0	0	0	43	5	11	83	0
-Btr_WGS	SRR13742053	Blomia tropicalis	Acariformes_Astigmata	1588987	0	0	0	1	1	0	0	0	0	0	76	8	63	141	7
-Vde_WGS	SRR11497757	Varroa destructor	Control_Parasitiformes	2570753	23	13	3	5	4	2	21	6	1	1	21	13	28	18	6

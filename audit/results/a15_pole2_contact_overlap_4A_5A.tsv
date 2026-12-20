@@ -1,0 +1,3 @@
+cutoff_A	deletions	touching	observed	expected	perm_p_ge_observed	frac_residues_in_contact	placement
+4.0	83-97;115-118;148-154;266-271;453-458	83-97;115-118;148-154;453-458	4	1.73205	0.04995	0.11954459203036052	each deletion placed independently and uniformly along residues 1-527
+5.0	83-97;115-118;148-154;266-271;453-458	83-97;115-118;148-154;453-458	4	2.08595	0.0975	0.16888045540796964	each deletion placed independently and uniformly along residues 1-527

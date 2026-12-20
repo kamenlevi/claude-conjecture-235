@@ -1,0 +1,3 @@
+variant	n_deletions	observed_touching_contact	expected	perm_p_ge_observed	frac_residues_in_contact
+V1_original_matched	5	4	1.73205	0.04995	0.11954459203036052
+V2_matched_no_fragments	5	4	1.7292	0.0484	0.11954459203036052

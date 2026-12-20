@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or these tables, please cite them as below."
+title: "Comparative genomic evidence for loss of POLE1 and CTF18-RFC components in acariform mites: an independent test of Claude Conjecture #235 (code, tables and manuscript)"
+authors:
+  - family-names: Levi
+    given-names: Kamen Petrov
+    affiliation: Independent researcher
+    orcid: "https://orcid.org/0009-0003-1626-5919"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/kamenlevi/claude-conjecture-235"
+keywords:
+  - DNA polymerase epsilon
+  - POLE1
+  - DNA replication
+  - gene loss
+  - Acariformes
+  - mites
+  - comparative genomics
+  - Claude Conjectures

@@ -1,0 +1,49 @@
+species	segment	best_bits	domain_evalue	protein	envelope	best_alternative_profile	alternative_bits	assigned_to
+Tur_urt	POLE1_Ncat	20.4	7.3e-05	XP_015783930.2	78-388	POLD1	1925.4	POLD1
+Tur_urt	POLE1_Cnoncat	0.0						
+Tur_urt	POLE1_CysBtail	0.0						
+Pcr_cit	POLE1_Ncat	19.0	0.00018	XP_053205338.1	83-390	POLD1	1908.8	POLD1
+Pcr_cit	POLE1_Cnoncat	0.0						
+Pcr_cit	POLE1_CysBtail	0.0						
+Tev_eva	POLE1_Ncat	21.8	2.3e-05	KAO0219391.1	77-387	POLD1	1924.3	POLD1
+Tev_eva	POLE1_Cnoncat	0.0						
+Tev_eva	POLE1_CysBtail	0.0						
+Bob_obo	POLE1_Ncat	22.2	1.6e-05	XP_074604907.1	77-395	POLD1	1847.2	POLD1
+Bob_obo	POLE1_Cnoncat	0.0						
+Bob_obo	POLE1_CysBtail	0.0						
+Dti_tin	POLE1_Ncat	29.1	2e-07	RWS01642.1	28-402	POLD1	900.1	POLD1
+Dti_tin	POLE1_Cnoncat	0.0						
+Dti_tin	POLE1_CysBtail	0.0						
+Lde_del	POLE1_Ncat	24.1	5.1e-06	RWS28943.1	828-937	POLA1	1402.3	POLA1
+Lde_del	POLE1_Cnoncat	0.0						
+Lde_del	POLE1_CysBtail	0.0						
+Fse_set	POLE1_Ncat	25.5	4e-07	KAG9509671.1	28-353	POLD1	1675.9	POLD1
+Fse_set	POLE1_Cnoncat	0.0						
+Fse_set	POLE1_CysBtail	0.0						
+Dfa_far	POLE1_Ncat	749.1	6.8e-225	XP_075591225.1	19-890		0.0	POLE1_Ncat
+Dfa_far	POLE1_Cnoncat	0.0						
+Dfa_far	POLE1_CysBtail	0.0						
+Dpt_pte	POLE1_Ncat	19.8	9.4e-05	XP_027198086.2	1041-1128	POLA1	1424.2	POLA1
+Dpt_pte	POLE1_Cnoncat	0.0						
+Dpt_pte	POLE1_CysBtail	0.0						
+Btr_tro	POLE1_Ncat	22.8	9.1e-06	KAJ6221641.1	990-1126	POLA1	1482.1	POLA1
+Btr_tro	POLE1_Cnoncat	0.0						
+Btr_tro	POLE1_CysBtail	0.0						
+Ssc_sca	POLE1_Ncat	17.2	0.00037	UXI18053.1	249-388	POLD1	1853.1	POLD1
+Ssc_sca	POLE1_Cnoncat	0.0						
+Ssc_sca	POLE1_CysBtail	0.0						
+Pov_ovi	POLE1_Ncat	15.7	0.0015	CAQ5195258.1	252-396	POLD1	1883.3	POLD1
+Pov_ovi	POLE1_Cnoncat	0.0						
+Pov_ovi	POLE1_CysBtail	0.0						
+Tpu_put	POLE1_Ncat	21.8	3.7e-05	KAH9391151.1	847-968	POLA1	1234.8	POLA1
+Tpu_put	POLE1_Cnoncat	0.0						
+Tpu_put	POLE1_CysBtail	0.0						
+Ema_may	POLE1_Ncat	23.1	1e-05	OTF76403.1	28-149	POLA1	380.2	POLA1
+Ema_may	POLE1_Cnoncat	0.0						
+Ema_may	POLE1_CysBtail	0.0						
+Oni_nit	POLE1_Ncat	23.4	9.4e-06	XP_054168537.1	664-775	POLA1	1535.0	POLA1
+Oni_nit	POLE1_Cnoncat	0.0						
+Oni_nit	POLE1_CysBtail	0.0						
+Ono_nov	POLE1_Ncat	22.2	3e-05	CAG2165802.1	903-1014	POLA1	1660.1	POLA1
+Ono_nov	POLE1_Cnoncat	0.0						
+Ono_nov	POLE1_CysBtail	0.0						

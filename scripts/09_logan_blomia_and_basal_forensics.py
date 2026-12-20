@@ -20,7 +20,7 @@ import re
 import subprocess
 import pandas as pd
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-235"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repository root
 RES_DIR = os.path.join(BASE, "results")
 OUT_DIR = os.path.join(RES_DIR, "logan_forensics")
 os.makedirs(OUT_DIR, exist_ok=True)
@@ -67,6 +67,8 @@ TARGETS = ["POLE1_Ncat", "POLE1_Cnoncat", "POLE1_CysBtail", "POLE2", "POLE3", "P
 
 def scan_logan_run(item):
     label, acc, sp, clade, mod = item
+    if not re.fullmatch(r"[SED]RR[0-9]+", acc):  # run accessions only (values go into shell commands)
+        raise ValueError(f"unexpected run accession: {acc!r}")
     url = f"https://logan-pub.s3.amazonaws.com/c/{acc}/{acc}.contigs.fa.zst"
     hits_tsv = os.path.join(OUT_DIR, f"{label}_{acc}_hits.tsv")
     fa_zst = os.path.join(OUT_DIR, f"{acc}.contigs.fa.zst")

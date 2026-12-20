@@ -1,0 +1,181 @@
+gene	source	target	rbh_n_left	rbh_n_right	rbh_bracketed	rbh_bracket	rbh_bracket_gene_gap	rbh_focal_inside_bracket	onehit_bracketed	onehit_bracket
+DCC1	Isc_sca	Tur_urt	5	4	False		-1	False	False	
+POLE4	Isc_sca	Tur_urt	6	5	False		-1	False	False	
+CTF18	Isc_sca	Tur_urt	3	2	False		-1	False	False	
+CTF8	Isc_sca	Tur_urt	3	0	False		-1	False	False	
+POLE1	Isc_sca	Tur_urt	3	3	False		-1	False	False	
+POLD1	Isc_sca	Tur_urt	6	3	False		-1	False	False	
+POLA1	Isc_sca	Tur_urt	2	3	False		-1	False	False	
+MCM2	Isc_sca	Tur_urt	1	5	False		-1	False	False	
+MCM3	Isc_sca	Tur_urt	2	5	False		-1	False	False	
+PCNA	Isc_sca	Tur_urt	4	2	False		-1	False	False	
+PSF1	Isc_sca	Tur_urt	6	5	False		-1	False	False	
+PRIM1	Isc_sca	Tur_urt	7	5	False		-1	False	False	
+RFC2	Isc_sca	Tur_urt	2	1	False		-1	False	False	
+CDC45	Isc_sca	Tur_urt	2	3	False		-1	False	False	
+TIMELESS	Isc_sca	Tur_urt	0	3	False		-1	False	False	
+DCC1	Isc_sca	Bob_obo	5	3	False		-1	False	False	
+POLE4	Isc_sca	Bob_obo	6	5	False		-1	False	False	
+CTF18	Isc_sca	Bob_obo	2	2	False		-1	False	False	
+CTF8	Isc_sca	Bob_obo	3	0	False		-1	False	False	
+POLE1	Isc_sca	Bob_obo	3	4	False		-1	False	False	
+POLD1	Isc_sca	Bob_obo	5	3	False		-1	False	False	
+POLA1	Isc_sca	Bob_obo	2	2	False		-1	False	False	
+MCM2	Isc_sca	Bob_obo	1	5	False		-1	False	False	
+MCM3	Isc_sca	Bob_obo	2	5	False		-1	False	False	
+PCNA	Isc_sca	Bob_obo	3	3	False		-1	False	False	
+PSF1	Isc_sca	Bob_obo	6	5	False		-1	False	False	
+PRIM1	Isc_sca	Bob_obo	7	4	False		-1	False	False	
+RFC2	Isc_sca	Bob_obo	2	1	False		-1	False	False	
+CDC45	Isc_sca	Bob_obo	2	3	False		-1	False	False	
+TIMELESS	Isc_sca	Bob_obo	0	3	False		-1	False	True	NC_134079.1:487-494
+DCC1	Isc_sca	Dfa_far	4	4	True	NC_134677.1:1278-1280	2	False	True	NC_134677.1:1278-1280
+POLE4	Isc_sca	Dfa_far	5	6	False		-1	False	False	
+CTF18	Isc_sca	Dfa_far	1	2	False		-1	False	False	
+CTF8	Isc_sca	Dfa_far	3	0	False		-1	False	False	
+POLE1	Isc_sca	Dfa_far	3	3	False		-1	False	False	
+POLD1	Isc_sca	Dfa_far	6	3	False		-1	False	False	
+POLA1	Isc_sca	Dfa_far	1	1	False		-1	False	False	
+MCM2	Isc_sca	Dfa_far	1	5	False		-1	False	False	
+MCM3	Isc_sca	Dfa_far	2	6	False		-1	False	False	
+PCNA	Isc_sca	Dfa_far	4	2	False		-1	False	False	
+PSF1	Isc_sca	Dfa_far	6	5	False		-1	False	False	
+PRIM1	Isc_sca	Dfa_far	7	4	False		-1	False	False	
+RFC2	Isc_sca	Dfa_far	2	1	False		-1	False	False	
+CDC45	Isc_sca	Dfa_far	1	3	False		-1	False	False	
+TIMELESS	Isc_sca	Dfa_far	0	2	False		-1	False	False	
+DCC1	Isc_sca	Dpt_pte	4	4	True	NW_027461530.1:60-63	3	False	True	NW_027461530.1:60-63
+POLE4	Isc_sca	Dpt_pte	6	6	True	NW_027461528.1:420-429	9	False	True	NW_027461528.1:420-429
+CTF18	Isc_sca	Dpt_pte	2	2	False		-1	False	False	
+CTF8	Isc_sca	Dpt_pte	3	0	False		-1	False	False	
+POLE1	Isc_sca	Dpt_pte	3	3	False		-1	False	False	
+POLD1	Isc_sca	Dpt_pte	6	3	False		-1	False	False	
+POLA1	Isc_sca	Dpt_pte	1	1	False		-1	False	False	
+MCM2	Isc_sca	Dpt_pte	1	5	False		-1	False	False	
+MCM3	Isc_sca	Dpt_pte	2	6	False		-1	False	False	
+PCNA	Isc_sca	Dpt_pte	4	2	False		-1	False	False	
+PSF1	Isc_sca	Dpt_pte	6	5	False		-1	False	False	
+PRIM1	Isc_sca	Dpt_pte	7	4	False		-1	False	False	
+RFC2	Isc_sca	Dpt_pte	2	1	False		-1	False	False	
+CDC45	Isc_sca	Dpt_pte	1	2	False		-1	False	False	
+TIMELESS	Isc_sca	Dpt_pte	0	2	False		-1	False	False	
+DCC1	Isc_sca	Btr_tro	1	4	False		-1	False	True	CM055088.1:1987-1988
+POLE4	Isc_sca	Btr_tro	4	4	False		-1	False	False	
+CTF18	Isc_sca	Btr_tro	2	1	False		-1	False	False	
+CTF8	Isc_sca	Btr_tro	3	0	False		-1	False	False	
+POLE1	Isc_sca	Btr_tro	3	4	False		-1	False	False	
+POLD1	Isc_sca	Btr_tro	6	3	False		-1	False	False	
+POLA1	Isc_sca	Btr_tro	2	1	False		-1	False	False	
+MCM2	Isc_sca	Btr_tro	1	5	False		-1	False	False	
+MCM3	Isc_sca	Btr_tro	2	5	False		-1	False	False	
+PCNA	Isc_sca	Btr_tro	3	1	False		-1	False	False	
+PSF1	Isc_sca	Btr_tro	5	5	False		-1	False	False	
+PRIM1	Isc_sca	Btr_tro	7	4	False		-1	False	False	
+RFC2	Isc_sca	Btr_tro	2	2	False		-1	False	False	
+CDC45	Isc_sca	Btr_tro	1	3	False		-1	False	False	
+TIMELESS	Isc_sca	Btr_tro	0	2	False		-1	False	False	
+DCC1	Isc_sca	Oni_nit	5	5	True	NW_026533192.1:296-306	10	False	True	NW_026533192.1:296-306
+POLE4	Isc_sca	Oni_nit	6	6	False		-1	False	False	
+CTF18	Isc_sca	Oni_nit	2	2	False		-1	False	False	
+CTF8	Isc_sca	Oni_nit	4	0	False		-1	False	False	
+POLE1	Isc_sca	Oni_nit	3	4	False		-1	False	False	
+POLD1	Isc_sca	Oni_nit	7	3	False		-1	False	False	
+POLA1	Isc_sca	Oni_nit	2	1	True	NW_026533197.1:54-55	1	False	True	NW_026533197.1:54-55
+MCM2	Isc_sca	Oni_nit	1	5	False		-1	False	False	
+MCM3	Isc_sca	Oni_nit	2	4	False		-1	False	False	
+PCNA	Isc_sca	Oni_nit	4	2	False		-1	False	False	
+PSF1	Isc_sca	Oni_nit	5	5	False		-1	False	False	
+PRIM1	Isc_sca	Oni_nit	7	4	False		-1	False	False	
+RFC2	Isc_sca	Oni_nit	2	2	False		-1	False	False	
+CDC45	Isc_sca	Oni_nit	2	3	True	NW_026533250.1:178-188	10	True	True	NW_026533250.1:178-188
+TIMELESS	Isc_sca	Oni_nit	0	2	False		-1	False	False	
+DCC1	Goc_occ	Tur_urt	5	4	False		-1	False	True	NC_142958.1:881-881
+POLE4	Goc_occ	Tur_urt	4	3	False		-1	False	False	
+CTF18	Goc_occ	Tur_urt	4	5	False		-1	False	False	
+CTF8	Goc_occ	Tur_urt	6	5	True	NC_142958.1:1883-1884	1	False	True	NC_142958.1:1883-1884
+POLE1	Goc_occ	Tur_urt	4	7	False		-1	False	False	
+POLD1	Goc_occ	Tur_urt	4	1	False		-1	False	False	
+POLA1	Goc_occ	Tur_urt	6	2	False		-1	False	False	
+MCM2	Goc_occ	Tur_urt	5	6	False		-1	False	False	
+MCM3	Goc_occ	Tur_urt	4	5	False		-1	False	False	
+PCNA	Goc_occ	Tur_urt	1	5	False		-1	False	True	NC_142959.1:2130-2140
+PSF1	Goc_occ	Tur_urt	6	4	False		-1	False	False	
+PRIM1	Goc_occ	Tur_urt	7	7	False		-1	False	False	
+RFC2	Goc_occ	Tur_urt	3	6	False		-1	False	False	
+CDC45	Goc_occ	Tur_urt	4	2	False		-1	False	False	
+TIMELESS	Goc_occ	Tur_urt	1	3	False		-1	False	False	
+DCC1	Goc_occ	Bob_obo	4	6	False		-1	False	True	NC_134079.1:1087-1087
+POLE4	Goc_occ	Bob_obo	3	3	False		-1	False	False	
+CTF18	Goc_occ	Bob_obo	3	6	False		-1	False	False	
+CTF8	Goc_occ	Bob_obo	5	5	False		-1	False	False	
+POLE1	Goc_occ	Bob_obo	4	7	False		-1	False	False	
+POLD1	Goc_occ	Bob_obo	4	1	False		-1	False	False	
+POLA1	Goc_occ	Bob_obo	5	1	False		-1	False	False	
+MCM2	Goc_occ	Bob_obo	5	6	False		-1	False	False	
+MCM3	Goc_occ	Bob_obo	4	2	False		-1	False	False	
+PCNA	Goc_occ	Bob_obo	1	6	False		-1	False	False	
+PSF1	Goc_occ	Bob_obo	4	5	False		-1	False	False	
+PRIM1	Goc_occ	Bob_obo	6	4	False		-1	False	False	
+RFC2	Goc_occ	Bob_obo	3	6	False		-1	False	False	
+CDC45	Goc_occ	Bob_obo	4	2	False		-1	False	False	
+TIMELESS	Goc_occ	Bob_obo	2	4	False		-1	False	False	
+DCC1	Goc_occ	Dfa_far	4	4	False		-1	False	True	NC_134681.1:140-140
+POLE4	Goc_occ	Dfa_far	5	2	False		-1	False	False	
+CTF18	Goc_occ	Dfa_far	4	5	False		-1	False	False	
+CTF8	Goc_occ	Dfa_far	6	6	False		-1	False	False	
+POLE1	Goc_occ	Dfa_far	2	7	False		-1	False	False	
+POLD1	Goc_occ	Dfa_far	1	1	False		-1	False	False	
+POLA1	Goc_occ	Dfa_far	7	4	False		-1	False	False	
+MCM2	Goc_occ	Dfa_far	5	6	False		-1	False	False	
+MCM3	Goc_occ	Dfa_far	5	5	False		-1	False	False	
+PCNA	Goc_occ	Dfa_far	2	6	False		-1	False	False	
+PSF1	Goc_occ	Dfa_far	2	3	False		-1	False	False	
+PRIM1	Goc_occ	Dfa_far	5	6	False		-1	False	False	
+RFC2	Goc_occ	Dfa_far	3	6	False		-1	False	False	
+CDC45	Goc_occ	Dfa_far	4	2	False		-1	False	False	
+TIMELESS	Goc_occ	Dfa_far	2	3	False		-1	False	False	
+DCC1	Goc_occ	Dpt_pte	4	4	False		-1	False	True	NW_027461567.1:12-12
+POLE4	Goc_occ	Dpt_pte	5	3	False		-1	False	False	
+CTF18	Goc_occ	Dpt_pte	4	5	False		-1	False	False	
+CTF8	Goc_occ	Dpt_pte	5	6	False		-1	False	False	
+POLE1	Goc_occ	Dpt_pte	2	7	False		-1	False	False	
+POLD1	Goc_occ	Dpt_pte	1	1	False		-1	False	False	
+POLA1	Goc_occ	Dpt_pte	7	4	False		-1	False	False	
+MCM2	Goc_occ	Dpt_pte	5	6	False		-1	False	False	
+MCM3	Goc_occ	Dpt_pte	5	6	False		-1	False	False	
+PCNA	Goc_occ	Dpt_pte	2	6	False		-1	False	False	
+PSF1	Goc_occ	Dpt_pte	3	3	False		-1	False	False	
+PRIM1	Goc_occ	Dpt_pte	5	6	False		-1	False	False	
+RFC2	Goc_occ	Dpt_pte	3	6	False		-1	False	False	
+CDC45	Goc_occ	Dpt_pte	3	2	False		-1	False	False	
+TIMELESS	Goc_occ	Dpt_pte	2	3	False		-1	False	False	
+DCC1	Goc_occ	Btr_tro	3	4	False		-1	False	True	CM055091.1:685-685
+POLE4	Goc_occ	Btr_tro	4	3	False		-1	False	False	
+CTF18	Goc_occ	Btr_tro	3	6	False		-1	False	False	
+CTF8	Goc_occ	Btr_tro	4	4	False		-1	False	False	
+POLE1	Goc_occ	Btr_tro	4	7	False		-1	False	False	
+POLD1	Goc_occ	Btr_tro	3	1	False		-1	False	False	
+POLA1	Goc_occ	Btr_tro	6	4	False		-1	False	False	
+MCM2	Goc_occ	Btr_tro	5	5	False		-1	False	False	
+MCM3	Goc_occ	Btr_tro	4	5	False		-1	False	False	
+PCNA	Goc_occ	Btr_tro	1	5	False		-1	False	False	
+PSF1	Goc_occ	Btr_tro	3	3	False		-1	False	False	
+PRIM1	Goc_occ	Btr_tro	5	6	False		-1	False	False	
+RFC2	Goc_occ	Btr_tro	3	5	False		-1	False	False	
+CDC45	Goc_occ	Btr_tro	4	2	False		-1	False	False	
+TIMELESS	Goc_occ	Btr_tro	2	3	False		-1	False	False	
+DCC1	Goc_occ	Oni_nit	4	7	False		-1	False	True	NW_026533207.1:118-118
+POLE4	Goc_occ	Oni_nit	4	4	False		-1	False	False	
+CTF18	Goc_occ	Oni_nit	4	5	False		-1	False	False	
+CTF8	Goc_occ	Oni_nit	7	6	False		-1	False	False	
+POLE1	Goc_occ	Oni_nit	4	7	False		-1	False	False	
+POLD1	Goc_occ	Oni_nit	4	2	False		-1	False	False	
+POLA1	Goc_occ	Oni_nit	6	3	False		-1	False	False	
+MCM2	Goc_occ	Oni_nit	5	6	False		-1	False	False	
+MCM3	Goc_occ	Oni_nit	6	5	False		-1	False	False	
+PCNA	Goc_occ	Oni_nit	2	8	False		-1	False	False	
+PSF1	Goc_occ	Oni_nit	5	4	False		-1	False	False	
+PRIM1	Goc_occ	Oni_nit	5	7	False		-1	False	False	
+RFC2	Goc_occ	Oni_nit	3	6	False		-1	False	False	
+CDC45	Goc_occ	Oni_nit	2	2	False		-1	False	False	
+TIMELESS	Goc_occ	Oni_nit	2	4	False		-1	False	False	
