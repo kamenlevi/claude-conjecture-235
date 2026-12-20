@@ -4,7 +4,7 @@
 Subject: Independent test of Conjecture #235: POLE1 loss confirmed, and POLE4 and the whole CTF18-RFC clamp loader are lost too
 
 Kamen Petrov Levi (independent researcher) · ORCID 0009-0003-1626-5919 · kamenlevi@gmail.com
-Preprint: [bioRxiv DOI]   Code and tables: https://github.com/kamenlevi/claude-conjecture-235 / https://doi.org/10.5281/zenodo.25456344
+Preprint: https://doi.org/10.5281/zenodo.25456450   Code and tables: https://github.com/kamenlevi/claude-conjecture-235 / https://doi.org/10.5281/zenodo.25456344
 
 I re-tested Conjecture #235 with public data: 30 annotated chelicerate proteomes (16 acariform), 25 acariform genome assemblies, 13 Logan v1.2 assemblies and 3.39 million raw acariform WGS reads. Your POLE1 result holds. What is new is below.
 
