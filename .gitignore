@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Large public inputs (genomes, proteomes, GFF3, PDB structures; 3.5 GB),
+# re-downloaded by scripts/01-03. Small curated inputs are kept.
+data/*
+!data/seeds/
+!data/hmms/
+data/seeds/*.dmnd
+data/hmms/*.hmm
+
+# BLAST nucleotide databases built from data/genomes (483 MB)
+results/tblastn_tmp/*_nucldb*
+
+# Audit intermediates (alignments, trees, DIAMOND/BLAST outputs; 144 MB)
+audit/work/
+
+# Local-only files
+SUBMISSION_CHECKLIST.md

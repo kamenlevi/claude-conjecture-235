@@ -1,0 +1,137 @@
+<p><!--
+QBlastInfoBegin
+	Status=READY
+QBlastInfoEnd
+--><p>
+<PRE>
+
+BLASTP 2.18.0+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro
+A. Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and
+David J. Lipman (1997), "Gapped BLAST and PSI-BLAST: a new
+generation of protein database search programs", Nucleic
+Acids Res. 25:3389-3402.
+
+
+Reference for compositional score matrix adjustment: Stephen
+F. Altschul, John C. Wootton, E. Michael Gertz, Richa
+Agarwala, Aleksandr Morgulis, Alejandro A. Schaffer, and
+Yi-Kuo Yu (2005) "Protein database searches using
+compositionally adjusted substitution matrices", FEBS J.
+272:5101-5109.
+
+
+RID: JFCVHPPF016
+
+
+Database: All non-redundant GenBank CDS
+translations+PDB+SwissProt+PIR+PRF excluding environmental samples
+from WGS projects
+           1,212,227,759 sequences; 455,552,084,132 total letters
+Query= Blomia_RNA47_POLE1_tail_150aa
+
+Length=150
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+XP_056631906.1 DNA polymerase epsilon catalytic subunit 1 isof...  82.4    2e-14  29%         
+XP_056631907.1 DNA polymerase epsilon catalytic subunit A isof...  82.4    2e-14  29%         
+CAO6048797.1 Putative dna polymerase epsilon catalytic [Perkin...  81.3    5e-14  32%         
+CAO6046470.1 Putative dna polymerase epsilon catalytic [Perkin...  81.3    5e-14  32%         
+KAF4695117.1 hypothetical protein FOZ60_005854 [Perkinsus olseni]  81.3    5e-14  32%         
+CAO5966683.1 Putative dna polymerase epsilon catalytic [Perkin...  81.3    5e-14  32%         
+KAF4653885.1 hypothetical protein FOZ61_008631 [Perkinsus olseni]  81.3    5e-14  32%         
+CAO6036459.1 Putative dna polymerase epsilon catalytic [Perkin...  80.1    1e-13  32%         
+CEM47392.1 unnamed protein product [Chromera velia]                79.7    2e-13  32%         
+WFD03311.1 DNA-directed DNA polymerase [Malassezia obtusa]         79.7    2e-13  35%         
+KAF4748465.1 hypothetical protein FOZ62_006944, partial [Perki...  77.4    2e-13  32%         
+CAO5990774.1 Putative dna polymerase epsilon catalytic [Perkin...  78.2    5e-13  31%         
+XP_057662319.1 DNA polymerase epsilon catalytic subunit 1 [Dio...  76.6    2e-12  28%         
+KAL5259965.1 hypothetical protein ACHWQZ_G010173 [Mnemiopsis l...  76.6    2e-12  30%         
+KAL5259964.1 hypothetical protein ACHWQZ_G010173 [Mnemiopsis l...  76.6    2e-12  30%         
+
+ALIGNMENTS
+>XP_056631906.1 DNA polymerase epsilon catalytic subunit 1 isoform X1 [Diorhabda 
+sublineata]
+Length=2225
+
+ Score = 82.4 bits (202),  Expect = 2e-14, Method: Composition-based stats.
+ Identities = 37/127 (29%), Positives = 60/127 (47%), Gaps = 0/127 (0%)
+
+Query  22    ITLILPNIFCSNCGHNDNLDLSSIDLDQKSQIFCPRCKRPYSEDTIECRLVTLVETHIAA  81
+             ++ I+P I C  C H  ++DL        S  FCP C   Y    IEC ++ +V   + A
+Sbjct  2094  VSYIIPQIICRACNHCRDIDLGRDQFRSDSAWFCPLCNSEYDNAEIECVMLNIVNKKLLA  2153
+
+Query  82    LQSRDVHCVRCKSARRLRCQRYCQCGGSYAFCAKLGDTCLLLKTLKSIASSTDLPWLGAV  141
+                +D+ C +C   +     ++C C  +Y       D   LL+T KS+A + ++P L   
+Sbjct  2154  YNLQDLQCKKCMQIKPDNINKHCVCSSTYKCLISKNDLIKLLQTFKSLAQTFNMPALSET  2213
+
+Query  142   VDDLWDF  148
+             VD ++ F
+Sbjct  2214  VDQIFQF  2220
+
+
+>XP_056631907.1 DNA polymerase epsilon catalytic subunit A isoform X2 [Diorhabda 
+sublineata]
+Length=2103
+
+ Score = 82.4 bits (202),  Expect = 2e-14, Method: Composition-based stats.
+ Identities = 37/127 (29%), Positives = 60/127 (47%), Gaps = 0/127 (0%)
+
+Query  22    ITLILPNIFCSNCGHNDNLDLSSIDLDQKSQIFCPRCKRPYSEDTIECRLVTLVETHIAA  81
+             ++ I+P I C  C H  ++DL        S  FCP C   Y    IEC ++ +V   + A
+Sbjct  1972  VSYIIPQIICRACNHCRDIDLGRDQFRSDSAWFCPLCNSEYDNAEIECVMLNIVNKKLLA  2031
+
+Query  82    LQSRDVHCVRCKSARRLRCQRYCQCGGSYAFCAKLGDTCLLLKTLKSIASSTDLPWLGAV  141
+                +D+ C +C   +     ++C C  +Y       D   LL+T KS+A + ++P L   
+Sbjct  2032  YNLQDLQCKKCMQIKPDNINKHCVCSSTYKCLISKNDLIKLLQTFKSLAQTFNMPALSET  2091
+
+Query  142   VDDLWDF  148
+             VD ++ F
+Sbjct  2092  VDQIFQF  2098
+
+
+  Database: All non-redundant GenBank CDS translations+PDB+SwissProt+PIR+PRF
+excluding environmental samples from WGS projects
+    Posted date:  Dec 17, 2026  5:55 AM
+  Number of letters in database: 455,552,084,132
+  Number of sequences in database:  1,212,227,759
+
+Lambda      K        H
+   0.325    0.139    0.452 
+Gapped
+Lambda      K        H
+   0.267   0.0410    0.140 
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Number of Sequences: 1212227759
+Number of Hits to DB: 25362225
+Number of extensions: 23528
+Number of successful extensions: 4858
+Number of sequences better than 100: 70
+Number of HSP's better than 100 without gapping: 0
+Number of HSP's gapped: 3282
+Number of HSP's successfully gapped: 70
+Length of query: 150
+Length of database: 455552084132
+Length adjustment: 114
+Effective length of query: 36
+Effective length of database: 317358119606
+Effective search space: 11424892305816
+Effective search space used: 11424892305816
+T: 20
+A: 40
+X1: 15 (7.0 bits)
+X2: 38 (14.6 bits)
+X3: 64 (24.7 bits)
+S1: 40 (20.0 bits)
+S2: 84 (37.0 bits)
+ka-blk-alpha gapped: 1.9
+ka-blk-alpha ungapped: 0.7916
+ka-blk-alpha_v gapped: 42.6028
+ka-blk-alpha_v ungapped: 4.96466
+ka-blk-sigma gapped: 43.6362
+
+

@@ -1,0 +1,14 @@
+label	run	species	clade	modality	reads_scanned	POLE1_Ncat	POLE1_Cnoncat	POLE1_CysBtail	POLE2	POLE3	POLE4	CTF18	DCC1	CTF8	CHRAC15	POLD1	POLD2	POLA1	MCM2	PSF1
+Tur_WGS	SRR22077240	Tetranychus urticae	Acariformes_Trombidiformes	WGS_Illumina	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Dpt_WGS	SRR7617918	Dermatophagoides pteronyssinus	Acariformes_Astigmata	WGS_Illumina	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Dfa_WGS	SRR3098964	Dermatophagoides farinae	Acariformes_Astigmata	WGS_Illumina	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Btr_WGS_IL	SRR13742052	Blomia tropicalis	Acariformes_Astigmata	WGS_Illumina	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Btr_WGS_PB	SRR13742051	Blomia tropicalis	Acariformes_Astigmata	WGS_PacBio	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Btr_WGS_ON	SRR26067960	Blomia tropicalis	Acariformes_Astigmata	WGS_ONT	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Btr_RNA1	SRR13742047	Blomia tropicalis	Acariformes_Astigmata	RNA_Illumina	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Btr_RNA2	SRR13742048	Blomia tropicalis	Acariformes_Astigmata	RNA_Illumina	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Nli_Bdell	SRR3932788	Neomolgus littoralis	Acariformes_Bdellidae	WGS_Illumina	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Dfo_Demod	SRR8351662	Demodex folliculorum	Acariformes_Demodicidae	RNA_Illumina	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Hru_Enart	SRR4039020	Hypochthonius rufulus	Acariformes_Enarthronota	RNA_Illumina	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Vde_WGS	SRR11497757	Varroa destructor	Control_Parasitiformes	WGS_Illumina	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Gsu_Solif	SRR22177533	Galeodes sulfuripes	Control_Solifugae	RNA_Illumina	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0

@@ -1,0 +1,631 @@
+short_id	species	group	suborder	hmm_gene	top_hit_id	full_bitscore	full_evalue	dom_bitscore	dom_evalue
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLE1	XP_015783930.2	20.7	3.9e-05	17.2	0.00046
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLE1_Ncat	XP_015783930.2	27.1	7.1e-07	20.4	7.3e-05
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLE1_Cnoncat		0.0	1.0	0.0	1.0
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLE1_CysBtail		0.0	1.0	0.0	1.0
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLE2		0.0	1.0	0.0	1.0
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLE3	XP_015792554.1	65.8	3.9e-18	65.8	3.9e-18
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLE4	XP_015788659.1	72.4	3.1e-20	71.4	6.3e-20
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	CTF18	XP_015785166.3	71.3	4.6e-20	71.3	4.6e-20
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	DCC1		0.0	1.0	0.0	1.0
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	CTF8		0.0	1.0	0.0	1.0
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	CHRAC15	XP_015788659.1	57.1	1.4e-15	56.3	2.4e-15
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLD1	XP_015783930.2	1925.5	0.0	1925.4	0.0
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLD2	XP_015785787.2	435.8	1.4e-130	435.6	1.5e-130
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLD3	XP_015792081.1	43.3	2.1e-11	43.3	2.1e-11
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLD4		0.0	1.0	0.0	1.0
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLA1	XP_015788269.2	1318.1	0.0	1312.9	0.0
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	MCM2	XP_015787826.1	1333.2	0.0	1332.9	0.0
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	PSF1	XP_015793180.1	204.6	1.1e-60	204.4	1.2e-60
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	CLASPIN	XP_015792231.2	106.3	1.6e-30	102.0	3.1e-29
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	TIMELESS	XP_015789018.2	708.8	1.2e-212	708.8	1.2e-212
+Tur_urt	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	TIPIN	XP_015794106.2	160.6	6.1e-47	160.6	6.1e-47
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLE1	XP_053205338.1	19.6	7.7e-05	15.8	0.001
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLE1_Ncat	XP_053205338.1	25.9	1.4e-06	19.0	0.00018
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLE1_Cnoncat		0.0	1.0	0.0	1.0
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLE1_CysBtail		0.0	1.0	0.0	1.0
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLE2		0.0	1.0	0.0	1.0
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLE3	XP_053209910.1	65.9	3.2e-18	65.2	5.3e-18
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLE4	XP_053208124.1	71.3	5.9e-20	70.7	9.5e-20
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	CTF18	XP_053209725.1	71.8	3e-20	71.8	3e-20
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	DCC1		0.0	1.0	0.0	1.0
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	CTF8		0.0	1.0	0.0	1.0
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	CHRAC15	XP_053208124.1	57.6	8.5e-16	57.0	1.3e-15
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLD1	XP_053205338.1	1908.9	0.0	1908.8	0.0
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLD2	XP_053213104.1	454.2	3.1e-136	454.0	3.8e-136
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLD3	XP_053206085.1	64.5	7e-18	57.7	8.3e-16
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLD4		0.0	1.0	0.0	1.0
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLA1	XP_053207182.1	1278.8	0.0	1276.8	0.0
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	MCM2	XP_053200340.1	1322.1	0.0	1321.8	0.0
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	PSF1	XP_053203641.1	195.5	6.2e-58	195.3	7e-58
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	CLASPIN	XP_053206067.1	86.6	1.3e-24	86.6	1.3e-24
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	TIMELESS	XP_053205244.1	592.5	1.4e-177	489.0	2.4e-146
+Pcr_cit	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	TIPIN	XP_053211504.1	125.9	2e-36	124.2	6.4e-36
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLE1	KAO0219391.1	21.4	2.1e-05	18.4	0.00017
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLE1_Ncat	KAO0219391.1	28.1	3e-07	21.8	2.3e-05
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLE1_Cnoncat		0.0	1.0	0.0	1.0
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLE1_CysBtail		0.0	1.0	0.0	1.0
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLE2		0.0	1.0	0.0	1.0
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLE3	KAO0209625.1	65.8	3.3e-18	65.8	3.3e-18
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLE4	KAO0215485.1	72.5	2.5e-20	71.2	6.3e-20
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	CTF18	KAO0212878.1	70.4	7.5e-20	70.2	8.5e-20
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	DCC1		0.0	1.0	0.0	1.0
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	CTF8		0.0	1.0	0.0	1.0
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	CHRAC15	KAO0215485.1	56.7	1.6e-15	55.9	2.9e-15
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLD1	KAO0219391.1	1924.5	0.0	1924.3	0.0
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLD2	KAO0209417.1	442.6	9.8e-133	442.4	1.2e-132
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLD3	KAO0217977.1	46.5	2e-12	44.9	6e-12
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLD4		0.0	1.0	0.0	1.0
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLA1	KAO0208501.1	1316.4	0.0	1316.1	0.0
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	MCM2	KAO0207983.1	1336.9	0.0	1336.6	0.0
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	PSF1	KAO0218888.1	202.2	5.1e-60	202.0	5.8e-60
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	CLASPIN	KAO0217978.1	96.2	1.5e-27	93.5	1e-26
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	TIMELESS	KAO0209377.1	700.5	3.3e-210	700.5	3.3e-210
+Tev_eva	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	TIPIN	KAO0211237.1	145.3	2.4e-42	143.6	7.6e-42
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLE1	XP_074604907.1	20.4	3.7e-05	18.0	0.0002
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLE1_Ncat	XP_074604907.1	25.8	1.3e-06	22.2	1.6e-05
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLE1_Cnoncat		0.0	1.0	0.0	1.0
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLE1_CysBtail		0.0	1.0	0.0	1.0
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLE2		0.0	1.0	0.0	1.0
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLE3	XP_074598379.1	69.9	1.6e-19	69.6	2e-19
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLE4	XP_074592944.1	73.8	8.5e-21	72.9	1.6e-20
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	CTF18	XP_074604791.1	77.1	6.4e-22	77.1	6.4e-22
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	DCC1		0.0	1.0	0.0	1.0
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	CTF8		0.0	1.0	0.0	1.0
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	CHRAC15	XP_074592944.1	57.4	8.9e-16	56.6	1.5e-15
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLD1	XP_074604907.1	1847.5	0.0	1847.2	0.0
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLD2	XP_074603350.1	507.3	2.2e-152	507.1	2.4e-152
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLD3	XP_074595317.1	24.0	1.2e-05	24.0	1.2e-05
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLD4		0.0	1.0	0.0	1.0
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLA1	XP_074594679.1	1193.1	0.0	1189.4	0.0
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	MCM2	XP_074598490.1	1255.7	0.0	1255.4	0.0
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	PSF1	XP_074599632.1	181.5	1e-53	181.3	1.1e-53
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	CLASPIN	XP_074595318.1	103.6	8.1e-30	103.1	1.2e-29
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	TIMELESS	XP_074597242.1	732.7	5.8e-220	732.7	5.8e-220
+Bob_obo	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	TIPIN	XP_074597727.1	78.8	3.7e-22	78.7	3.9e-22
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLE1	RWR98760.1	24.6	3.1e-06	24.3	3.7e-06
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLE1_Ncat	RWS01642.1	29.9	1.2e-07	29.1	2e-07
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLE1_Cnoncat		0.0	1.0	0.0	1.0
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLE1_CysBtail		0.0	1.0	0.0	1.0
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLE2	RWS12041.1	83.5	1.1e-23	43.7	1.3e-11
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLE3	RWS07940.1	131.0	3.5e-38	130.8	4.1e-38
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLE4	RWS16494.1	70.4	1.4e-19	69.4	3e-19
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	CTF18	RWS04227.1	95.0	3.7e-27	92.2	2.6e-26
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	DCC1		0.0	1.0	0.0	1.0
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	CTF8		0.0	1.0	0.0	1.0
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	CHRAC15	RWS17777.1	116.9	4.3e-34	116.7	5.2e-34
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLD1	RWS07555.1	1893.8	0.0	1893.5	0.0
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLD2	RWS09785.1	539.6	5e-162	539.3	6e-162
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLD3		0.0	1.0	0.0	1.0
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLD4		0.0	1.0	0.0	1.0
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLA1	RWS15467.1	1530.7	0.0	1414.4	0.0
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	MCM2	RWS13295.1	1397.4	0.0	1397.1	0.0
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	PSF1	RWS13439.1	261.7	3.9e-78	261.6	4.4e-78
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	CLASPIN		0.0	1.0	0.0	1.0
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	TIMELESS	RWS17114.1	912.5	4.8e-274	912.5	4.8e-274
+Dti_tin	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	TIPIN	RWS05300.1	198.7	1.8e-58	198.7	1.8e-58
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLE1		0.0	1.0	0.0	1.0
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLE1_Ncat	RWS28943.1	25.1	2.5e-06	24.1	5.1e-06
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLE1_Cnoncat		0.0	1.0	0.0	1.0
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLE1_CysBtail		0.0	1.0	0.0	1.0
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLE2		0.0	1.0	0.0	1.0
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLE3	RWS18965.1	105.9	1.5e-30	105.8	1.6e-30
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLE4	RWS31899.1	70.2	1.3e-19	69.2	2.6e-19
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	CTF18	RWS26715.1	99.8	9.8e-29	94.6	3.6e-27
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	DCC1		0.0	1.0	0.0	1.0
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	CTF8		0.0	1.0	0.0	1.0
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	CHRAC15	RWS30281.1	102.6	9.7e-30	102.3	1.1e-29
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLD1	RWS28033.1	1738.1	0.0	1367.1	0.0
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLD2	RWS30482.1	520.2	3.1e-156	520.0	3.4e-156
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLD3		0.0	1.0	0.0	1.0
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLD4		0.0	1.0	0.0	1.0
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLA1	RWS28943.1	1505.4	0.0	1402.3	0.0
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	MCM2	RWS29807.1	1370.9	0.0	1370.6	0.0
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	PSF1	RWS27415.1	252.9	1.5e-75	252.8	1.7e-75
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	CLASPIN		0.0	1.0	0.0	1.0
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	TIMELESS	RWS26237.1	894.5	9.7e-269	894.5	9.7e-269
+Lde_del	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	TIPIN	RWS30580.1	170.6	5e-50	168.1	2.9e-49
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLE1	KAG9509671.1	23.0	1.5e-06	21.6	4.1e-06
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLE1_Ncat	KAG9509671.1	28.9	3.7e-08	25.5	4e-07
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLE1_Cnoncat		0.0	1.0	0.0	1.0
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLE1_CysBtail		0.0	1.0	0.0	1.0
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLE2		0.0	1.0	0.0	1.0
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLE3	KAG9508510.1	95.6	4.5e-28	89.3	4.1e-26
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLE4	KAG9508731.1	21.7	3.2e-05	21.4	4e-05
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	CTF18	KAG9510028.1	92.1	4.3e-27	88.5	5.5e-26
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	DCC1		0.0	1.0	0.0	1.0
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	CTF8		0.0	1.0	0.0	1.0
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	CHRAC15	KAG9509855.1	14.3	0.0048	13.6	0.0081
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLD1	KAG9509671.1	1676.1	0.0	1675.9	0.0
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLD2		0.0	1.0	0.0	1.0
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLD3		0.0	1.0	0.0	1.0
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLD4		0.0	1.0	0.0	1.0
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLA1	KAG9509830.1	1244.7	0.0	1211.2	0.0
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	MCM2	KAG9511286.1	1249.8	0.0	1249.1	0.0
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	PSF1	KAG9509416.1	132.3	2.9e-39	131.2	6.2e-39
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	CLASPIN		0.0	1.0	0.0	1.0
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	TIMELESS		0.0	1.0	0.0	1.0
+Fse_set	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	TIPIN		0.0	1.0	0.0	1.0
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLE1	XP_075591225.1	769.4	6.9e-231	769.0	9.4e-231
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLE1_Ncat	XP_075591225.1	749.5	5.1e-225	749.1	6.8e-225
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLE1_Cnoncat		0.0	1.0	0.0	1.0
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLE1_CysBtail		0.0	1.0	0.0	1.0
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLE2	XP_046920016.2	175.1	1.6e-51	132.0	1.9e-38
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLE3	XP_046912531.1	82.7	2.3e-23	82.6	2.4e-23
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLE4	XP_046914112.1	76.4	1.7e-21	75.6	3.1e-21
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	CTF18	XP_075585747.1	81.8	2.9e-23	77.4	6.5e-22
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	DCC1		0.0	1.0	0.0	1.0
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	CTF8		0.0	1.0	0.0	1.0
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	CHRAC15	XP_046915049.2	89.6	1.1e-25	89.6	1.1e-25
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLD1	XP_046909079.2	1875.2	0.0	1875.1	0.0
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLD2	XP_046914888.2	346.2	2e-103	326.3	2.2e-97
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLD3	XP_046910996.2	34.6	8.8e-09	29.6	3e-07
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLD4		0.0	1.0	0.0	1.0
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLA1	XP_046908270.2	1426.5	0.0	1425.7	0.0
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	MCM2	XP_046913169.2	1301.8	0.0	1298.3	0.0
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	PSF1	XP_046913994.1	200.2	2.3e-59	200.0	2.7e-59
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	CLASPIN	XP_046918476.2	122.5	2e-35	122.5	2e-35
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	TIMELESS	XP_046910030.1	676.5	6.9e-203	676.5	6.9e-203
+Dfa_far	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	TIPIN	XP_075590408.1	132.3	2.4e-38	132.3	2.4e-38
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLE1	XP_075678061.1	19.2	9.7e-05	15.3	0.0014
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLE1_Ncat	XP_027198086.2	25.6	1.6e-06	19.8	9.4e-05
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLE1_Cnoncat		0.0	1.0	0.0	1.0
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLE1_CysBtail		0.0	1.0	0.0	1.0
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLE2	XP_027197067.2	166.2	6.8e-49	157.4	3.4e-46
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLE3	XP_027199489.1	91.9	2.8e-26	91.8	3e-26
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLE4	XP_027201934.2	76.4	1.4e-21	74.8	4.5e-21
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	CTF18	XP_027203461.2	86.9	7.5e-25	81.5	3.2e-23
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	DCC1		0.0	1.0	0.0	1.0
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	CTF8		0.0	1.0	0.0	1.0
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	CHRAC15	XP_027199652.2	89.4	1.1e-25	89.0	1.5e-25
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLD1	XP_075678061.1	1873.9	0.0	1873.7	0.0
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLD2	XP_027206048.1	351.0	5.9e-105	332.0	3.6e-99
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLD3	XP_027204060.2	40.8	1e-10	34.5	8.4e-09
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLD4		0.0	1.0	0.0	1.0
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLA1	XP_027198086.2	1427.1	0.0	1424.2	0.0
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	MCM2	XP_027204400.1	1305.7	0.0	1302.4	0.0
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	PSF1	XP_027197459.1	201.0	1.1e-59	200.5	1.6e-59
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	CLASPIN	XP_027200173.2	114.4	4.9e-33	104.4	5e-30
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	TIMELESS	XP_027203833.2	764.6	1.4e-229	764.6	1.4e-229
+Dpt_pte	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	TIPIN	XP_027194693.2	133.5	8.9e-39	133.5	8.9e-39
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLE1	KAJ6225581.1	12.1	0.0098	11.9	0.012
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLE1_Ncat	KAJ6221641.1	26.4	7.5e-07	22.8	9.1e-06
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLE1_Cnoncat	KAJ6225581.1	14.2	0.005	13.9	0.0064
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLE1_CysBtail		0.0	1.0	0.0	1.0
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLE2	KAJ6217613.1	125.8	9.5e-37	105.4	1.5e-30
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLE3	KAJ6223968.1	88.1	3.3e-25	88.0	3.5e-25
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLE4	KAJ6217358.1	72.9	1.4e-20	71.7	3.3e-20
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	CTF18	KAJ6222451.1	89.0	1.4e-25	89.0	1.4e-25
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	DCC1		0.0	1.0	0.0	1.0
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	CTF8		0.0	1.0	0.0	1.0
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	CHRAC15	KAJ6221719.1	99.1	8.5e-29	98.7	1.1e-28
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLD1	KAJ6224765.1	1829.5	0.0	1829.5	0.0
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLD2	KAJ6219849.1	386.2	9.5e-116	385.9	1.2e-115
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLD3	KAJ6222500.1	14.8	0.0059	14.8	0.0059
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLD4		0.0	1.0	0.0	1.0
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLA1	KAJ6221641.1	1482.7	0.0	1482.1	0.0
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	MCM2	KAJ6220836.1	1323.3	0.0	1321.9	0.0
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	PSF1	KAJ6223138.1	187.9	9.1e-56	187.8	1e-55
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	CLASPIN	KAJ6218197.1	119.9	8.3e-35	116.3	1e-33
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	TIMELESS	KAJ6222403.1	749.9	3.2e-225	749.9	3.2e-225
+Btr_tro	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	TIPIN	KAJ6218917.1	119.2	1.5e-34	118.9	1.9e-34
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLE1		0.0	1.0	0.0	1.0
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLE1_Ncat	UXI18053.1	22.2	1.2e-05	17.2	0.00037
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLE1_Cnoncat		0.0	1.0	0.0	1.0
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLE1_CysBtail		0.0	1.0	0.0	1.0
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLE2	UXI16452.1	139.0	8.6e-41	126.0	7.3e-37
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLE3	UXI18404.1	71.6	3.5e-20	71.5	3.8e-20
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLE4	UXI16948.1	72.3	1.8e-20	71.6	3.2e-20
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	CTF18	UXI21724.1	93.5	5.2e-27	93.5	5.2e-27
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	DCC1		0.0	1.0	0.0	1.0
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	CTF8		0.0	1.0	0.0	1.0
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	CHRAC15	UXI21303.1	92.6	7.4e-27	92.1	1.1e-26
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLD1	UXI18053.1	1853.3	0.0	1853.1	0.0
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLD2	UXI15267.1	370.4	5.5e-111	348.8	2e-104
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLD3	UXI20367.1	19.1	0.00026	18.1	0.00053
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLD4		0.0	1.0	0.0	1.0
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLA1	UXI19773.1	1446.1	0.0	1445.8	0.0
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	MCM2	UXI16164.1	1317.2	0.0	1313.9	0.0
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	PSF1	UXI21704.1	145.2	1e-42	121.6	1.7e-35
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	CLASPIN	UXI16999.1	111.8	2e-32	95.4	1.9e-27
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	TIMELESS	UXI19835.1	657.6	1.9e-197	657.0	3e-197
+Ssc_sca	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	TIPIN	UXI15493.1	157.3	3.5e-46	156.9	4.6e-46
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLE1	CAQ5195258.1	16.2	0.00074	13.5	0.0047
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLE1_Ncat	CAQ5195258.1	21.4	2.9e-05	15.7	0.0015
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLE1_Cnoncat		0.0	1.0	0.0	1.0
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLE1_CysBtail		0.0	1.0	0.0	1.0
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLE2	CAQ5200764.1	138.6	1.6e-40	129.8	7.4e-38
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLE3	CAQ5193287.1	83.6	9.9e-24	83.4	1.2e-23
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLE4	CAQ5204529.1	72.8	1.9e-20	72.8	1.9e-20
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	CTF18	CAQ5198994.1	98.3	2.6e-28	85.7	1.7e-24
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	DCC1		0.0	1.0	0.0	1.0
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	CTF8		0.0	1.0	0.0	1.0
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	CHRAC15	CAQ5196434.1	82.0	2.1e-23	81.4	3.2e-23
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLD1	CAQ5195258.1	1883.4	0.0	1883.3	0.0
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLD2	CAQ5195548.1	61.1	5.3e-17	31.5	5.1e-08
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLD3	CAQ5196954.1	34.5	8e-09	34.1	1.1e-08
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLD4		0.0	1.0	0.0	1.0
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLA1	CAQ5203211.1	1392.4	0.0	1391.2	0.0
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	MCM2	CAQ5193560.1	1298.5	0.0	1298.5	0.0
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	PSF1	CAQ5199403.1	196.0	3.8e-58	195.8	4.4e-58
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	CLASPIN	CAQ5200563.1	130.9	4.8e-38	129.0	1.8e-37
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	TIMELESS	CAQ5198081.1	777.0	2.6e-233	771.3	1.4e-231
+Pov_ovi	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	TIPIN		0.0	1.0	0.0	1.0
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLE1	KAH9391151.1	19.5	0.00013	19.0	0.00018
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLE1_Ncat	KAH9391151.1	22.8	1.9e-05	21.8	3.7e-05
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLE1_Cnoncat		0.0	1.0	0.0	1.0
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLE1_CysBtail		0.0	1.0	0.0	1.0
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLE2	KAH9406861.1	129.0	2.2e-37	122.7	1.8e-35
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLE3	KAH9389104.1	97.0	1.3e-27	96.9	1.4e-27
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLE4	KAH9406407.1	72.2	4.8e-20	71.2	1e-19
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	CTF18	KAH9400979.1	67.1	1.2e-18	67.1	1.2e-18
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	DCC1		0.0	1.0	0.0	1.0
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	CTF8		0.0	1.0	0.0	1.0
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	CHRAC15	KAH9388336.1	88.9	2.6e-25	88.9	2.6e-25
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLD1	KAH9390706.1	1716.6	0.0	1710.1	0.0
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLD2	KAH9399389.1	376.2	2.4e-112	351.4	7.6e-105
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLD3	KAH9388533.1	17.2	0.0025	17.2	0.0025
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLD4		0.0	1.0	0.0	1.0
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLA1	KAH9391151.1	1237.9	0.0	1234.8	0.0
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	MCM2	KAH9401144.1	1289.9	0.0	1287.7	0.0
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	PSF1	KAH9397887.1	176.2	8e-52	175.9	9.7e-52
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	CLASPIN	KAH9404744.1	148.3	4.7e-43	146.3	1.8e-42
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	TIMELESS	KAH9406491.1	605.7	2.2e-181	605.7	2.2e-181
+Tpu_put	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	TIPIN		0.0	1.0	0.0	1.0
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLE1	OTF76403.1	20.6	4.1e-05	20.0	6.2e-05
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLE1_Ncat	OTF76403.1	24.8	3.3e-06	23.1	1e-05
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLE1_Cnoncat		0.0	1.0	0.0	1.0
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLE1_CysBtail		0.0	1.0	0.0	1.0
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLE2	OTF83464.1	25.1	4.4e-06	24.5	7e-06
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLE3	OTF77936.1	96.5	1.2e-27	96.4	1.3e-27
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLE4	OTF82548.1	65.1	5.2e-18	64.2	1e-17
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	CTF18	OTF76137.1	88.0	3.9e-25	74.1	6.1e-21
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	DCC1		0.0	1.0	0.0	1.0
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	CTF8		0.0	1.0	0.0	1.0
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	CHRAC15	OTF79745.1	79.0	2e-22	78.7	2.5e-22
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLD1	OTF77821.1	1269.5	0.0	1269.3	0.0
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLD2	OTF72691.1	193.6	3.8e-57	193.3	4.8e-57
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLD3	OTF74065.1	16.5	0.0026	16.5	0.0026
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLD4		0.0	1.0	0.0	1.0
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLA1	OTF75927.1	679.9	6.7e-204	679.6	8.4e-204
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	MCM2	OTF76888.1	623.5	5e-187	623.3	5.6e-187
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	PSF1	OTF70530.1	179.6	4.7e-53	175.5	8.2e-52
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	CLASPIN	OTF69569.1	105.7	2.3e-30	104.2	6.3e-30
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	TIMELESS	OTF70231.1	782.0	9.6e-235	782.0	9.6e-235
+Ema_may	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	TIPIN	OTF75287.1	135.7	2.2e-39	135.7	2.2e-39
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLE1		0.0	1.0	0.0	1.0
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLE1_Ncat	XP_054168537.1	35.8	1.7e-09	23.4	9.4e-06
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLE1_Cnoncat		0.0	1.0	0.0	1.0
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLE1_CysBtail		0.0	1.0	0.0	1.0
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLE2	XP_054154381.1	159.8	7.7e-47	110.8	5.3e-32
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLE3	XP_054161921.1	137.8	2.6e-40	137.6	2.9e-40
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLE4	XP_054153947.1	75.9	2.6e-21	75.0	5e-21
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	CTF18	XP_054156309.1	84.8	3.8e-24	84.8	3.8e-24
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	DCC1		0.0	1.0	0.0	1.0
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	CTF8		0.0	1.0	0.0	1.0
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	CHRAC15	XP_054161048.1	102.7	1e-29	102.2	1.5e-29
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLD1	XP_054160471.1	1927.8	0.0	1927.6	0.0
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLD2	XP_054159281.1	435.2	2.2e-130	434.9	2.6e-130
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLD3	XP_054160150.1	79.6	2.1e-22	62.0	4.7e-17
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLD4		0.0	1.0	0.0	1.0
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLA1	XP_054168537.1	1535.3	0.0	1535.0	0.0
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	MCM2	XP_054160995.1	1391.0	0.0	1390.6	0.0
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	PSF1	XP_054154491.1	198.2	1e-58	198.1	1.1e-58
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	CLASPIN	XP_054169162.1	151.4	4e-44	149.9	1.1e-43
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	TIMELESS	XP_054167504.1	970.3	1.5e-291	970.3	1.5e-291
+Oni_nit	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	TIPIN	XP_054159135.1	131.9	3.3e-38	131.9	3.3e-38
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLE1	CAG2165802.1	27.7	4.3e-07	19.5	0.00014
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLE1_Ncat	CAG2165802.1	37.0	1e-09	22.2	3e-05
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLE1_Cnoncat		0.0	1.0	0.0	1.0
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLE1_CysBtail		0.0	1.0	0.0	1.0
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLE2	CAG2175999.1	91.8	4.2e-26	50.3	1.6e-13
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLE3	CAG2164192.1	145.8	1.2e-42	145.6	1.4e-42
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLE4	CAG2174073.1	94.3	6.9e-27	74.8	8.1e-21
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	CTF18	CAG2163081.1	79.4	2.3e-22	79.4	2.3e-22
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	DCC1	CAG2167205.1	17.3	0.0021	16.9	0.0028
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	CTF8		0.0	1.0	0.0	1.0
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	CHRAC15	CAG2159061.1	115.1	2e-33	114.1	4.1e-33
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLD1	CAG2162975.1	1935.6	0.0	1935.3	0.0
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLD2		0.0	1.0	0.0	1.0
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLD3	CAG2166147.1	93.2	2.3e-26	66.8	2.3e-18
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLD4		0.0	1.0	0.0	1.0
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLA1	CAG2165802.1	1667.5	0.0	1660.1	0.0
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	MCM2	CAG2178089.1	1150.1	0.0	1149.9	0.0
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	PSF1	CAG2170478.1	139.9	1.1e-40	87.4	1.3e-24
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	CLASPIN	CAG2183143.1	116.4	2e-33	116.3	2.3e-33
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	TIMELESS	CAG2171381.1	963.4	2.7e-289	616.9	9.4e-185
+Ono_nov	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	TIPIN	CAG2160995.1	17.9	0.0023	13.2	0.063
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLE1	CAR7487772.1	19.6	9.7e-05	16.6	0.00081
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLE1_Ncat	CAR7485653.1	29.2	1.8e-07	18.8	0.00026
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLE1_Cnoncat		0.0	1.0	0.0	1.0
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLE1_CysBtail		0.0	1.0	0.0	1.0
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLE2	CAR7496672.1	879.2	8.5e-265	879.0	9.6e-265
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLE3	CAR7492438.1	213.0	1.9e-63	212.7	2.3e-63
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLE4	CAR7495133.1	161.2	9.6e-48	161.0	1.1e-47
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	CTF18	CAR7485646.1	87.2	8.2e-25	83.4	1.2e-23
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	DCC1	CAR7497051.1	586.9	1.7e-176	586.6	2e-176
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	CTF8	CAR7480696.1	170.4	1.2e-50	170.2	1.3e-50
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	CHRAC15	CAR7494788.1	156.0	3.4e-46	155.8	3.7e-46
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLD1	CAR7487772.1	2176.2	0.0	2176.0	0.0
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLD2	CAR7483999.1	684.0	7.9e-206	683.7	9.5e-206
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLD3	CAR7480563.1	452.7	1.5e-135	452.5	1.8e-135
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLD4		0.0	1.0	0.0	1.0
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLA1	CAR7485653.1	2263.7	0.0	2263.4	0.0
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	MCM2	CAR7481186.1	941.9	3.6e-283	941.4	5.1e-283
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	PSF1	CAR7488262.1	313.7	4.5e-94	313.6	5e-94
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	CLASPIN		0.0	1.0	0.0	1.0
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	TIMELESS	CAR7487934.1	1107.8	0.0	1107.5	0.0
+Pju_jud	Paragaleodes judaicus	Control_Chelicerate	Solifugae	TIPIN	CAR7490532.1	317.4	1.3e-94	317.2	1.5e-94
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLE1	UYV81656.1	1788.9	0.0	1788.8	0.0
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLE1_Ncat	UYV81656.1	1688.0	0.0	1687.8	0.0
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLE1_Cnoncat		0.0	1.0	0.0	1.0
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLE1_CysBtail		0.0	1.0	0.0	1.0
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLE2	UYV60322.1	763.4	1.4e-229	763.2	1.6e-229
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLE3	UYV64318.1	161.6	1.6e-47	160.8	2.9e-47
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLE4	UYV77605.1	44.1	2.9e-11	42.9	6.7e-11
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	CTF18	UYV61451.1	95.9	2.5e-27	85.3	4.1e-24
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	DCC1	UYV81963.1	498.4	1.6e-149	498.2	1.8e-149
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	CTF8		0.0	1.0	0.0	1.0
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	CHRAC15	UYV77605.1	35.5	1e-08	34.6	2e-08
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLD1	UYV69934.1	2042.7	0.0	2042.3	0.0
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLD2		0.0	1.0	0.0	1.0
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLD3		0.0	1.0	0.0	1.0
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLD4		0.0	1.0	0.0	1.0
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLA1	UYV73478.1	2120.5	0.0	2120.2	0.0
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	MCM2	UYV76225.1	1557.3	0.0	1557.0	0.0
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	PSF1		0.0	1.0	0.0	1.0
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	CLASPIN	UYV80320.1	17.6	0.0016	17.6	0.0016
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	TIMELESS	UYV81225.1	1082.7	0.0	1082.5	0.0
+Csc_pse	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	TIPIN		0.0	1.0	0.0	1.0
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLE1	XP_090012649.1	4228.4	0.0	4228.2	0.0
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLE1_Ncat	XP_090012649.1	2440.5	0.0	2440.2	0.0
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLE1_Cnoncat	XP_090012649.1	1337.8	0.0	1337.5	0.0
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLE1_CysBtail	XP_090012648.1	399.1	1.4e-119	398.0	2.9e-119
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLE2	XP_090014485.1	809.4	1.7e-243	809.2	2.1e-243
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLE3	XP_090030963.1	199.1	5.3e-59	199.0	5.8e-59
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLE4	XP_090033844.1	156.8	3.3e-46	156.7	3.6e-46
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	CTF18	XP_090032912.1	454.2	1.5e-135	296.2	8.7e-88
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	DCC1	XP_090008953.1	591.3	1.1e-177	591.2	1.2e-177
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	CTF8		0.0	1.0	0.0	1.0
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	CHRAC15	XP_090034439.1	154.3	1.6e-45	154.1	1.9e-45
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLD1	XP_090030297.1	2131.2	0.0	2130.9	0.0
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLD2	XP_090031778.1	604.9	1.2e-181	604.7	1.3e-181
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLD3	XP_090024704.1	396.3	3e-118	396.1	3.5e-118
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLD4		0.0	1.0	0.0	1.0
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLA1	XP_090023811.1	2182.5	0.0	2182.3	0.0
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	MCM2	XP_090035880.1	1682.8	0.0	1682.7	0.0
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	PSF1	XP_090009005.1	300.4	8.3e-90	300.2	9.2e-90
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	CLASPIN	XP_090016913.1	706.5	1.4e-211	328.0	3.1e-97
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	TIMELESS	XP_090031941.1	1769.8	0.0	1769.5	0.0
+Lru_rup	Leiobunum rupestre	Control_Chelicerate	Opiliones	TIPIN	XP_090019946.1	312.1	8.3e-93	311.8	1e-92
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1	XP_018496572.1	3997.8	0.0	3997.6	0.0
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1_Ncat	XP_018496572.1	2374.7	0.0	2374.3	0.0
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1_Cnoncat	XP_018496572.1	1224.8	0.0	1224.4	0.0
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1_CysBtail	XP_018496572.1	346.9	4.5e-104	342.6	9.1e-103
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE2	XP_003748292.1	860.2	2.9e-259	860.0	3.3e-259
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE3	XP_028968410.1	193.6	1e-57	193.4	1.2e-57
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE4	XP_003739450.1	155.3	3.8e-46	155.2	4.1e-46
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	CTF18	XP_018496429.1	1062.3	1.1e-319	1061.9	1.1e-319
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	DCC1	XP_003737678.1	505.0	7.5e-152	504.8	8.4e-152
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	CTF8	XP_003743792.1	156.2	1.8e-46	156.0	2e-46
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	CHRAC15	XP_003744500.1	153.5	1.2e-45	153.5	1.2e-45
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD1	XP_003737481.1	2127.6	0.0	2127.5	0.0
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD2	XP_003741902.1	635.3	2.8e-191	635.1	3.1e-191
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD3	XP_003742405.1	42.0	3.7e-11	42.0	3.7e-11
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD4		0.0	1.0	0.0	1.0
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLA1	XP_028966378.1	2001.5	0.0	2001.3	0.0
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM2	XP_003737260.1	1644.8	0.0	1644.5	0.0
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	PSF1	XP_003739250.1	310.1	3.5e-93	309.9	4e-93
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	CLASPIN	XP_028967104.1	727.8	2.1e-218	727.0	3.6e-218
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	TIMELESS	XP_003739198.1	1712.0	0.0	1711.7	0.0
+Goc_occ	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	TIPIN		0.0	1.0	0.0	1.0
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1	XP_022655181.1	4093.4	0.0	4093.1	0.0
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1_Ncat	XP_022655192.1	2402.4	0.0	2402.0	0.0
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1_Cnoncat	XP_022655192.1	1275.3	0.0	1274.9	0.0
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1_CysBtail	XP_086833127.1	354.8	6.1e-106	354.8	6.1e-106
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE2	XP_022656971.1	869.9	1.1e-261	869.6	1.3e-261
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE3	XP_022662581.1	194.7	1.7e-57	194.5	2e-57
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE4	XP_022646428.1	160.1	4.3e-47	160.0	4.5e-47
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	CTF18	XP_022658122.1	1122.9	0.0	1122.6	0.0
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	DCC1	XP_022657100.1	515.9	1.2e-154	515.7	1.4e-154
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	CTF8	XP_022650112.1	163.8	2.7e-48	163.7	2.9e-48
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	CHRAC15	XP_022644698.1	155.0	1.4e-45	155.0	1.4e-45
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD1	XP_022652508.1	2150.7	0.0	2150.5	0.0
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD2	XP_022648604.1	667.4	1.7e-200	667.2	1.9e-200
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD3	XP_022660832.1	16.4	0.0073	10.8	0.37
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD4		0.0	1.0	0.0	1.0
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLA1	XP_022668198.1	2066.1	0.0	2065.9	0.0
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM2	XP_022657578.1	1662.6	0.0	1662.4	0.0
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	PSF1	XP_022650306.1	321.9	2.9e-96	321.7	3.3e-96
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	CLASPIN	XP_022658175.1	879.8	8.6e-264	878.8	1.7e-263
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	TIMELESS	XP_022644703.1	1780.1	0.0	1780.0	0.0
+Vde_des	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	TIPIN	XP_086830550.1	258.3	2.6e-76	258.3	2.6e-76
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1	XP_022700138.1	4093.4	0.0	4093.1	0.0
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1_Ncat	XP_022700139.1	2402.4	0.0	2402.0	0.0
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1_Cnoncat	XP_022700139.1	1275.3	0.0	1274.9	0.0
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1_CysBtail	XP_022700138.1	354.7	4.3e-106	354.7	4.3e-106
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE2	XP_022700860.1	869.9	7.7e-262	869.6	9e-262
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE3	XP_022688732.1	195.3	7.1e-58	195.1	8.3e-58
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE4	XP_022706421.1	160.1	2.9e-47	160.0	3e-47
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	CTF18	XP_022687360.1	1122.6	0.0	1122.3	0.0
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	DCC1	XP_022710656.1	514.2	2.7e-154	514.0	3e-154
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	CTF8	XP_022704385.1	163.8	1.8e-48	163.7	2e-48
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	CHRAC15	XP_022689415.1	155.0	9.3e-46	155.0	9.3e-46
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD1	XP_022707047.1	2152.7	0.0	2152.5	0.0
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD2	XP_022690926.1	667.4	1.1e-200	667.2	1.3e-200
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD3	XP_022690813.1	16.8	0.0036	10.5	0.3
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD4		0.0	1.0	0.0	1.0
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLA1	XP_022710966.1	2066.3	0.0	2066.1	0.0
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM2	XP_022699794.1	1662.6	0.0	1662.4	0.0
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	PSF1	XP_022708163.1	321.9	1.9e-96	321.7	2.2e-96
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	CLASPIN	XP_022697213.1	878.8	1.2e-263	877.8	2.3e-263
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	TIMELESS	XP_022688417.1	1779.8	0.0	1779.6	0.0
+Vja_jac	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	TIPIN	XP_022711277.1	257.9	2.4e-76	257.9	2.4e-76
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLE1	XP_029834500.3	4321.9	0.0	4321.7	0.0
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLE1_Ncat	XP_029834500.3	2468.0	0.0	2467.6	0.0
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLE1_Cnoncat	XP_029834500.3	1372.9	0.0	1372.6	0.0
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLE1_CysBtail	XP_029834500.3	419.2	1.2e-125	418.5	2e-125
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLE2	XP_029826798.2	801.5	5.3e-241	801.3	6e-241
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLE3	XP_002407824.1	205.8	5.5e-61	205.6	6.1e-61
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLE4	XP_029839830.1	162.2	8.5e-48	162.1	9.1e-48
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	CTF18	XP_029830843.2	1237.3	0.0	1237.1	0.0
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	DCC1	XP_029837304.2	577.1	2.7e-173	577.0	3e-173
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	CTF8	XP_029848686.2	159.5	5e-47	159.1	6.5e-47
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	CHRAC15	XP_029842652.1	169.2	4.8e-50	169.1	5.1e-50
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLD1	XP_040078427.1	2198.9	0.0	2198.8	0.0
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLD2	XP_029824086.2	705.8	3.3e-212	705.6	3.8e-212
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLD3	XP_029825292.4	251.9	2.3e-74	250.2	7.8e-74
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLD4		0.0	1.0	0.0	1.0
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLA1	XP_029822681.2	2292.9	0.0	2292.6	0.0
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	MCM2	XP_029821978.3	1709.6	0.0	1709.5	0.0
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	PSF1	XP_029844924.1	338.7	1.8e-101	338.5	2e-101
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	CLASPIN	XP_029838600.3	959.9	4.6e-288	959.8	5.2e-288
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	TIMELESS	XP_040068998.1	1875.4	0.0	1869.6	0.0
+Isc_sca	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	TIPIN	XP_040064060.1	295.9	8.5e-88	295.7	9.8e-88
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLE1	XP_064470762.1	4294.9	0.0	4294.8	0.0
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLE1_Ncat	XP_064470762.1	2463.5	0.0	2463.1	0.0
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLE1_Cnoncat	XP_064470762.1	1317.6	0.0	1317.1	0.0
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLE1_CysBtail	XP_064470762.1	412.7	1.2e-123	411.9	2.1e-123
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLE2	XP_064467493.1	861.4	4e-259	861.2	4.5e-259
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLE3	XP_064488251.1	70.1	4e-19	69.7	5.3e-19
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLE4	XP_064476729.1	159.9	4.5e-47	159.8	4.7e-47
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	CTF18	XP_064457056.1	1252.4	0.0	1252.2	0.0
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	DCC1	XP_064456083.1	557.4	2.8e-167	557.1	3.4e-167
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	CTF8	XP_064466813.1	174.3	1.4e-51	174.1	1.5e-51
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	CHRAC15	XP_064480269.1	168.7	7.2e-50	168.6	7.7e-50
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLD1	XP_064480973.1	2204.3	0.0	2204.2	0.0
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLD2	XP_064477824.1	693.6	1.8e-208	693.4	2e-208
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLD3	XP_064457241.1	340.2	4e-101	339.7	5.8e-101
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLD4		0.0	1.0	0.0	1.0
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLA1	XP_064455746.1	2276.3	0.0	2276.1	0.0
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	MCM2	XP_064483427.1	1723.5	0.0	1723.4	0.0
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	PSF1	XP_064484317.1	341.8	2e-102	341.7	2.3e-102
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	CLASPIN	XP_064483640.1	852.3	1.6e-255	852.0	1.9e-255
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	TIMELESS	XP_064471772.1	1925.0	0.0	1924.9	0.0
+Otu_tur	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	TIPIN	XP_064474444.1	328.7	9.2e-98	328.5	1e-97
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLE1	XP_037517009.1	4340.6	0.0	4340.4	0.0
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLE1_Ncat	XP_037517009.1	2487.3	0.0	2486.9	0.0
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLE1_Cnoncat	XP_037517009.1	1360.4	0.0	1360.0	0.0
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLE1_CysBtail	XP_037517009.1	415.6	1.4e-124	414.9	2.2e-124
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLE2	XP_037518549.1	742.0	4.9e-223	741.9	5.5e-223
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLE3	XP_037506868.1	201.7	8.8e-60	201.6	9.6e-60
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLE4	XP_037527440.1	169.7	3.5e-50	169.6	3.8e-50
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	CTF18	XP_037517091.1	1260.3	0.0	1260.2	0.0
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	DCC1	XP_037502310.1	573.1	4e-172	572.9	4.5e-172
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	CTF8	XP_037513786.1	161.5	1e-47	160.8	1.7e-47
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	CHRAC15	XP_037506990.1	166.8	2.5e-49	166.7	2.7e-49
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLD1	XP_037507903.1	2192.3	0.0	2192.2	0.0
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLD2	XP_037522751.1	726.6	1.5e-218	726.4	1.7e-218
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLD3	XP_037507900.1	190.2	1.1e-55	180.0	1.3e-52
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLD4		0.0	1.0	0.0	1.0
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLA1	XP_037511025.1	2279.7	0.0	2279.5	0.0
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	MCM2	XP_049275619.1	1721.5	0.0	1721.2	0.0
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	PSF1	XP_037499204.1	296.8	1.1e-88	296.6	1.3e-88
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	CLASPIN	XP_037529899.1	975.2	1e-292	974.9	1.2e-292
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	TIMELESS	XP_049272285.1	1978.9	0.0	1978.8	0.0
+Rsa_san	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	TIPIN	XP_037511976.1	305.5	8.9e-91	305.2	1.1e-90
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLE1	XP_015904688.3	4263.6	0.0	4263.4	0.0
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLE1_Ncat	XP_015904688.3	2461.5	0.0	2461.1	0.0
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLE1_Cnoncat	XP_015904688.3	1315.1	0.0	1314.9	0.0
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLE1_CysBtail	XP_015904688.3	401.0	5.4e-120	400.1	1e-119
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLE2	XP_042906684.1	877.8	4.9e-264	877.6	5.5e-264
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLE3	XP_015927073.1	185.5	1.2e-54	185.3	1.4e-54
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLE4	XP_042902762.2	164.9	1.5e-48	164.7	1.7e-48
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	CTF18	XP_042896339.2	1200.9	0.0	1200.6	0.0
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	DCC1	XP_015929770.3	585.1	1.2e-175	585.0	1.4e-175
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	CTF8	XP_087008961.1	149.8	6e-44	149.7	6.6e-44
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	CHRAC15	XP_015926831.1	155.5	1.1e-45	155.4	1.1e-45
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLD1	XP_087009915.1	2170.1	0.0	2170.0	0.0
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLD2	XP_015907369.1	673.3	3.1e-202	673.1	3.4e-202
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLD3	XP_015904850.2	525.2	3.7e-157	525.0	4.1e-157
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLD4		0.0	1.0	0.0	1.0
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLA1	XP_087013915.1	2335.3	0.0	2335.1	0.0
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	MCM2	XP_015928435.1	1716.0	0.0	1715.9	0.0
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	PSF1	XP_087006394.1	341.6	2.9e-102	341.4	3.2e-102
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	CLASPIN	XP_015927248.3	614.2	1.6e-183	476.9	4.8e-142
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	TIMELESS	XP_021003037.3	1834.9	0.0	1572.4	0.0
+Pte_tep	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	TIPIN	XP_015925578.3	336.1	6.2e-100	334.1	2.5e-99
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	POLE1	XP_055953277.1	4289.1	0.0	4288.9	0.0
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	POLE1_Ncat	XP_055953277.1	2459.5	0.0	2459.0	0.0
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	POLE1_Cnoncat	XP_055953277.1	1356.3	0.0	1355.7	0.0
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	POLE1_CysBtail	XP_055953277.1	407.9	2.9e-122	406.7	7.1e-122
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	POLE2	XP_055933916.1	869.8	9.1e-262	869.7	1e-261
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	POLE3	XP_055945307.1	195.5	7.2e-58	195.3	8.2e-58
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	POLE4	XP_055939604.1	159.0	7.2e-47	158.9	7.9e-47
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	CTF18	XP_055953571.1	1190.0	0.0	1189.8	0.0
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	DCC1	XP_055947974.1	582.6	5.2e-175	582.4	5.9e-175
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	CTF8		0.0	1.0	0.0	1.0
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	CHRAC15	XP_055940601.1	158.6	8.4e-47	158.5	9.2e-47
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	POLD1	XP_055944255.1	2193.4	0.0	2193.3	0.0
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	POLD2	XP_055931815.1	681.8	5.5e-205	681.7	6.1e-205
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	POLD3	XP_055939371.1	516.0	1.6e-154	515.8	1.8e-154
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	POLD4		0.0	1.0	0.0	1.0
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	POLA1	XP_055952377.1	2315.3	0.0	2315.2	0.0
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	MCM2	XP_055945079.1	1731.6	0.0	1731.4	0.0
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	PSF1	XP_055942457.1	338.8	1.5e-101	338.6	1.6e-101
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	CLASPIN	XP_055937871.1	178.2	5.6e-52	172.2	3.8e-50
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	TIMELESS	XP_055946098.1	1867.5	0.0	1607.2	0.0
+Abr_bru	Argiope bruennichi	Control_Chelicerate	Araneae	TIPIN	XP_055931024.1	356.5	2.6e-106	356.5	2.6e-106
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLE1	XP_035228955.2	4288.4	0.0	4288.2	0.0
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLE1_Ncat	XP_035228955.2	2465.0	0.0	2464.7	0.0
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLE1_Cnoncat	XP_035228955.2	1338.9	0.0	1338.3	0.0
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLE1_CysBtail	XP_035228955.2	399.5	1.2e-119	399.5	1.2e-119
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLE2	XP_035210650.1	877.3	5.8e-264	877.1	6.5e-264
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLE3	XP_035216512.1	186.0	6.9e-55	185.8	7.9e-55
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLE4	XP_035206718.1	161.6	1.3e-47	161.4	1.5e-47
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	CTF18	XP_085678039.1	1151.2	0.0	1151.0	0.0
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	DCC1	XP_035224590.2	582.2	7.7e-175	582.1	8.6e-175
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	CTF8	XP_085683003.1	23.8	5.2e-05	4.2	60.0
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	CHRAC15	XP_085668215.1	160.7	2.1e-47	160.5	2.4e-47
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLD1	XP_085680051.1	2193.8	0.0	2193.6	0.0
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLD2	XP_085666958.1	690.9	1.2e-207	690.6	1.4e-207
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLD3	XP_085670733.1	522.8	1.6e-156	522.6	1.8e-156
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLD4		0.0	1.0	0.0	1.0
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLA1	XP_085668850.1	2288.4	0.0	2288.2	0.0
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	MCM2	XP_035227386.1	1723.5	0.0	1723.3	0.0
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	PSF1	XP_035207345.1	341.3	2.9e-102	341.2	3.2e-102
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	CLASPIN	XP_085666066.1	619.2	4.1e-185	619.2	4.1e-185
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	TIMELESS	XP_035225481.2	1760.8	0.0	1598.9	0.0
+Sdu_dum	Stegodyphus dumicola	Control_Chelicerate	Araneae	TIPIN	XP_035227623.2	355.9	4.6e-106	355.4	6.5e-106
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLE1	XP_023213231.1	3556.1	0.0	3555.9	0.0
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLE1_Ncat	XP_023213231.1	1816.4	0.0	1816.0	0.0
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLE1_Cnoncat	XP_023213162.1	1360.8	0.0	1360.4	0.0
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLE1_CysBtail	XP_023213162.1	388.0	4.2e-116	386.5	1.2e-115
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLE2	XP_023230098.1	852.9	1.5e-256	852.7	1.6e-256
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLE3	XP_023211230.1	213.3	2.7e-63	213.2	2.9e-63
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLE4	XP_023239934.1	161.0	2.1e-47	160.9	2.2e-47
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	CTF18	XP_023224039.1	1130.3	0.0	1128.0	0.0
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	DCC1	XP_023210362.1	143.7	1.3e-41	143.6	1.4e-41
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	CTF8	XP_023222192.1	164.2	1.9e-48	164.0	2.1e-48
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	CHRAC15	XP_023235679.1	163.3	3.5e-48	163.2	3.6e-48
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLD1	XP_023214577.1	2163.2	0.0	2163.1	0.0
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLD2	XP_023221343.1	657.9	1.2e-197	657.7	1.4e-197
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLD3		0.0	1.0	0.0	1.0
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLD4		0.0	1.0	0.0	1.0
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLA1	XP_023226396.1	2367.9	0.0	1343.6	0.0
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	MCM2	XP_023215123.1	1702.1	0.0	1701.8	0.0
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	PSF1	XP_023225036.1	264.3	1.1e-78	264.1	1.3e-78
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	CLASPIN	XP_023239921.1	481.6	1.6e-143	467.7	2.4e-139
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	TIMELESS	XP_023244201.1	1486.4	0.0	1486.1	0.0
+Csc_sco	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	TIPIN	XP_023236497.1	358.5	7.8e-107	358.2	9.4e-107
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLE1	XP_076350233.1	4308.1	0.0	4308.0	0.0
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLE1_Ncat	XP_076350233.1	2464.1	0.0	2463.7	0.0
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLE1_Cnoncat	XP_076350234.1	1382.5	0.0	1382.0	0.0
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLE1_CysBtail	XP_076350234.1	418.0	5.8e-125	417.0	1.2e-124
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLE2	XP_076358187.1	882.3	3.6e-265	882.1	4e-265
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLE3	XP_076343271.1	212.5	9.2e-63	212.4	1e-62
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLE4	XP_076322666.1	166.0	1.2e-48	165.7	1.3e-48
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	CTF18	XP_076332442.1	1229.5	0.0	1229.4	0.0
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	DCC1	XP_076341273.1	591.1	3.2e-177	590.9	3.6e-177
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	CTF8	XP_076358375.1	169.6	7.5e-50	168.6	1.6e-49
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	CHRAC15	XP_076355995.1	158.8	1.6e-46	158.7	1.8e-46
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLD1	XP_076327557.1	2185.6	0.0	2185.5	0.0
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLD2	XP_076309177.1	713.5	3.2e-214	713.2	4e-214
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLD3	XP_076332229.1	443.0	5.2e-132	442.8	6e-132
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLD4		0.0	1.0	0.0	1.0
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLA1	XP_076323971.1	2343.4	0.0	2343.3	0.0
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	MCM2	XP_076362368.1	1717.1	0.0	1716.9	0.0
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	PSF1	XP_076314610.1	334.2	8.9e-100	334.0	9.9e-100
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	CLASPIN	XP_076313175.1	949.2	1.7e-284	515.0	2.4e-153
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	TIMELESS	XP_076324577.1	1656.1	0.0	1655.9	0.0
+Ttr_tri	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	TIPIN	XP_076305328.1	311.9	2.3e-92	311.6	2.8e-92

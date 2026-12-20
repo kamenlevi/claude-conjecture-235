@@ -1,0 +1,65 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+UXI21303.1           -          CHRAC15              -            7.4e-27   92.6   0.4   1.1e-26   92.1   0.4   1.3   1   1   0   1   1   1   1 autophagy protein 5 [Sarcoptes scabiei]
+UXI16948.1           -          CHRAC15              -            1.4e-15   56.3   0.2   2.8e-15   55.3   0.2   1.5   1   0   0   1   1   1   1 hypothetical protein NH340_JMT02891 [Sarcoptes scabiei]
+UXI17606.1           -          CHRAC15              -            8.4e-09   34.4   0.6   1.7e-08   33.4   0.5   1.6   1   1   0   1   1   1   1 hypothetical protein NH340_JMT03549 [Sarcoptes scabiei]
+UXI16775.1           -          CHRAC15              -            4.5e-05   22.4   0.2   6.5e-05   21.9   0.2   1.3   1   0   0   1   1   1   1 ABC transporter G family member 23 [Sarcoptes scabiei]
+UXI16999.1           -          CLASPIN              -              2e-32  111.8 101.7   1.9e-27   95.4 101.8   3.1   1   1   0   1   1   1   1 uncharacterized protein NH340_JMT02942 [Sarcoptes scabiei]
+UXI21724.1           -          CTF18                -            5.2e-27   93.5   2.5   5.2e-27   93.5   2.5   3.6   2   2   1   3   3   3   2 hypothetical protein NH340_JMT07667 [Sarcoptes scabiei]
+UXI14882.1           -          CTF18                -            5.1e-09   33.9   0.8   1.4e-05   22.6   0.3   2.8   1   1   1   2   2   2   2 secreted mucin MUC17 [Sarcoptes scabiei]
+UXI15677.1           -          CTF18                -            1.4e-07   29.1   1.8   2.5e-05   21.7   0.5   3.6   1   1   1   3   3   3   1 NADH dehydrogenase [Sarcoptes scabiei]
+UXI15438.1           -          CTF18                -            6.9e-06   23.6  10.6   0.00011   19.7   0.0   3.3   3   0   0   3   3   3   2 hypothetical protein NH340_JMT01381 [Sarcoptes scabiei]
+UXI17919.1           -          CTF18                -              1e-05   23.0   0.1     0.067   10.4   0.0   2.5   2   0   0   2   2   2   2 hypothetical protein NH340_JMT03862 [Sarcoptes scabiei]
+UXI22970.1           -          CTF18                -            0.00021   18.7   0.0   0.00034   18.0   0.0   1.3   1   0   0   1   1   1   1 Death-inducer obliterator 1 [Sarcoptes scabiei]
+UXI20079.1           -          CTF18                -             0.0015   15.8   0.2    0.0032   14.7   0.0   1.6   2   0   0   2   2   2   1 ADP-ribosylation factor-like protein 8B [Sarcoptes scabiei]
+UXI18492.1           -          CTF18                -             0.0041   14.4   0.0    0.0091   13.2   0.0   1.6   2   0   0   2   2   2   1 hypothetical protein NH340_JMT04435 [Sarcoptes scabiei]
+UXI15367.1           -          CTF18                -             0.0049   14.2   4.2    0.0092   13.2   4.2   1.4   1   0   0   1   1   1   1 Synaptotagmin-4 [Sarcoptes scabiei]
+UXI16029.1           -          CTF18                -             0.0056   14.0   0.0    0.0093   13.2   0.0   1.3   1   0   0   1   1   1   1 hypothetical protein NH340_JMT01972 [Sarcoptes scabiei]
+UXI19181.1           -          CTF18                -             0.0056   13.9   2.3     0.027   11.7   0.0   2.1   2   0   0   2   2   2   1 Y+L amino acid transporter 2 [Sarcoptes scabiei]
+UXI18836.1           -          CTF18                -             0.0068   13.7   0.0     0.014   12.7   0.0   1.4   1   0   0   1   1   1   1 NADH dehydrogenase iron-sulfur protein 6 [Sarcoptes scabiei]
+UXI21009.1           -          CTF18                -             0.0093   13.2   1.0     0.014   12.7   0.5   1.5   1   1   0   1   1   1   1 hypothetical protein NH340_JMT06952 [Sarcoptes scabiei]
+UXI16164.1           -          MCM2                 -                  0 1317.2  15.4         0 1313.9  15.4   1.9   1   1   0   1   1   1   1 chitinase-3-like protein 2 [Sarcoptes scabiei]
+UXI18139.1           -          MCM2                 -           1.7e-135  452.2   3.9  2.3e-135  451.8   3.9   1.0   1   0   0   1   1   1   1 vacuolar protein-sorting-associated protein 36 [Sarcoptes scabiei]
+UXI16989.1           -          MCM2                 -           7.4e-130  433.6   0.0  1.1e-129  433.0   0.0   1.1   1   0   0   1   1   1   1 hypothetical protein NH340_JMT02932 [Sarcoptes scabiei]
+UXI21871.1           -          MCM2                 -           1.1e-125  419.8   5.0  2.1e-124  415.6   4.3   2.1   1   1   0   1   1   1   1 lipophorin receptor [Sarcoptes scabiei]
+UXI18205.1           -          MCM2                 -           1.1e-117  393.3   9.1   2.7e-98  329.2   2.4   2.1   2   0   0   2   2   2   2 E3 SUMO-protein ligase NSE2-like [Sarcoptes scabiei]
+UXI19307.1           -          MCM2                 -             1e-116  390.1   1.4  1.7e-116  389.4   1.4   1.2   1   0   0   1   1   1   1 39S ribosomal protein L20 [Sarcoptes scabiei]
+UXI19773.1           -          POLA1                -                  0 1446.1  44.1         0 1445.8  44.1   1.0   1   0   0   1   1   1   1 gamma-tubulin complex component 2 [Sarcoptes scabiei]
+UXI18053.1           -          POLA1                -            3.5e-81  272.5  15.3   5.6e-79  265.2  15.3   2.8   1   1   0   1   1   1   1 CAP-Gly domain-containing linker protein 3-like [Sarcoptes scabiei]
+UXI18053.1           -          POLD1                -                  0 1853.3   9.4         0 1853.1   9.4   1.0   1   0   0   1   1   1   1 CAP-Gly domain-containing linker protein 3-like [Sarcoptes scabiei]
+UXI19773.1           -          POLD1                -            3.7e-54  182.9  14.4   1.3e-48  164.5   5.1   2.9   2   1   0   3   3   3   2 gamma-tubulin complex component 2 [Sarcoptes scabiei]
+UXI15267.1           -          POLD2                -           5.5e-111  370.4   2.3    2e-104  348.8   0.1   2.0   2   0   0   2   2   2   2 breast cancer type 1 susceptibility protein-like [Sarcoptes scabiei]
+UXI20367.1           -          POLD3                -            0.00026   19.1   5.2   0.00053   18.1   5.2   1.4   1   0   0   1   1   1   1 transmembrane protein 256 [Sarcoptes scabiei]
+UXI18053.1           -          POLE1_Ncat           -            1.2e-05   22.2   0.0   0.00037   17.2   0.0   2.4   2   0   0   2   2   2   2 CAP-Gly domain-containing linker protein 3-like [Sarcoptes scabiei]
+UXI16452.1           -          POLE2                -            8.6e-41  139.0   8.9   7.3e-37  126.0   1.0   3.0   1   1   1   2   2   2   2 alanine-glyoxylate aminotransferase 2 [Sarcoptes scabiei]
+UXI16686.1           -          POLE2                -             0.0022   15.5   0.1    0.0034   14.9   0.1   1.2   1   0   0   1   1   1   1 Sodium-dependent nutrient amino acid transporter 1 [Sarcoptes scabiei]
+UXI18404.1           -          POLE3                -            3.5e-20   71.6   0.0   3.8e-20   71.5   0.0   1.0   1   0   0   1   1   1   1 glycerol-3-phosphate dehydrogenase [NAD(+)] [Sarcoptes scabiei]
+UXI16775.1           -          POLE3                -            8.4e-19   67.1   0.7   8.4e-19   67.1   0.7   1.8   1   1   1   2   2   2   1 ABC transporter G family member 23 [Sarcoptes scabiei]
+UXI15998.1           -          POLE3                -            4.4e-13   48.6   1.2   5.2e-13   48.4   1.2   1.3   1   1   0   1   1   1   1 symplekin-like [Sarcoptes scabiei]
+UXI16948.1           -          POLE3                -            0.00017   20.7   0.0   0.00033   19.8   0.0   1.4   1   0   0   1   1   1   1 hypothetical protein NH340_JMT02891 [Sarcoptes scabiei]
+UXI16948.1           -          POLE4                -            1.8e-20   72.3   0.5   3.2e-20   71.6   0.5   1.4   1   0   0   1   1   1   1 hypothetical protein NH340_JMT02891 [Sarcoptes scabiei]
+UXI21303.1           -          POLE4                -              6e-10   38.5   0.0   9.5e-10   37.8   0.0   1.3   1   0   0   1   1   1   1 autophagy protein 5 [Sarcoptes scabiei]
+UXI17606.1           -          POLE4                -            4.6e-07   29.2   0.2   4.6e-07   29.2   0.2   1.9   2   0   0   2   2   2   1 hypothetical protein NH340_JMT03549 [Sarcoptes scabiei]
+UXI16775.1           -          POLE4                -            6.5e-06   25.5   0.1   9.3e-06   25.0   0.1   1.2   1   0   0   1   1   1   1 ABC transporter G family member 23 [Sarcoptes scabiei]
+UXI15998.1           -          POLE4                -            5.9e-05   22.4   0.1   0.00011   21.5   0.1   1.5   1   0   0   1   1   1   1 symplekin-like [Sarcoptes scabiei]
+UXI18404.1           -          POLE4                -             0.0019   17.6   0.0    0.0033   16.8   0.0   1.4   1   0   0   1   1   1   1 glycerol-3-phosphate dehydrogenase [NAD(+)] [Sarcoptes scabiei]
+UXI19829.1           -          POLE4                -             0.0042   16.4   0.1    0.0054   16.1   0.1   1.2   1   0   0   1   1   1   1 hypothetical protein NH340_JMT05772 [Sarcoptes scabiei]
+UXI19847.1           -          POLE4                -             0.0042   16.4   0.1    0.0054   16.1   0.1   1.2   1   0   0   1   1   1   1 Rab-7a protein [Sarcoptes scabiei]
+UXI21704.1           -          PSF1                 -              1e-42  145.2   2.4   1.7e-35  121.6   1.0   2.2   2   0   0   2   2   2   2 hypothetical protein NH340_JMT07647 [Sarcoptes scabiei]
+UXI20101.1           -          PSF1                 -             0.0001   21.2   1.2   0.00026   19.9   1.2   1.6   1   1   0   1   1   1   1 E3 ubiquitin-protein ligase KCMF1-like [Sarcoptes scabiei]
+UXI19835.1           -          TIMELESS             -           1.9e-197  657.6  47.9    3e-197  657.0  47.9   1.2   1   0   0   1   1   1   1 hypothetical protein NH340_JMT05778, partial [Sarcoptes scabiei]
+UXI14118.1           -          TIMELESS             -            3.3e-05   20.7  42.3   3.4e-05   20.6  42.3   1.1   1   0   0   1   1   1   1 antigen p200 [Sarcoptes scabiei]
+UXI21149.1           -          TIMELESS             -             0.0068   13.0  15.3    0.0079   12.8  15.3   1.0   1   0   0   1   1   1   1 hypothetical protein NH340_JMT07092 [Sarcoptes scabiei]
+UXI15493.1           -          TIPIN                -            3.5e-46  157.3   9.4   4.6e-46  156.9   9.4   1.1   1   0   0   1   1   1   1 kinesin-like protein [Sarcoptes scabiei]
+UXI23166.1           -          TIPIN                -              0.001   17.8   1.4    0.0012   17.6   1.4   1.0   1   0   0   1   1   1   1 ribosomal protein L19e [Sarcoptes scabiei]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /Users/kamen/.gemini/antigravity/scratch/conjecture-235/data/hmms/all_chelicerate_replisome.hmm
+# Target file:     /Users/kamen/.gemini/antigravity/scratch/conjecture-235/data/proteomes/Ssc_sca_GCA_020844145.1.faa
+# Option settings: hmmsearch --tblout /Users/kamen/.gemini/antigravity/scratch/conjecture-235/results/diamond_tmp/Ssc_sca_hmm.tbl -E 1e-2 --cpu 4 /Users/kamen/.gemini/antigravity/scratch/conjecture-235/data/hmms/all_chelicerate_replisome.hmm /Users/kamen/.gemini/antigravity/scratch/conjecture-235/data/proteomes/Ssc_sca_GCA_020844145.1.faa 
+# Current dir:     /Users/kamen/.gemini/antigravity/brain/456d497b-df11-4a5a-9aac-12a98ce29b8d/scratch
+# Date:            Sun Dec 20 12:03:25 2026
+# [ok]

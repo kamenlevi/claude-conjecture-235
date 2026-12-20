@@ -1,0 +1,67 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+XP_015788659.1       -          CHRAC15              -            1.4e-15   57.1   0.4   2.4e-15   56.3   0.4   1.3   1   0   0   1   1   1   1 nuclear transcription factor Y subunit gamma [Tetranychus urticae]
+XP_015795182.1       -          CHRAC15              -            3.3e-11   43.0   0.2   6.6e-11   42.0   0.2   1.5   1   0   0   1   1   1   1 negative cofactor 2 alpha [Tetranychus urticae]
+XP_015792554.1       -          CHRAC15              -            1.4e-06   28.0   0.1   2.1e-06   27.5   0.1   1.2   1   0   0   1   1   1   1 uncharacterized protein LOC107369147 [Tetranychus urticae]
+XP_015792231.2       -          CLASPIN              -            1.6e-30  106.3  83.8   3.1e-29  102.0  43.7   2.1   2   0   0   2   2   2   2 uncharacterized protein LOC107368855 [Tetranychus urticae]
+XP_015785166.3       -          CTF18                -            4.6e-20   71.3   0.3   4.6e-20   71.3   0.3   3.7   3   1   0   3   3   3   1 replication factor C subunit 1 [Tetranychus urticae]
+XP_015786273.2       -          CTF18                -            4.6e-13   48.1   1.7   4.1e-08   31.7   0.0   3.0   2   1   1   3   3   3   3 replication factor C subunit RfC4 [Tetranychus urticae]
+XP_015793301.2       -          CTF18                -            5.2e-10   38.0   0.1   2.4e-06   25.9   0.0   3.0   1   1   1   2   2   2   2 replication factor C subunit RfC3 [Tetranychus urticae]
+XP_015791153.1       -          CTF18                -            3.2e-07   28.8   0.1   0.00025   19.2   0.0   2.2   2   0   0   2   2   2   2 putative replication factor C subunit 1 [Tetranychus urticae]
+XP_015790803.1       -          CTF18                -            5.9e-07   27.9   0.6    0.0001   20.5   0.1   2.8   1   1   1   2   2   2   2 replication factor C subunit 4 [Tetranychus urticae]
+XP_015790813.2       -          CTF18                -            5.9e-07   27.9   0.6    0.0001   20.5   0.1   2.8   1   1   1   2   2   2   2 replication factor C subunit 4 [Tetranychus urticae]
+XP_015782527.1       -          CTF18                -            3.6e-05   22.0   0.0      0.14   10.1   0.0   2.3   2   0   0   2   2   2   2 transitional endoplasmic reticulum ATPase TER94 [Tetranychus urticae]
+XP_015785021.1       -          CTF18                -            0.00037   18.7   0.0    0.0006   18.0   0.0   1.3   1   0   0   1   1   1   1 26S proteasome regulatory subunit Rpt6 [Tetranychus urticae]
+XP_015789293.1       -          CTF18                -            0.00061   17.9   0.0    0.0022   16.1   0.0   1.8   2   0   0   2   2   2   1 outer mitochondrial transmembrane helix translocase [Tetranychus urticae]
+XP_015792884.1       -          CTF18                -             0.0017   16.4   0.6    0.0056   14.8   0.0   1.8   2   0   0   2   2   2   1 26S proteasome regulatory subunit 6B [Tetranychus urticae]
+XP_015788050.1       -          CTF18                -             0.0048   15.0   0.0    0.0048   15.0   0.0   1.8   1   1   1   2   2   2   1 katanin p60 ATPase-containing subunit A-like 1 [Tetranychus urticae]
+XP_089124988.1       -          CTF18                -             0.0062   14.6   0.0    0.0091   14.0   0.0   1.2   1   0   0   1   1   1   1 26S proteasome regulatory subunit 6B [Tetranychus urticae]
+XP_089125407.1       -          CTF18                -             0.0062   14.6   0.0    0.0091   14.0   0.0   1.2   1   0   0   1   1   1   1 26S proteasome regulatory subunit 6B [Tetranychus urticae]
+XP_015783254.2       -          CTF18                -             0.0097   14.0   0.9     0.013   13.6   0.0   1.5   2   0   0   2   2   2   1 AFG3 like matrix AAA peptidase subunit 2 [Tetranychus urticae]
+XP_015787826.1       -          MCM2                 -                  0 1333.2   5.0         0 1332.9   5.0   1.0   1   0   0   1   1   1   1 DNA replication licensing factor Mcm2 [Tetranychus urticae]
+XP_015784296.1       -          MCM2                 -           2.2e-131  439.5   3.9  2.2e-131  439.5   3.9   2.5   1   1   1   2   2   2   1 minichromosome maintenance 3 [Tetranychus urticae]
+XP_015783524.1       -          MCM2                 -           1.2e-130  437.0   0.1  1.7e-130  436.5   0.1   1.0   1   0   0   1   1   1   1 minichromosome maintenance 5 [Tetranychus urticae]
+XP_015795208.1       -          MCM2                 -           1.4e-126  423.6   3.6  8.2e-125  417.7   3.6   2.2   1   1   0   1   1   1   1 minichromosome maintenance 7 [Tetranychus urticae]
+XP_089125583.1       -          MCM2                 -           1.4e-126  423.6   3.6  8.2e-125  417.7   3.6   2.2   1   1   0   1   1   1   1 minichromosome maintenance 7 [Tetranychus urticae]
+XP_089125584.1       -          MCM2                 -           1.4e-126  423.6   3.6  8.2e-125  417.7   3.6   2.2   1   1   0   1   1   1   1 minichromosome maintenance 7 [Tetranychus urticae]
+XP_015788265.1       -          MCM2                 -           6.2e-126  421.4   1.4  8.8e-126  420.9   1.4   1.1   1   0   0   1   1   1   1 disc proliferation abnormal [Tetranychus urticae]
+XP_015781759.2       -          MCM2                 -           3.9e-114  382.4  14.2  2.8e-101  339.9   0.4   2.5   3   0   0   3   3   3   2 minichromosome maintenance 6 [Tetranychus urticae]
+XP_015785714.1       -          MCM2                 -            5.6e-46  156.9   0.3   8.3e-46  156.3   0.3   1.1   1   0   0   1   1   1   1 DNA helicase MCM8 [Tetranychus urticae]
+XP_015788269.2       -          POLA1                -                  0 1318.1  29.2         0 1312.9   9.0   2.0   1   1   1   2   2   2   2 DNA polymerase alpha catalytic subunit [Tetranychus urticae]
+XP_015783930.2       -          POLA1                -            6.4e-77  259.2  14.4   1.3e-66  225.0   7.0   2.9   2   1   1   3   3   3   3 DNA polymerase delta 1, catalytic subunit [Tetranychus urticae]
+XP_015783930.2       -          POLD1                -                  0 1925.5   6.7         0 1925.4   6.7   1.0   1   0   0   1   1   1   1 DNA polymerase delta 1, catalytic subunit [Tetranychus urticae]
+XP_015788269.2       -          POLD1                -            1.7e-47  161.7  14.8   2.6e-47  161.1   6.6   2.4   2   1   0   2   2   2   1 DNA polymerase alpha catalytic subunit [Tetranychus urticae]
+XP_015785787.2       -          POLD2                -           1.4e-130  435.8   0.0  1.5e-130  435.6   0.0   1.0   1   0   0   1   1   1   1 DNA polymerase delta subunit 2 [Tetranychus urticae]
+XP_015789064.2       -          POLD2                -           6.3e-130  433.6   0.0  7.5e-130  433.4   0.0   1.0   1   0   0   1   1   1   1 DNA polymerase delta subunit 2 [Tetranychus urticae]
+XP_015792081.1       -          POLD3                -            2.1e-11   43.3  22.7   2.1e-11   43.3  22.7   3.2   1   1   1   2   2   2   1 uncharacterized protein LOC107368722 [Tetranychus urticae]
+XP_015783930.2       -          POLE1_Ncat           -            7.1e-07   27.1   0.2   7.3e-05   20.4   0.1   2.7   2   1   0   2   2   2   2 DNA polymerase delta 1, catalytic subunit [Tetranychus urticae]
+XP_015788269.2       -          POLE1_Ncat           -            1.2e-06   26.3   0.3   0.00019   19.0   0.0   2.2   1   1   1   2   2   2   2 DNA polymerase alpha catalytic subunit [Tetranychus urticae]
+XP_015783930.2       -          POLE1                -            3.9e-05   20.7   0.0   0.00046   17.2   0.0   2.4   3   0   0   3   3   3   2 DNA polymerase delta 1, catalytic subunit [Tetranychus urticae]
+XP_015788269.2       -          POLE1                -            0.00014   18.9   0.2    0.0011   15.9   0.0   2.0   1   1   1   2   2   2   2 DNA polymerase alpha catalytic subunit [Tetranychus urticae]
+XP_015792554.1       -          POLE3                -            3.9e-18   65.8   0.0   3.9e-18   65.8   0.0   1.7   2   0   0   2   2   2   1 uncharacterized protein LOC107369147 [Tetranychus urticae]
+XP_015794959.2       -          POLE3                -            3.4e-11   43.3   0.3   4.2e-11   43.0   0.3   1.2   1   0   0   1   1   1   1 negative cofactor 2beta [Tetranychus urticae]
+XP_015788659.1       -          POLE3                -            3.9e-06   26.8   0.1   8.2e-06   25.8   0.1   1.5   1   0   0   1   1   1   1 nuclear transcription factor Y subunit gamma [Tetranychus urticae]
+XP_015788659.1       -          POLE4                -            3.1e-20   72.4   1.8   6.3e-20   71.4   1.8   1.5   1   0   0   1   1   1   1 nuclear transcription factor Y subunit gamma [Tetranychus urticae]
+XP_015795182.1       -          POLE4                -            4.7e-11   42.8   0.1   4.7e-11   42.8   0.1   1.9   2   1   0   2   2   2   1 negative cofactor 2 alpha [Tetranychus urticae]
+XP_015792554.1       -          POLE4                -            6.8e-05   23.0   0.0   8.7e-05   22.6   0.0   1.2   1   0   0   1   1   1   1 uncharacterized protein LOC107369147 [Tetranychus urticae]
+XP_015782442.1       -          POLE4                -             0.0075   16.4   0.1    0.0094   16.1   0.1   1.2   1   0   0   1   1   1   1 histone H3 [Tetranychus urticae]
+XP_015782443.1       -          POLE4                -             0.0075   16.4   0.1    0.0094   16.1   0.1   1.2   1   0   0   1   1   1   1 histone H3 [Tetranychus urticae]
+XP_015783952.1       -          POLE4                -             0.0075   16.4   0.1    0.0094   16.1   0.1   1.2   1   0   0   1   1   1   1 histone H3 [Tetranychus urticae]
+XP_015793180.1       -          PSF1                 -            1.1e-60  204.6   0.2   1.2e-60  204.4   0.2   1.0   1   0   0   1   1   1   1 DNA replication complex GINS protein PSF1 [Tetranychus urticae]
+XP_015789018.2       -          TIMELESS             -           1.2e-212  708.8  52.2  1.2e-212  708.8  52.2   2.2   1   1   0   1   1   1   1 circadian regulator timeout [Tetranychus urticae]
+XP_089126180.1       -          TIMELESS             -            1.7e-29  101.9  58.9   9.1e-13   46.5   0.3   8.4   5   3   3   8   8   8   7 timeless [Tetranychus urticae]
+XP_025018586.2       -          TIMELESS             -            0.00024   18.6  38.3   0.00028   18.4  38.3   1.0   1   0   0   1   1   1   1 serine/threonine-protein kinase PAK mbt [Tetranychus urticae]
+XP_015786920.2       -          TIMELESS             -             0.0024   15.3  34.0    0.0025   15.2  34.0   1.1   1   0   0   1   1   1   1 uncharacterized protein LOC107364116 [Tetranychus urticae]
+XP_015790469.2       -          TIMELESS             -             0.0034   14.8  16.5    0.0045   14.4  16.5   1.1   1   0   0   1   1   1   1 uncharacterized protein LOC107367290 [Tetranychus urticae]
+XP_015794106.2       -          TIPIN                -            6.1e-47  160.6  14.7   6.1e-47  160.6  14.7   1.5   2   0   0   2   2   2   1 uncharacterized protein LOC107370651 [Tetranychus urticae]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /Users/kamen/.gemini/antigravity/scratch/conjecture-235/data/hmms/all_chelicerate_replisome.hmm
+# Target file:     /Users/kamen/.gemini/antigravity/scratch/conjecture-235/data/proteomes/Tur_urt_GCF_039701765.1.faa
+# Option settings: hmmsearch --tblout /Users/kamen/.gemini/antigravity/scratch/conjecture-235/results/diamond_tmp/Tur_urt_hmm.tbl -E 1e-2 --cpu 4 /Users/kamen/.gemini/antigravity/scratch/conjecture-235/data/hmms/all_chelicerate_replisome.hmm /Users/kamen/.gemini/antigravity/scratch/conjecture-235/data/proteomes/Tur_urt_GCF_039701765.1.faa 
+# Current dir:     /Users/kamen/.gemini/antigravity/brain/456d497b-df11-4a5a-9aac-12a98ce29b8d/scratch
+# Date:            Sun Dec 20 12:02:04 2026
+# [ok]

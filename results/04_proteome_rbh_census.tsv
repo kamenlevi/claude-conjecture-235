@@ -1,0 +1,1201 @@
+short_id	accession	species	group	suborder	gene	is_rbh	bitscore	evalue	pident	alen	qlen	slen	hit_id	rev_best_gene	rev_best_bs
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLE1	False	46.6	0.000166	20.8	331	2286	1402	XP_015788269.2	POLA1	783.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLE1_Ncat	False	46.6	8.07e-05	20.8	331	1200	1402	XP_015788269.2	POLA1	783.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLE1_Cnoncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLE1_CysBtail	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLE2	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLE3	False	63.5	1.7e-13	38.9	90	147	167	XP_015792554.1	NFYB	172.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLE4	False	56.6	8.15e-11	41.9	74	117	259	XP_015788659.1	NFYC	189.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	CTF18	False	79.0	4.91e-15	26.1	241	975	619	XP_015785166.3	RFC1	469.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	DCC1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	CTF8	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	CHRAC15	False	52.0	5.61e-09	37.3	83	131	259	XP_015788659.1	NFYC	189.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	BAZ1A	True	111.0	1.82e-24	24.9	470	1556	2001	XP_015790700.2	BAZ1A	114.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLD1	True	1309.0	0.0	63.6	1030	1107	1064	XP_015783930.2	POLD1	1300.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLD2	True	253.0	3.51e-79	34.5	446	469	465	XP_015789064.2	POLD2	263.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLD3	True	42.7	0.000258	26.0	100	466	426	XP_015792081.1	POLD3	37.7
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLA1	True	783.0	3.19e-259	42.6	1162	1462	1402	XP_015788269.2	POLA1	783.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	POLA2	True	148.0	4.32e-38	27.9	348	598	624	XP_015789919.1	POLA2	144.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	PRIM1	True	320.0	1.64e-106	43.2	396	420	414	XP_015788735.1	PRIM1	326.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	PRIM2	True	267.0	1.51e-82	36.0	475	509	612	XP_015790758.2	PRIM2	269.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	REV3L	False	311.0	1.41e-87	28.9	834	3130	1064	XP_015783930.2	POLD1	1300.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	MCM2	True	999.0	0.0	60.4	850	904	902	XP_015787826.1	MCM2	989.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	MCM3	True	900.0	0.0	57.8	823	808	823	XP_015784296.1	MCM3	905.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	MCM4	True	899.0	3.05e-319	61.2	775	863	935	XP_015788265.1	MCM4	897.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	MCM5	True	938.0	0.0	64.0	739	734	728	XP_015783524.1	MCM5	949.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	MCM6	True	745.0	1.64e-260	50.7	879	821	862	XP_015781759.2	MCM6	742.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	MCM7	True	856.0	8.5e-308	60.6	723	719	724	XP_015795208.1	MCM7	860.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	CDC45	True	397.0	2.96e-132	37.7	576	566	568	XP_015792788.1	CDC45	409.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	PSF1	True	156.0	1.22e-48	36.9	195	196	199	XP_015793180.1	PSF1	157.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	PSF2	True	100.0	3.81e-27	35.4	175	185	175	XP_089125939.1	PSF2	100.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	PSF3	True	127.0	7.77e-37	34.6	211	216	206	XP_015791330.2	PSF3	120.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	SLD5	True	64.3	1.41e-12	25.3	229	223	240	XP_015781974.1	SLD5	74.3
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	PCNA	True	322.0	1.02e-111	58.3	264	261	265	XP_015790189.1	PCNA	320.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	RFC1	True	469.0	1.37e-152	49.5	515	1148	619	XP_015785166.3	RFC1	469.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	RFC2	True	457.0	9.27e-163	68.6	315	354	326	XP_015786273.2	RFC2	454.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	CLASPIN	True	49.7	7.74e-06	59.1	44	1339	523	XP_015792231.2	CLASPIN	55.5
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	TIMELESS	True	367.0	4.18e-109	32.2	856	1208	1055	XP_015789018.2	TIMELESS	359.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	TIPIN	True	79.3	7.84e-17	38.1	113	301	365	XP_015794106.2	TIPIN	82.0
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	WDHD1	True	49.7	5.18e-06	25.1	171	1129	397	XP_015790801.1	WDHD1	48.9
+Tur_urt	GCF_039701765.1	Tetranychus urticae	Acariformes	Trombidiformes_Prostigmata	TOPBP1	True	88.2	1.31e-17	24.2	360	1522	658	XP_015794749.2	TOPBP1	94.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLE1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLE1_Ncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLE1_Cnoncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLE1_CysBtail	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLE2	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLE3	False	63.5	1.7e-13	38.9	90	147	175	XP_053209910.1	NFYB	171.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLE4	False	55.8	9.38e-11	41.9	74	117	213	XP_053208124.1	NFYC	206.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	CTF18	False	74.3	1.24e-13	24.8	238	975	662	XP_053209725.1	RFC1	444.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	DCC1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	CTF8	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	CHRAC15	False	52.0	3.63e-09	37.5	80	131	213	XP_053208124.1	NFYC	206.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	BAZ1A	True	107.0	3.12e-23	41.0	134	1556	2080	XP_053210080.1	BAZ1A	110.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLD1	True	1319.0	0.0	63.3	1030	1107	1063	XP_053205338.1	POLD1	1313.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLD2	True	271.0	1.21e-85	37.3	426	469	501	XP_053213176.1	POLD2	279.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLD3	True	50.1	1.15e-06	28.0	100	466	458	XP_053206085.1	POLD3	48.9
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLA1	True	778.0	1.31e-257	42.1	1155	1462	1406	XP_053207182.1	POLA1	776.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	POLA2	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	PRIM1	True	329.0	3.26e-110	44.4	403	420	412	XP_053206960.1	PRIM1	337.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	PRIM2	True	276.0	6.85e-86	36.7	472	509	607	XP_053209792.1	PRIM2	281.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	REV3L	False	305.0	1.3e-85	29.0	832	3130	1063	XP_053205338.1	POLD1	1313.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	MCM2	True	984.0	0.0	59.6	854	904	903	XP_053200340.1	MCM2	974.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	MCM3	True	892.0	3e-319	59.0	818	808	826	XP_053213208.1	MCM3	903.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	MCM4	True	897.0	0.0	60.5	780	863	793	XP_053206948.1	MCM4	885.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	MCM5	True	923.0	0.0	63.3	736	734	729	XP_053200983.1	MCM5	937.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	MCM6	True	758.0	1.06e-265	50.9	872	821	852	XP_053205139.1	MCM6	744.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	MCM7	True	861.0	8.75e-310	61.2	721	719	727	XP_053212139.1	MCM7	869.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	CDC45	True	404.0	2.49e-135	39.3	580	566	567	XP_053202934.1	CDC45	416.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	PSF1	True	154.0	6.21e-48	36.7	196	196	200	XP_053203641.1	PSF1	153.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	PSF2	True	102.0	8.8e-28	37.3	169	185	177	XP_053204344.1	PSF2	102.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	PSF3	True	123.0	2.22e-35	33.8	213	216	208	XP_053211847.1	PSF3	111.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	SLD5	True	69.3	2.02e-14	25.9	205	223	244	XP_053210942.1	SLD5	80.1
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	PCNA	True	315.0	3.4e-109	56.8	264	261	265	XP_053212865.1	PCNA	314.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	RFC1	True	451.0	2.59e-145	49.2	492	1148	662	XP_053209725.1	RFC1	444.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	RFC2	True	451.0	1.48e-160	67.8	314	354	325	XP_053200284.1	RFC2	450.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	CLASPIN	True	52.4	1.01e-06	38.6	114	1339	541	XP_053206066.1	CLASPIN	54.7
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	TIMELESS	True	249.0	4.4e-69	25.9	827	1208	881	XP_053205244.1	TIMELESS	251.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	TIPIN	True	83.6	1.31e-18	47.0	83	301	307	XP_053211504.1	TIPIN	82.0
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	WDHD1	True	53.5	3.87e-07	22.1	267	1129	612	XP_053207066.1	WDHD1	50.8
+Pcr_cit	GCF_014898815.1	Panonychus citri	Acariformes	Trombidiformes_Prostigmata	TOPBP1	True	71.6	1.35e-12	22.5	391	1522	582	XP_053212734.1	TOPBP1	77.4
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLE1	False	45.4	0.000237	23.1	277	2286	1400	KAO0208501.1	POLA1	799.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLE1_Ncat	False	45.4	0.000115	23.1	277	1200	1400	KAO0208501.1	POLA1	799.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLE1_Cnoncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLE1_CysBtail	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLE2	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLE3	False	63.5	1.08e-13	38.9	90	147	167	KAO0209625.1	NFYB	172.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLE4	False	56.6	5.44e-11	41.9	74	117	268	KAO0215485.1	NFYC	194.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	CTF18	False	74.7	6.45e-14	24.5	241	975	616	KAO0212878.1	RFC1	464.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	DCC1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	CTF8	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	CHRAC15	False	51.6	5.07e-09	37.5	80	131	268	KAO0215485.1	NFYC	194.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	BAZ1A	True	110.0	2.6e-24	22.4	696	1556	1997	KAO0215970.1	BAZ1A	112.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLD1	True	1313.0	0.0	63.5	1030	1107	1064	KAO0219391.1	POLD1	1306.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLD2	True	262.0	8.4e-83	36.6	445	469	464	KAO0209417.1	POLD2	264.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLD3	True	45.4	2.27e-05	25.2	111	466	414	KAO0217977.1	POLD3	42.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLA1	True	801.0	2.12e-266	42.9	1163	1462	1400	KAO0208501.1	POLA1	799.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	POLA2	True	151.0	2.5e-39	29.1	320	598	628	KAO0213605.1	POLA2	151.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	PRIM1	True	317.0	1.18e-105	44.1	397	420	414	KAO0215502.1	PRIM1	321.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	PRIM2	True	263.0	7.72e-81	35.9	474	509	627	KAO0215984.1	PRIM2	265.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	REV3L	False	313.0	3.72e-88	28.9	834	3130	1064	KAO0219391.1	POLD1	1306.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	MCM2	True	1002.0	0.0	60.8	852	904	904	KAO0207983.1	MCM2	991.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	MCM3	True	899.0	0.0	58.6	828	808	827	KAO0219462.1	MCM3	916.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	MCM4	True	891.0	2.16e-316	60.9	777	863	937	KAO0208611.1	MCM4	889.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	MCM5	True	940.0	0.0	64.3	736	734	729	KAO0212594.1	MCM5	956.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	MCM6	True	751.0	5.13e-263	50.9	875	821	859	KAO0213992.1	MCM6	742.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	MCM7	True	852.0	2.52e-306	60.3	723	719	724	KAO0209141.1	MCM7	857.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	CDC45	True	393.0	5.76e-131	38.0	576	566	567	KAO0211641.1	CDC45	407.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	PSF1	True	156.0	1.1e-48	36.5	197	196	199	KAO0218888.1	PSF1	155.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	PSF2	True	100.0	2.41e-27	35.4	175	185	175	KAO0207426.1	PSF2	100.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	PSF3	True	133.0	2.8e-39	35.1	211	216	206	KAO0214154.1	PSF3	125.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	SLD5	True	64.3	8.96e-13	24.4	205	223	240	KAO0206152.1	SLD5	73.9
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	PCNA	True	319.0	5.29e-111	57.6	264	261	265	KAO0218603.1	PCNA	319.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	RFC1	True	466.0	1.19e-151	48.6	516	1148	616	KAO0212878.1	RFC1	464.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	RFC2	True	436.0	1.35e-154	65.3	314	354	326	KAO0218241.1	RFC2	432.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	CLASPIN	True	49.7	4.8e-06	59.1	44	1339	503	KAO0217978.1	CLASPIN	58.2
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	TIMELESS	True	371.0	1.25e-110	32.7	854	1208	1063	KAO0209377.1	TIMELESS	361.0
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	TIPIN	True	83.2	2.28e-18	39.8	113	301	364	KAO0211237.1	TIPIN	85.1
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	WDHD1	True	50.8	1.43e-06	24.7	170	1129	397	KAO0216089.1	WDHD1	50.4
+Tev_eva	GCA_057930795.1	Tetranychus evansi	Acariformes	Trombidiformes_Prostigmata	TOPBP1	True	88.6	6.31e-18	23.3	369	1522	657	KAO0208689.1	TOPBP1	93.2
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLE1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLE1_Ncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLE1_Cnoncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLE1_CysBtail	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLE2	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLE3	False	65.1	1.91e-14	40.0	90	147	138	XP_074598379.1	NFYB	153.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLE4	False	57.0	5.92e-11	43.2	74	117	322	XP_074592944.1	NFYC	194.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	CTF18	False	82.0	3.8e-16	25.7	237	975	575	XP_074604791.1	RFC1	466.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	DCC1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	CTF8	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	CHRAC15	False	53.1	2.05e-09	38.8	80	131	322	XP_074592944.1	NFYC	194.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	BAZ1A	True	107.0	2.7e-23	24.6	499	1556	1854	XP_074598775.1	BAZ1A	108.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLD1	True	1255.0	0.0	61.0	1031	1107	1067	XP_074604907.1	POLD1	1239.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLD2	True	316.0	6.81e-104	39.7	438	469	442	XP_074603350.1	POLD2	317.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLD3	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLA1	True	733.0	3.04e-239	36.0	1532	1462	1481	XP_074594679.1	POLA1	723.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	POLA2	True	145.0	5.23e-38	27.8	316	598	439	XP_074599592.1	POLA2	139.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	PRIM1	True	307.0	8.42e-102	42.2	393	420	392	XP_074602038.1	PRIM1	315.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	PRIM2	True	220.0	1.7e-65	32.5	461	509	531	XP_074597984.1	PRIM2	221.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	REV3L	True	854.0	3.64e-265	47.9	967	3130	1997	XP_074603452.1	REV3L	855.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	MCM2	True	924.0	0.0	58.3	849	904	942	XP_074598490.1	MCM2	913.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	MCM3	True	814.0	1.37e-288	57.5	816	808	824	XP_074597535.1	MCM3	826.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	MCM4	True	857.0	2.21e-304	60.6	736	863	844	XP_074605030.1	MCM4	857.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	MCM5	True	889.0	0.0	62.1	737	734	731	XP_074593439.1	MCM5	903.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	MCM6	True	748.0	4.4e-262	51.8	863	821	834	XP_074595871.1	MCM6	746.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	MCM7	True	848.0	1.31e-304	59.8	727	719	731	XP_074604581.1	MCM7	866.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	CDC45	True	369.0	1.53e-121	35.1	578	566	571	XP_074603458.1	CDC45	379.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	PSF1	True	136.0	8.27e-41	33.2	196	196	195	XP_074599632.1	PSF1	136.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	PSF2	True	95.1	5.58e-25	32.1	184	185	193	XP_074593803.1	PSF2	95.9
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	PSF3	True	125.0	1.88e-35	36.3	201	216	260	XP_074596114.1	PSF3	117.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	SLD5	True	53.9	4.77e-09	22.4	219	223	230	XP_074594203.1	SLD5	61.6
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	PCNA	True	321.0	1.6e-111	57.6	262	261	265	XP_074598004.1	PCNA	322.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	RFC1	True	462.0	1.64e-150	50.4	492	1148	575	XP_074604791.1	RFC1	466.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	RFC2	True	447.0	8.62e-159	66.1	316	354	334	XP_074596734.1	RFC2	445.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	CLASPIN	True	60.5	9.28e-10	42.7	110	1339	280	XP_074595318.1	CLASPIN	67.8
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	TIMELESS	True	369.0	1.4e-109	30.4	852	1208	1097	XP_074597242.1	TIMELESS	341.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	TIPIN	True	63.2	4.03e-12	32.5	80	301	192	XP_074597727.1	TIPIN	65.1
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	WDHD1	True	371.0	8.67e-112	29.9	839	1129	984	XP_074593911.1	WDHD1	374.0
+Bob_obo	GCF_050580445.1	Brevipalpus obovatus	Acariformes	Trombidiformes_Prostigmata	TOPBP1	True	110.0	5.46e-25	25.3	430	1522	536	XP_074596682.1	TOPBP1	107.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLE1	False	51.6	3.96e-06	23.4	312	2286	951	RWS01611.1	POLD1	616.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLE1_Ncat	False	51.6	1.9e-06	23.4	312	1200	951	RWS01611.1	POLD1	616.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLE1_Cnoncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLE1_CysBtail	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLE2	True	65.5	2.48e-11	30.2	169	527	635	RWS12041.1	POLE2	63.9
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLE3	True	84.7	6.01e-22	43.4	99	147	143	RWS07940.1	POLE3	89.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLE4	False	56.6	9.73e-11	43.2	74	117	393	RWS16494.1	NFYC	209.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	CTF18	True	43.9	0.000316	35.2	71	975	725	RWS11284.1	CTF18	44.3
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	DCC1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	CTF8	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	CHRAC15	True	67.4	1.23e-15	33.7	104	131	124	RWS17777.1	CHRAC15	64.3
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	BAZ1A	True	404.0	1.44e-118	29.4	1586	1556	1312	RWS15810.1	BAZ1A	404.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLD1	True	1283.0	0.0	60.9	1033	1107	1109	RWS07555.1	POLD1	1272.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLD2	True	342.0	4.59e-114	42.6	427	469	442	RWS09785.1	POLD2	338.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLD3	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLA1	True	929.0	1.45e-316	41.5	1425	1462	1354	RWS15467.1	POLA1	920.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	POLA2	True	171.0	2.72e-46	29.2	377	598	582	RWS17792.1	POLA2	171.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	PRIM1	True	325.0	2.58e-108	44.4	399	420	419	RWS12090.1	PRIM1	328.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	PRIM2	True	250.0	2.15e-78	44.8	277	509	397	RWS07646.1	PRIM2	233.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	REV3L	True	845.0	3.07e-265	50.2	892	3130	1688	RWS18034.1	REV3L	844.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	MCM2	True	1029.0	0.0	61.5	860	904	933	RWS13295.1	MCM2	1017.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	MCM3	True	930.0	0.0	61.2	801	808	805	RWS05591.1	MCM3	931.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	MCM4	True	952.0	0.0	66.1	752	863	902	RWS03746.1	MCM4	951.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	MCM5	True	955.0	0.0	66.2	739	734	724	RWS16481.1	MCM5	956.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	MCM6	True	819.0	2.89e-290	53.2	853	821	827	RWS10053.1	MCM6	817.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	MCM7	True	918.0	0.0	64.4	722	719	720	RWS14280.1	MCM7	919.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	CDC45	True	374.0	8.78e-124	39.2	566	566	545	RWS04964.1	CDC45	389.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	PSF1	True	201.0	2.97e-66	47.5	200	196	200	RWS13439.1	PSF1	197.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	PSF2	True	91.3	1.22e-23	45.2	93	185	175	RWS11205.1	PSF2	92.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	PSF3	True	137.0	1.12e-40	41.5	207	216	216	RWS10398.1	PSF3	134.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	SLD5	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	PCNA	True	330.0	3.97e-115	59.8	264	261	265	RWS09679.1	PCNA	332.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	RFC1	True	497.0	4.72e-163	51.0	504	1148	646	RWS04227.1	RFC1	504.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	RFC2	True	484.0	2.94e-173	72.6	314	354	330	RWS12676.1	RFC2	481.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	CLASPIN	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	TIMELESS	True	521.0	1.82e-167	37.8	835	1208	976	RWS17114.1	TIMELESS	502.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	TIPIN	True	108.0	3.5e-28	51.9	106	301	270	RWR99567.1	TIPIN	107.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	WDHD1	True	469.0	3.91e-148	35.3	828	1129	990	RWS02221.1	WDHD1	465.0
+Dti_tin	GCA_003675995.1	Dinothrombium tinctorium	Acariformes	Trombidiformes_Parasitengona	TOPBP1	True	192.0	1.06e-49	23.9	699	1522	1003	RWS17380.1	TOPBP1	194.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLE1	False	43.1	0.000982	33.8	71	2286	1386	RWS28943.1	POLA1	939.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLE1_Ncat	False	43.1	0.00048	33.8	71	1200	1386	RWS28943.1	POLA1	939.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLE1_Cnoncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLE1_CysBtail	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLE2	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLE3	True	82.0	6.3e-22	55.6	72	147	72	RWS18965.1	POLE3	83.6
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLE4	False	56.6	5.93e-11	43.2	74	117	392	RWS31899.1	NFYC	204.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	CTF18	True	43.9	0.000182	35.2	71	975	612	RWS23812.1	CTF18	44.3
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	DCC1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	CTF8	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	CHRAC15	True	67.0	6.08e-16	42.5	87	131	101	RWS30281.1	CHRAC15	64.7
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	BAZ1A	True	344.0	2.56e-98	27.5	1254	1556	1282	RWS30097.1	BAZ1A	356.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLD1	True	1193.0	0.0	58.6	1037	1107	1003	RWS28033.1	POLD1	1182.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLD2	True	325.0	1.47e-107	42.7	422	469	439	RWS30482.1	POLD2	330.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLD3	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLA1	True	944.0	0.0	41.9	1427	1462	1386	RWS28943.1	POLA1	939.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	POLA2	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	PRIM1	True	331.0	3.93e-111	43.1	413	420	416	RWS21545.1	PRIM1	340.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	PRIM2	True	242.0	3.56e-76	41.4	292	509	355	RWS19732.1	PRIM2	231.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	REV3L	True	769.0	2.33e-250	54.0	737	3130	744	RWS22938.1	REV3L	768.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	MCM2	True	948.0	0.0	61.3	847	904	912	RWS29807.1	MCM2	943.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	MCM3	True	880.0	3.4e-315	62.5	802	808	799	RWS30394.1	MCM3	891.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	MCM4	True	945.0	0.0	66.2	737	863	909	RWS29004.1	MCM4	944.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	MCM5	True	949.0	0.0	65.8	739	734	734	RWS31678.1	MCM5	949.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	MCM6	True	809.0	1.68e-286	53.4	847	821	830	RWS31530.1	MCM6	806.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	MCM7	True	915.0	0.0	63.7	721	719	718	RWS30719.1	MCM7	912.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	CDC45	True	312.0	7.91e-101	34.7	524	566	489	RWS25298.1	CDC45	318.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	PSF1	True	199.0	1.38e-65	45.5	198	196	198	RWS27415.1	PSF1	192.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	PSF2	True	95.1	2.31e-25	31.4	169	185	173	RWS29747.1	PSF2	99.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	PSF3	True	120.0	3.82e-34	33.8	201	216	218	RWS27139.1	PSF3	116.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	SLD5	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	PCNA	True	335.0	2e-117	61.7	264	261	268	RWS29053.1	PCNA	336.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	RFC1	True	505.0	6.16e-164	45.1	647	1148	818	RWS26715.1	RFC1	518.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	RFC2	True	461.0	1.36e-164	69.9	309	354	324	RWS24113.1	RFC2	458.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	CLASPIN	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	TIMELESS	True	476.0	1.02e-149	36.5	830	1208	1033	RWS26237.1	TIMELESS	471.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	TIPIN	True	113.0	1.37e-29	40.1	182	301	316	RWS30580.1	TIPIN	108.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	WDHD1	True	424.0	4.8e-135	36.3	688	1129	684	RWS21700.1	WDHD1	419.0
+Lde_del	GCA_003675905.2	Leptotrombidium deliense	Acariformes	Trombidiformes_Parasitengona	TOPBP1	True	169.0	1.57e-43	25.0	705	1522	746	RWS26789.1	TOPBP1	157.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLE1	False	42.0	0.000923	31.0	71	2286	1791	KAG9509830.1	POLA1	743.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLE1_Ncat	False	42.0	0.000453	31.0	71	1200	1791	KAG9509830.1	POLA1	743.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLE1_Cnoncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLE1_CysBtail	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLE2	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLE3	True	72.0	2.97e-16	42.7	96	147	993	KAG9508510.1	POLE3	75.9
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLE4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	CTF18	False	77.0	3.85e-15	23.3	395	975	578	KAG9510028.1	RFC1	379.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	DCC1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	CTF8	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	CHRAC15	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	BAZ1A	True	61.6	6.82e-10	36.3	80	1556	2624	KAG9509506.1	BAZ1A	59.3
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLD1	True	1150.0	0.0	56.2	1044	1107	1022	KAG9509671.1	POLD1	1134.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLD2	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLD3	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLA1	True	740.0	2.53e-239	38.7	1153	1462	1791	KAG9509830.1	POLA1	743.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	POLA2	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	PRIM1	True	305.0	2.08e-101	43.3	363	420	396	KAG9508534.1	PRIM1	307.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	PRIM2	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	REV3L	False	312.0	8.72e-89	29.0	765	3130	1022	KAG9509671.1	POLD1	1134.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	MCM2	True	889.0	4.8e-308	54.0	852	904	1475	KAG9511286.1	MCM2	873.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	MCM3	True	761.0	8.14e-269	62.0	632	808	798	KAG9510032.1	MCM3	775.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	MCM4	True	763.0	3.62e-270	60.3	653	863	703	KAG9510059.1	MCM4	765.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	MCM5	False	314.0	7.87e-93	33.5	635	734	1475	KAG9511286.1	MCM2	873.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	MCM6	True	711.0	4.18e-248	50.0	852	821	848	KAG9510123.1	MCM6	702.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	MCM7	True	728.0	4.45e-258	53.9	724	719	728	KAG9509926.1	MCM7	723.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	CDC45	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	PSF1	True	118.0	1.21e-31	39.3	178	196	1171	KAG9509416.1	PSF1	109.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	PSF2	True	89.7	1.69e-22	36.8	155	185	322	KAG9510120.1	PSF2	93.6
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	PSF3	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	SLD5	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	PCNA	True	288.0	4.64e-99	53.2	267	261	273	KAG9509599.1	PCNA	287.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	RFC1	True	379.0	1.73e-119	43.3	501	1148	578	KAG9510028.1	RFC1	379.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	RFC2	True	387.0	1.85e-134	58.8	306	354	405	KAG9510812.1	RFC2	385.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	CLASPIN	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	TIMELESS	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	TIPIN	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	WDHD1	True	54.7	3.39e-08	24.3	169	1129	454	KAG9510143.1	WDHD1	54.3
+Fse_set	GCA_019968535.1	Fragariocoptes setiger	Acariformes	Trombidiformes_Eriophyoidea	TOPBP1	True	53.1	2.11e-07	25.7	187	1522	959	KAG9510329.1	TOPBP1	53.1
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLE1	True	584.0	8.23e-184	40.0	860	2286	900	XP_075591225.1	POLE1	574.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLE1_Ncat	True	584.0	2.22e-192	40.0	860	1200	900	XP_075591225.1	POLE1	574.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLE1_Cnoncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLE1_CysBtail	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLE2	True	114.0	2.55e-27	26.9	409	527	494	XP_046920016.2	POLE2	110.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLE3	True	52.0	3.15e-09	35.8	81	147	148	XP_046912531.1	POLE3	55.1
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLE4	False	62.8	6.67e-13	40.8	76	117	295	XP_046914112.1	NFYC	174.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	CTF18	False	80.1	3.27e-15	23.8	345	975	882	XP_075585747.1	RFC1	465.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	DCC1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	CTF8	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	CHRAC15	True	59.3	6.33e-12	34.9	86	131	182	XP_046915049.2	CHRAC15	58.5
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	BAZ1A	True	255.0	5.23e-69	27.8	1315	1556	1305	XP_046910179.2	BAZ1A	263.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLD1	True	1274.0	0.0	61.1	1029	1107	1066	XP_046909079.2	POLD1	1254.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLD2	True	213.0	1.14e-63	36.1	379	469	464	XP_046914888.2	POLD2	220.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLD3	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLA1	True	826.0	4.42e-274	36.9	1553	1462	1552	XP_046908270.2	POLA1	818.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	POLA2	True	146.0	9.14e-38	30.5	347	598	537	XP_046910485.2	POLA2	149.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	PRIM1	True	359.0	1.48e-121	47.3	406	420	434	XP_046916567.2	PRIM1	368.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	PRIM2	True	268.0	4.92e-84	34.9	490	509	497	XP_046912433.2	PRIM2	269.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	REV3L	True	510.0	3.68e-151	38.1	774	3130	1409	XP_075588733.1	REV3L	513.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	MCM2	True	962.0	0.0	56.6	892	904	952	XP_046913169.2	MCM2	957.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	MCM3	True	817.0	1.93e-289	66.6	638	808	827	XP_046909054.1	MCM3	830.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	MCM4	True	665.0	7.31e-217	65.7	537	863	1939	XP_046914674.2	MCM4	665.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	MCM5	True	967.0	0.0	66.0	739	734	734	XP_046918199.1	MCM5	975.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	MCM6	True	778.0	9.78e-274	51.9	852	821	832	XP_046914769.2	MCM6	765.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	MCM7	True	780.0	4.62e-278	57.5	731	719	711	XP_046911787.1	MCM7	778.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	CDC45	True	301.0	5.71e-95	33.0	557	566	591	XP_046910893.1	CDC45	304.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	PSF1	True	155.0	3.41e-48	37.7	207	196	206	XP_046913994.1	PSF1	151.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	PSF2	True	89.7	7.1e-23	34.1	179	185	180	XP_046915332.1	PSF2	90.5
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	PSF3	True	100.0	4.46e-25	29.7	263	216	379	XP_046911743.1	PSF3	93.6
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	SLD5	True	73.6	5.06e-16	27.1	214	223	218	XP_046911678.1	SLD5	80.9
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	PCNA	True	320.0	3.79e-111	57.9	266	261	269	XP_046916793.1	PCNA	316.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	RFC1	True	463.0	5.32e-147	48.4	506	1148	882	XP_075585747.1	RFC1	465.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	RFC2	True	415.0	3.74e-146	62.3	313	354	325	XP_046916534.2	RFC2	412.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	CLASPIN	True	74.7	2.09e-13	39.7	126	1339	747	XP_046918476.2	CLASPIN	87.8
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	TIMELESS	True	360.0	1.3e-106	32.0	881	1208	1047	XP_046910030.1	TIMELESS	333.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	TIPIN	True	90.9	2.46e-21	47.1	102	301	274	XP_075590408.1	TIPIN	94.4
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	WDHD1	True	425.0	5.27e-130	32.1	904	1129	1170	XP_046914374.2	WDHD1	427.0
+Dfa_far	GCF_024713945.1	Dermatophagoides farinae	Acariformes	Sarcoptiformes_Astigmata	TOPBP1	True	128.0	8.49e-30	24.9	385	1522	1023	XP_046910043.2	TOPBP1	126.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLE1	False	47.8	7.13e-05	24.7	352	2286	1624	XP_027198086.2	POLA1	818.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLE1_Ncat	False	47.8	3.45e-05	24.7	352	1200	1624	XP_027198086.2	POLA1	818.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLE1_Cnoncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLE1_CysBtail	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLE2	True	103.0	1.6e-23	26.7	412	527	503	XP_027197067.2	POLE2	98.6
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLE3	True	55.8	9.35e-11	38.3	81	147	148	XP_027199489.1	POLE3	59.7
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLE4	False	62.8	5.58e-13	40.8	76	117	296	XP_027201934.2	NFYC	164.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	CTF18	False	83.2	2.98e-16	24.5	306	975	846	XP_027203461.2	RFC1	471.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	DCC1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	CTF8	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	CHRAC15	True	59.7	2.91e-12	34.9	86	131	166	XP_027199652.2	CHRAC15	59.7
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	BAZ1A	True	282.0	1.6e-77	28.2	1304	1556	1305	XP_027199427.2	BAZ1A	285.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLD1	True	1283.0	0.0	61.4	1040	1107	1063	XP_075678061.1	POLD1	1261.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLD2	True	214.0	2.77e-64	32.4	479	469	469	XP_027206048.1	POLD2	214.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLD3	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLA1	True	832.0	1.55e-275	36.9	1567	1462	1624	XP_027198086.2	POLA1	818.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	POLA2	True	147.0	5.59e-38	31.8	355	598	537	XP_027198962.1	POLA2	144.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	PRIM1	True	352.0	5.65e-119	46.6	406	420	430	XP_027196246.2	PRIM1	364.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	PRIM2	True	270.0	2.14e-84	34.9	482	509	524	XP_027204205.1	PRIM2	267.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	REV3L	True	509.0	5.79e-151	34.8	879	3130	1396	XP_027196301.2	REV3L	508.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	MCM2	True	959.0	0.0	57.0	877	904	945	XP_027204400.1	MCM2	954.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	MCM3	True	828.0	3.16e-294	59.1	819	808	816	XP_027203879.2	MCM3	838.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	MCM4	True	877.0	3.7e-311	60.2	768	863	891	XP_027205888.2	MCM4	874.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	MCM5	True	971.0	0.0	66.2	739	734	734	XP_027197213.1	MCM5	978.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	MCM6	True	766.0	3.33e-269	51.1	849	821	827	XP_027198794.2	MCM6	752.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	MCM7	True	774.0	7.22e-276	55.8	726	719	711	XP_027198933.1	MCM7	776.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	CDC45	True	304.0	3.13e-96	33.2	555	566	591	XP_027199420.1	CDC45	307.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	PSF1	True	153.0	2.49e-47	37.0	208	196	209	XP_027197459.1	PSF1	149.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	PSF2	True	86.7	9.02e-22	33.0	179	185	180	XP_075678942.1	PSF2	85.9
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	PSF3	True	101.0	1.94e-25	29.9	261	216	379	XP_027199239.1	PSF3	95.1
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	SLD5	True	75.5	1.95e-16	28.2	209	223	279	XP_027195860.2	SLD5	82.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	PCNA	True	328.0	1.96e-114	59.7	268	261	268	XP_027205576.1	PCNA	325.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	RFC1	True	471.0	1.43e-150	48.8	508	1148	846	XP_027203461.2	RFC1	471.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	RFC2	True	421.0	1.64e-148	63.6	313	354	325	XP_027203347.2	RFC2	417.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	CLASPIN	True	59.7	6.31e-09	38.5	122	1339	588	XP_027200173.2	CLASPIN	70.1
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	TIMELESS	True	398.0	1.21e-118	32.3	985	1208	1293	XP_027203833.2	TIMELESS	367.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	TIPIN	True	93.6	2.38e-22	55.4	83	301	281	XP_027194693.2	TIPIN	94.7
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	WDHD1	True	447.0	2.06e-139	33.5	895	1129	1059	XP_075680837.1	WDHD1	451.0
+Dpt_pte	GCF_027571235.1	Dermatophagoides pteronyssinus	Acariformes	Sarcoptiformes_Astigmata	TOPBP1	True	120.0	2.92e-27	25.9	386	1522	1042	XP_075676538.1	TOPBP1	121.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLE1	False	45.8	0.000189	23.7	266	2286	2288	KAJ6221641.1	POLA1	851.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLE1_Ncat	False	45.8	9.17e-05	23.7	266	1200	2288	KAJ6221641.1	POLA1	851.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLE1_Cnoncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLE1_CysBtail	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLE2	True	92.0	9.86e-20	26.4	402	527	1002	KAJ6217613.1	POLE2	93.6
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLE3	True	57.0	1.31e-11	37.7	77	147	120	KAJ6223968.1	POLE3	60.8
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLE4	False	55.8	1.22e-10	38.2	76	117	322	KAJ6217358.1	NFYC	176.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	CTF18	True	42.0	0.000924	35.2	71	975	796	KAJ6219771.1	CTF18	42.7
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	DCC1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	CTF8	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	CHRAC15	True	66.6	5.14e-15	39.6	96	131	174	KAJ6221719.1	CHRAC15	66.2
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	BAZ1A	True	206.0	1.13e-53	26.0	1000	1556	2260	KAJ6217731.1	BAZ1A	215.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLD1	True	1236.0	0.0	60.0	1027	1107	2670	KAJ6224765.1	POLD1	1217.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLD2	True	224.0	8.62e-69	37.0	368	469	422	KAJ6219849.1	POLD2	224.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLD3	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLA1	True	857.0	1.26e-278	37.6	1549	1462	2288	KAJ6221641.1	POLA1	851.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	POLA2	True	127.0	2.65e-31	26.8	455	598	540	KAJ6218451.1	POLA2	125.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	PRIM1	True	335.0	2.06e-109	46.4	379	420	654	KAJ6217403.1	PRIM1	341.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	PRIM2	True	285.0	1.8e-90	37.0	478	509	526	KAJ6219999.1	PRIM2	283.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	REV3L	True	575.0	4.32e-173	39.0	849	3130	1441	KAJ6217023.1	REV3L	584.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	MCM2	True	955.0	0.0	56.7	873	904	940	KAJ6220836.1	MCM2	943.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	MCM3	True	847.0	1.25e-301	59.5	807	808	809	KAJ6222195.1	MCM3	857.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	MCM4	True	846.0	1.59e-301	62.7	692	863	740	KAJ6224027.1	MCM4	835.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	MCM5	True	938.0	0.0	63.6	740	734	735	KAJ6217206.1	MCM5	947.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	MCM6	True	753.0	4.56e-264	51.0	853	821	839	KAJ6225340.1	MCM6	747.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	MCM7	True	782.0	9.32e-276	57.4	712	719	945	KAJ6219325.1	MCM7	788.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	CDC45	True	297.0	8.33e-94	32.2	603	566	586	KAJ6219351.1	CDC45	305.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	PSF1	True	145.0	2.97e-44	36.9	203	196	204	KAJ6223138.1	PSF1	141.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	PSF2	True	86.7	1.28e-20	32.4	176	185	395	KAJ6225420.1	PSF2	88.6
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	PSF3	True	108.0	1.01e-28	28.6	234	216	337	KAJ6218216.1	PSF3	106.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	SLD5	True	76.3	2.68e-17	30.8	221	223	215	KAJ6221682.1	SLD5	85.1
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	PCNA	True	311.0	6.78e-108	57.3	267	261	270	KAJ6216179.1	PCNA	309.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	RFC1	True	478.0	3.48e-154	50.5	507	1148	758	KAJ6222451.1	RFC1	481.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	RFC2	True	436.0	3.26e-150	65.6	317	354	631	KAJ6216836.1	RFC2	434.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	CLASPIN	True	70.1	2.56e-12	45.7	94	1339	594	KAJ6218197.1	CLASPIN	76.3
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	TIMELESS	True	367.0	8.15e-107	31.6	1000	1208	1441	KAJ6222403.1	TIMELESS	361.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	TIPIN	True	90.1	2.54e-22	44.9	107	301	162	KAJ6218917.1	TIPIN	89.7
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	WDHD1	True	305.0	1.15e-88	29.0	868	1129	913	KAJ6217957.1	WDHD1	296.0
+Btr_tro	GCA_029204025.1	Blomia tropicalis	Acariformes	Sarcoptiformes_Astigmata	TOPBP1	True	134.0	1.4e-31	26.8	395	1522	1379	KAJ6217288.1	TOPBP1	142.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLE1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLE1_Ncat	False	42.4	0.000792	30.6	111	1200	1060	UXI18053.1	POLD1	1227.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLE1_Cnoncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLE1_CysBtail	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLE2	True	104.0	3.47e-24	25.9	401	527	493	UXI16452.1	POLE2	100.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLE3	True	48.1	3.57e-08	33.3	84	147	141	UXI18404.1	POLE3	54.7
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLE4	False	60.5	1.97e-12	40.8	76	117	283	UXI16948.1	NFYC	176.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	CTF18	False	85.1	4.23e-17	24.6	334	975	854	UXI21724.1	RFC1	485.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	DCC1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	CTF8	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	CHRAC15	True	64.7	2.2e-14	37.9	87	131	171	UXI21303.1	CHRAC15	64.7
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	BAZ1A	True	229.0	5.16e-61	24.8	1285	1556	1303	UXI16729.1	BAZ1A	227.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLD1	True	1242.0	0.0	59.9	1028	1107	1060	UXI18053.1	POLD1	1227.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLD2	True	219.0	1.91e-66	33.6	464	469	455	UXI15267.1	POLD2	217.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLD3	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLA1	True	848.0	1.14e-283	37.3	1524	1462	1497	UXI19773.1	POLA1	836.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	POLA2	True	130.0	1.97e-32	29.8	346	598	537	UXI16686.1	POLA2	132.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	PRIM1	True	244.0	2.22e-78	44.0	275	420	327	UXI14110.1	PRIM1	246.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	PRIM2	True	268.0	6.9e-84	35.2	494	509	553	UXI15821.1	PRIM2	265.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	REV3L	False	304.0	2.42e-85	28.2	836	3130	1060	UXI18053.1	POLD1	1227.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	MCM2	True	963.0	0.0	56.6	871	904	949	UXI16164.1	MCM2	944.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	MCM3	True	857.0	9.1e-306	56.7	803	808	811	UXI21871.1	MCM3	864.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	MCM4	True	866.0	2.42e-307	59.6	774	863	890	UXI18139.1	MCM4	863.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	MCM5	True	966.0	0.0	66.1	738	734	733	UXI16989.1	MCM5	972.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	MCM6	True	781.0	1.06e-275	52.5	840	821	824	UXI18205.1	MCM6	767.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	MCM7	True	766.0	5.7e-273	54.6	736	719	719	UXI19307.1	MCM7	768.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	CDC45	True	282.0	4.06e-88	32.3	597	566	588	UXI19276.1	CDC45	288.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	PSF1	True	117.0	5.3e-33	30.6	232	196	253	UXI21704.1	PSF1	115.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	PSF2	True	85.1	3.15e-21	31.6	177	185	202	UXI18365.1	PSF2	83.6
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	PSF3	True	114.0	2.32e-30	31.3	249	216	385	UXI16630.1	PSF3	105.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	SLD5	True	79.0	1.98e-18	28.2	195	223	209	UXI20101.1	SLD5	82.4
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	PCNA	True	330.0	1.89e-115	60.4	268	261	268	UXI14513.1	PCNA	329.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	RFC1	True	487.0	9.86e-157	50.4	496	1148	854	UXI21724.1	RFC1	485.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	RFC2	True	40.0	0.000658	23.6	237	354	479	UXI14710.1	RFC2	31.2
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	CLASPIN	True	69.7	2.62e-12	41.5	135	1339	555	UXI16999.1	CLASPIN	69.7
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	TIMELESS	True	356.0	2.02e-106	30.8	880	1208	928	UXI19835.1	TIMELESS	328.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	TIPIN	True	105.0	1.09e-27	42.6	148	301	209	UXI15493.1	TIPIN	106.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	WDHD1	True	416.0	1.3e-127	31.0	874	1129	1075	UXI16492.1	WDHD1	416.0
+Ssc_sca	GCA_020844145.1	Sarcoptes scabiei	Acariformes	Sarcoptiformes_Astigmata	TOPBP1	True	125.0	1.67e-29	30.9	256	1522	652	UXI16565.1	TOPBP1	129.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLE1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLE1_Ncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLE1_Cnoncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLE1_CysBtail	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLE2	True	104.0	6.06e-24	27.2	405	527	502	CAQ5200764.1	POLE2	97.1
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLE3	True	51.6	3.63e-09	33.3	81	147	153	CAQ5193287.1	POLE3	55.5
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLE4	False	61.2	2.07e-12	40.8	76	117	327	CAQ5204529.1	NFYC	155.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	CTF18	False	81.6	7.91e-16	24.7	299	975	812	CAQ5198994.1	RFC1	466.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	DCC1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	CTF8	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	CHRAC15	True	62.0	3.92e-13	39.5	86	131	172	CAQ5196434.1	CHRAC15	63.2
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	BAZ1A	True	180.0	1.32e-45	24.3	1359	1556	1372	CAQ5205401.1	BAZ1A	188.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLD1	True	1280.0	0.0	61.7	1029	1107	1065	CAQ5195258.1	POLD1	1263.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLD2	True	42.7	7.87e-05	27.3	161	469	181	CAQ5195548.1	POLD2	40.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLD3	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLA1	True	824.0	2.33e-273	35.8	1572	1462	1548	CAQ5203211.1	POLA1	803.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	POLA2	True	141.0	6.37e-36	30.4	362	598	558	CAQ5197541.1	POLA2	140.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	PRIM1	True	369.0	2.45e-125	46.7	424	420	431	CAQ5202101.1	PRIM1	373.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	PRIM2	True	265.0	9.63e-83	34.7	495	509	530	CAQ5194209.1	PRIM2	263.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	REV3L	True	478.0	5.3e-141	36.8	770	3130	1325	CAQ5201648.1	REV3L	486.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	MCM2	True	964.0	0.0	56.1	880	904	951	CAQ5193560.1	MCM2	954.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	MCM3	True	832.0	1.05e-295	59.7	819	808	821	CAQ5195156.1	MCM3	843.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	MCM4	True	865.0	1.72e-306	59.7	765	863	892	CAQ5195365.1	MCM4	865.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	MCM5	True	965.0	0.0	65.2	744	734	735	CAQ5200020.1	MCM5	971.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	MCM6	True	770.0	7.29e-271	50.9	858	821	840	CAQ5196311.1	MCM6	759.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	MCM7	True	758.0	2.59e-269	55.3	745	719	736	CAQ5205272.1	MCM7	765.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	CDC45	True	290.0	1.12e-90	32.0	597	566	617	CAQ5205067.1	CDC45	288.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	PSF1	True	154.0	1.43e-47	40.1	207	196	205	CAQ5199403.1	PSF1	149.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	PSF2	True	86.3	1.16e-21	32.6	178	185	180	CAQ5196208.1	PSF2	87.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	PSF3	True	85.1	1.2e-19	34.0	159	216	369	CAQ5205081.1	PSF3	80.5
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	SLD5	True	72.4	1.12e-15	30.8	201	223	223	CAQ5205041.1	SLD5	81.6
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	PCNA	True	321.0	1.39e-111	58.2	268	261	268	CAQ5202161.1	PCNA	317.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	RFC1	True	462.0	2.29e-147	49.2	508	1148	812	CAQ5198994.1	RFC1	466.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	RFC2	True	409.0	1.3e-143	62.9	313	354	330	CAQ5202053.1	RFC2	404.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	CLASPIN	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	TIMELESS	True	397.0	6.53e-118	30.1	965	1208	1349	CAQ5198081.1	TIMELESS	360.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	TIPIN	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	WDHD1	True	431.0	3.72e-132	32.7	893	1129	1182	CAQ5199655.1	WDHD1	426.0
+Pov_ovi	GCA_982319595.1	Psoroptes ovis	Acariformes	Sarcoptiformes_Astigmata	TOPBP1	True	126.0	1.74e-29	26.2	378	1522	813	CAQ5198314.1	TOPBP1	127.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLE1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLE1_Ncat	False	43.1	0.000968	23.8	206	1200	1424	KAH9391151.1	POLA1	749.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLE1_Cnoncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLE1_CysBtail	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLE2	True	72.4	1.66e-13	23.7	380	527	519	KAH9406861.1	POLE2	73.9
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLE3	True	61.2	7.37e-13	38.0	79	147	136	KAH9389104.1	POLE3	60.1
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLE4	False	58.2	3.46e-11	39.5	76	117	406	KAH9406407.1	NFYC	175.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	CTF18	False	80.9	1.75e-15	24.3	362	975	873	KAH9400979.1	RFC1	426.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	DCC1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	CTF8	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	CHRAC15	True	53.9	9.25e-10	34.4	93	131	220	KAH9388336.1	CHRAC15	53.9
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	BAZ1A	True	182.0	6.03e-48	28.9	675	1556	655	KAH9394477.1	BAZ1A	196.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLD1	True	1176.0	0.0	59.7	992	1107	1026	KAH9390706.1	POLD1	1168.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLD2	True	214.0	4.43e-64	35.1	376	469	470	KAH9399389.1	POLD2	213.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLD3	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLA1	True	747.0	2.33e-245	39.2	1248	1462	1424	KAH9391151.1	POLA1	749.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	POLA2	True	119.0	2.58e-28	30.1	335	598	617	KAH9406079.1	POLA2	113.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	PRIM1	True	343.0	1.9e-115	44.6	424	420	409	KAH9408477.1	PRIM1	349.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	PRIM2	True	235.0	3.79e-71	32.9	477	509	521	KAH9404829.1	PRIM2	239.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	REV3L	True	486.0	4.02e-142	35.7	861	3130	1532	KAH9389972.1	REV3L	494.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	MCM2	True	957.0	0.0	59.1	886	904	2448	KAH9401144.1	MCM2	952.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	MCM3	True	788.0	1.86e-278	55.9	818	808	815	KAH9405242.1	MCM3	799.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	MCM4	True	890.0	1.61e-317	59.7	786	863	818	KAH9410412.1	MCM4	889.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	MCM5	True	650.0	7.31e-230	66.1	492	734	503	KAH9394340.1	MCM5	660.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	MCM6	True	768.0	4.75e-265	51.7	874	821	1187	KAH9388809.1	MCM6	760.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	MCM7	True	784.0	4.14e-276	58.2	728	719	947	KAH9394751.1	MCM7	788.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	CDC45	True	273.0	2.33e-84	33.4	518	566	568	KAH9407150.1	CDC45	276.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	PSF1	True	138.0	1.9e-41	36.1	205	196	206	KAH9397887.1	PSF1	134.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	PSF2	True	81.3	1.17e-19	32.2	174	185	180	KAH9389099.1	PSF2	80.9
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	PSF3	True	107.0	3.1e-28	30.4	230	216	277	KAH9394353.1	PSF3	99.4
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	SLD5	True	72.0	1.63e-15	29.8	198	223	214	KAH9405029.1	SLD5	81.6
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	PCNA	True	299.0	1.13e-102	54.5	266	261	269	KAH9389804.1	PCNA	295.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	RFC1	True	421.0	3.56e-131	46.1	518	1148	873	KAH9400979.1	RFC1	426.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	RFC2	True	437.0	1.04e-154	64.4	315	354	324	KAH9389713.1	RFC2	434.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	CLASPIN	True	65.5	1.24e-10	39.0	105	1339	648	KAH9404744.1	CLASPIN	75.1
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	TIMELESS	True	319.0	1.98e-91	31.8	892	1208	1138	KAH9406491.1	TIMELESS	311.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	TIPIN	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	WDHD1	True	392.0	2.03e-117	30.3	924	1129	1233	KAH9405416.1	WDHD1	378.0
+Tpu_put	GCA_021730765.1	Tyrophagus putrescentiae	Acariformes	Sarcoptiformes_Astigmata	TOPBP1	True	119.0	8.76e-27	29.1	230	1522	1281	KAH9390790.1	TOPBP1	119.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLE1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLE1_Ncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLE1_Cnoncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLE1_CysBtail	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLE2	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLE3	True	55.5	5.08e-11	38.3	81	147	145	OTF77936.1	POLE3	60.5
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLE4	False	53.9	1.46e-10	35.7	84	117	179	OTF82548.1	NFYC	155.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	CTF18	True	41.2	0.00085	35.2	71	975	504	OTF77318.1	CTF18	42.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	DCC1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	CTF8	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	CHRAC15	True	54.7	6.34e-11	36.0	86	131	143	OTF79745.1	CHRAC15	54.7
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	BAZ1A	True	195.0	1.86e-52	29.3	697	1556	657	OTF75420.1	BAZ1A	189.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLD1	True	877.0	5.41e-312	68.7	643	1107	644	OTF77821.1	POLD1	866.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLD2	True	129.0	1.45e-35	39.0	164	469	202	OTF72691.1	POLD2	127.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLD3	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLA1	True	390.0	1.35e-118	32.3	855	1462	833	OTF75927.1	POLA1	375.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	POLA2	True	148.0	1.29e-39	31.8	346	598	412	OTF83464.1	POLA2	146.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	PRIM1	True	169.0	4.26e-52	56.1	139	420	141	OTF83585.1	PRIM1	171.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	PRIM2	True	164.0	9.25e-48	43.7	190	509	265	OTF80014.1	PRIM2	159.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	REV3L	True	133.0	1.08e-35	41.5	171	3130	172	OTF71065.1	REV3L	136.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	MCM2	True	489.0	8.85e-168	74.9	315	904	327	OTF76888.1	MCM2	488.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	MCM3	True	744.0	2.6e-264	66.7	574	808	639	OTF73270.1	MCM3	757.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	MCM4	True	660.0	6.64e-230	57.4	619	863	661	OTF81185.1	MCM4	655.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	MCM5	True	404.0	4.3e-138	82.2	247	734	248	OTF84069.1	MCM5	403.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	MCM6	True	399.0	4.72e-134	69.5	311	821	316	OTF75609.1	MCM6	397.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	MCM7	True	406.0	1.08e-136	54.7	404	719	392	OTF71970.1	MCM7	406.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	CDC45	True	305.0	4.63e-97	33.5	555	566	591	OTF69494.1	CDC45	307.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	PSF1	True	141.0	9.72e-43	35.7	224	196	222	OTF70530.1	PSF1	137.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	PSF2	True	84.3	2.85e-21	33.7	178	185	180	OTF74193.1	PSF2	85.5
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	PSF3	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	SLD5	True	72.0	6.4e-16	28.2	209	223	218	OTF75997.1	SLD5	78.6
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	PCNA	True	179.0	8.27e-58	61.6	151	261	151	OTF69609.1	PCNA	177.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	RFC1	True	331.0	1.08e-104	55.0	313	1148	334	OTF76137.1	RFC1	337.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	RFC2	True	419.0	5.49e-148	63.3	313	354	325	OTF71291.1	RFC2	418.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	CLASPIN	True	82.4	1.47e-17	46.2	117	1339	258	OTF69569.1	CLASPIN	80.5
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	TIMELESS	True	392.0	2.96e-117	32.1	979	1208	1248	OTF70231.1	TIMELESS	358.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	TIPIN	True	94.7	2.5e-23	47.1	102	301	259	OTF75287.1	TIPIN	97.1
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	WDHD1	True	154.0	1.1e-41	32.9	319	1129	313	OTF81844.1	WDHD1	159.0
+Ema_may	GCA_002135145.1	Euroglyphus maynei	Acariformes	Sarcoptiformes_Astigmata	TOPBP1	True	111.0	4.39e-25	24.1	415	1522	953	OTF82829.1	TOPBP1	113.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLE1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLE1_Ncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLE1_Cnoncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLE1_CysBtail	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLE2	True	91.7	8.23e-20	26.7	390	527	475	XP_054154381.1	POLE2	87.4
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLE3	True	92.4	8.88e-25	48.5	99	147	155	XP_054161921.1	POLE3	97.4
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLE4	False	61.6	1.61e-12	44.4	72	117	323	XP_054153947.1	NFYC	199.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	CTF18	False	79.0	5.7e-15	25.4	252	975	792	XP_054156309.1	RFC1	548.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	DCC1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	CTF8	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	CHRAC15	True	63.2	5.84e-14	39.1	92	131	124	XP_054161048.1	CHRAC15	56.2
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	BAZ1A	True	357.0	1.96e-101	26.2	1322	1556	1455	XP_054154531.1	BAZ1A	370.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLD1	True	1296.0	0.0	62.3	1025	1107	1111	XP_054160471.1	POLD1	1281.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLD2	True	245.0	1.85e-76	35.0	449	469	447	XP_054159281.1	POLD2	248.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLD3	True	48.5	3.7e-06	28.7	136	466	442	XP_054160150.1	POLD3	43.5
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLA1	True	942.0	0.0	44.2	1248	1462	1214	XP_054168537.1	POLA1	943.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	POLA2	True	219.0	3.19e-63	28.1	616	598	632	XP_054169161.1	POLA2	218.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	PRIM1	True	401.0	2.82e-138	48.4	430	420	412	XP_054167964.1	PRIM1	410.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	PRIM2	True	303.0	4.11e-97	40.0	462	509	540	XP_054169244.1	PRIM2	296.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	REV3L	True	784.0	7.57e-235	43.8	1040	3130	2672	XP_054163455.1	REV3L	764.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	MCM2	True	1030.0	0.0	61.8	866	904	953	XP_054160995.1	MCM2	1024.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	MCM3	True	870.0	8.66e-311	60.0	809	808	813	XP_054158126.1	MCM3	877.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	MCM4	True	913.0	0.0	62.7	764	863	918	XP_054161735.1	MCM4	910.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	MCM5	True	938.0	0.0	63.7	758	734	753	XP_054154018.1	MCM5	941.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	MCM6	True	786.0	3.09e-277	52.8	841	821	826	XP_054161330.1	MCM6	779.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	MCM7	True	843.0	7.18e-303	61.7	694	719	711	XP_054153446.1	MCM7	838.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	CDC45	True	320.0	2.91e-102	35.2	549	566	582	XP_054164552.1	CDC45	323.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	PSF1	True	154.0	9.16e-48	40.2	199	196	199	XP_054154491.1	PSF1	153.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	PSF2	True	94.0	1.47e-24	32.8	177	185	183	XP_054167130.1	PSF2	91.7
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	PSF3	True	106.0	4.32e-28	30.0	207	216	283	XP_054155846.1	PSF3	100.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	SLD5	True	76.6	3.23e-17	27.8	198	223	222	XP_054168642.1	SLD5	85.9
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	PCNA	True	327.0	8.42e-114	60.0	265	261	270	XP_054162031.1	PCNA	330.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	RFC1	True	538.0	1.44e-176	54.5	494	1148	792	XP_054156309.1	RFC1	548.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	RFC2	True	467.0	2.17e-166	68.2	314	354	339	XP_054167928.1	RFC2	462.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	CLASPIN	True	71.2	1.61e-12	42.9	112	1339	575	XP_054169162.1	CLASPIN	73.9
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	TIMELESS	True	516.0	1.89e-164	37.7	903	1208	1071	XP_054167504.1	TIMELESS	492.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	TIPIN	True	92.8	3.46e-21	42.2	116	301	531	XP_054159135.1	TIPIN	89.4
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	WDHD1	True	505.0	2.69e-160	35.2	897	1129	1143	XP_054153902.1	WDHD1	492.0
+Oni_nit	GCF_028296485.1	Oppia nitens	Acariformes	Sarcoptiformes_Oribatida	TOPBP1	True	167.0	2.49e-43	27.4	394	1522	587	XP_054159349.1	TOPBP1	165.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLE1	False	54.7	4.92e-07	24.0	366	2286	1836	CAG2165802.1	POLA1	999.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLE1_Ncat	False	54.7	2.34e-07	24.0	366	1200	1836	CAG2165802.1	POLA1	999.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLE1_Cnoncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLE1_CysBtail	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLE2	True	62.4	6.84e-11	27.6	217	527	281	CAG2175999.1	POLE2	61.6
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLE3	True	100.0	3.92e-28	55.2	87	147	143	CAG2164192.1	POLE3	101.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLE4	False	61.6	2.35e-13	44.4	72	117	152	CAG2179418.1	NFYC	167.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	CTF18	True	43.9	0.000303	35.2	71	975	763	CAG2162671.1	CTF18	44.3
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	DCC1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	CTF8	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	CHRAC15	True	62.8	1.15e-13	36.1	97	131	146	CAG2159061.1	CHRAC15	62.4
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	BAZ1A	True	360.0	3.8e-104	27.3	1288	1556	1152	CAG2170913.1	BAZ1A	374.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLD1	True	1293.0	0.0	61.9	1027	1107	1107	CAG2162975.1	POLD1	1279.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLD2	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLD3	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLA1	True	1003.0	0.0	43.5	1433	1462	1836	CAG2165802.1	POLA1	999.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	POLA2	True	221.0	3.26e-64	30.0	604	598	622	CAG2172331.1	POLA2	215.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	PRIM1	True	379.0	1.22e-129	46.7	430	420	417	CAG2168338.1	PRIM1	384.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	PRIM2	True	293.0	5.48e-93	38.1	475	509	555	CAG2164772.1	PRIM2	285.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	REV3L	True	790.0	5.38e-241	46.2	894	3130	2122	CAG2169470.1	REV3L	787.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	MCM2	True	831.0	8.66e-296	66.8	633	904	691	CAG2178089.1	MCM2	824.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	MCM3	True	899.0	0.0	63.1	808	808	807	CAG2169870.1	MCM3	898.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	MCM4	True	891.0	5.54e-320	65.8	692	863	698	CAG2178198.1	MCM4	890.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	MCM5	True	942.0	0.0	68.0	688	734	690	CAG2176537.1	MCM5	946.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	MCM6	True	784.0	1.97e-276	55.0	816	821	823	CAG2163151.1	MCM6	783.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	MCM7	False	319.0	4.47e-99	38.9	509	719	698	CAG2178198.1	MCM4	890.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	CDC45	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	PSF1	True	111.0	1.61e-31	34.6	188	196	167	CAG2170478.1	PSF1	104.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	PSF2	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	PSF3	True	82.8	4.17e-20	34.3	137	216	171	CAG2181495.1	PSF3	80.5
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	SLD5	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	PCNA	True	323.0	2.25e-112	58.3	278	261	278	CAG2165130.1	PCNA	322.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	RFC1	True	528.0	2.02e-173	54.5	497	1148	766	CAG2163081.1	RFC1	535.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	RFC2	True	462.0	1.79e-164	64.3	336	354	339	CAG2164258.1	RFC2	458.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	CLASPIN	True	73.2	1.04e-14	50.0	92	1339	185	CAG2183143.1	CLASPIN	75.1
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	TIMELESS	True	502.0	1.72e-158	35.6	933	1208	1117	CAG2171381.1	TIMELESS	478.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	TIPIN	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	WDHD1	True	541.0	1.46e-174	36.8	876	1129	1099	CAG2161558.1	WDHD1	531.0
+Ono_nov	GCA_905397405.1	Oppiella nova	Acariformes	Sarcoptiformes_Oribatida	TOPBP1	True	163.0	4.54e-42	26.9	412	1522	594	CAG2163077.1	TOPBP1	157.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLE1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLE1_Ncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLE1_Cnoncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLE1_CysBtail	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLE2	True	531.0	7.37e-186	49.0	524	527	533	CAR7496672.1	POLE2	537.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLE3	True	142.0	1.81e-44	70.3	101	147	152	CAR7492438.1	POLE3	143.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLE4	True	98.2	1.08e-27	54.3	81	117	139	CAR7495133.1	POLE4	100.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	CTF18	False	97.4	1.2e-20	26.2	343	975	918	CAR7485646.1	RFC1	675.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	DCC1	True	301.0	1.24e-99	42.3	397	393	410	CAR7497051.1	DCC1	298.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	CTF8	True	115.0	7.61e-35	56.2	105	121	119	CAR7480696.1	CTF8	120.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	CHRAC15	True	72.8	8.71e-18	40.8	98	131	117	CAR7494788.1	CHRAC15	72.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	BAZ1A	True	549.0	9.47e-169	31.6	1686	1556	1538	CAR7493100.1	BAZ1A	550.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLD1	True	1393.0	0.0	64.1	1081	1107	1104	CAR7487772.1	POLD1	1400.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLD2	True	422.0	4.12e-145	50.8	429	469	453	CAR7483999.1	POLD2	427.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLD3	True	75.1	1.41e-14	31.5	130	466	502	CAR7480563.1	POLD3	73.6
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLA1	True	1295.0	0.0	48.9	1483	1462	1503	CAR7485653.1	POLA1	1288.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	POLA2	True	356.0	2.19e-115	36.4	629	598	619	CAR7483293.1	POLA2	348.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	PRIM1	True	420.0	1.21e-145	52.8	407	420	427	CAR7498011.1	PRIM1	425.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	PRIM2	True	396.0	5.45e-134	47.0	443	509	482	CAR7483812.1	PRIM2	397.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	REV3L	True	290.0	9.82e-86	47.1	323	3130	479	CAR7483168.1	REV3L	296.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	MCM2	True	278.0	2.15e-80	34.8	569	904	919	CAR7481186.1	MCM2	269.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	MCM3	True	919.0	0.0	64.0	823	808	816	CAR7481631.1	MCM3	932.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	MCM4	True	1046.0	0.0	62.7	869	863	856	CAR7496543.1	MCM4	1042.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	MCM5	True	1033.0	0.0	69.9	738	734	734	CAR7490977.1	MCM5	1039.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	MCM6	True	1015.0	0.0	65.1	808	821	807	CAR7480798.1	MCM6	1006.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	MCM7	True	1004.0	0.0	69.8	722	719	721	CAR7491557.1	MCM7	1003.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	CDC45	True	503.0	5.04e-174	48.4	566	566	546	CAR7481466.1	CDC45	516.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	PSF1	True	196.0	3.39e-64	47.4	196	196	194	CAR7488262.1	PSF1	193.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	PSF2	True	167.0	3.12e-53	47.1	174	185	177	CAR7496849.1	PSF2	162.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	PSF3	True	154.0	1.13e-47	41.5	200	216	196	CAR7497828.1	PSF3	150.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	SLD5	True	159.0	1.23e-48	42.9	205	223	243	CAR7493132.1	SLD5	169.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	PCNA	True	414.0	2.42e-148	78.5	261	261	261	CAR7486317.1	PCNA	414.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	RFC1	True	662.0	6.66e-223	49.6	712	1148	918	CAR7485646.1	RFC1	675.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	RFC2	True	526.0	2.06e-189	81.4	311	354	366	CAR7489832.1	RFC2	525.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	CLASPIN	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	TIMELESS	True	569.0	1.57e-189	45.5	657	1208	675	CAR7487934.1	TIMELESS	557.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	TIPIN	True	125.0	6.29e-34	40.5	210	301	338	CAR7490532.1	TIPIN	126.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	WDHD1	True	61.2	1.57e-09	21.6	278	1129	565	CAR7486082.1	WDHD1	62.0
+Pju_jud	GCA_986921225.1	Paragaleodes judaicus	Control_Chelicerate	Solifugae	TOPBP1	True	95.1	1.19e-19	26.4	250	1522	901	CAR7483878.1	TOPBP1	100.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLE1	True	1224.0	0.0	72.7	822	2286	849	UYV81656.1	POLE1	1227.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLE1_Ncat	True	1224.0	0.0	72.7	822	1200	849	UYV81656.1	POLE1	1227.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLE1_Cnoncat	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLE1_CysBtail	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLE2	True	472.0	1.5e-162	44.8	534	527	536	UYV60322.1	POLE2	474.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLE3	True	73.2	6.21e-17	35.8	95	147	168	UYV64318.1	POLE3	69.7
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLE4	False	40.8	4.84e-05	39.2	51	117	198	UYV77605.1	NFYC	127.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	CTF18	False	97.1	2.44e-20	26.7	326	975	750	UYV61451.1	RFC1	597.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	DCC1	True	264.0	1.63e-85	40.3	362	393	366	UYV81963.1	DCC1	266.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	CTF8	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	CHRAC15	False	41.2	4.93e-05	35.0	60	131	198	UYV77605.1	NFYC	127.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	BAZ1A	True	188.0	1.32e-48	26.7	918	1556	879	UYV74703.1	BAZ1A	189.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLD1	True	1349.0	0.0	63.5	1041	1107	1127	UYV69934.1	POLD1	1347.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLD2	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLD3	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLA1	True	1154.0	0.0	47.0	1474	1462	1435	UYV73478.1	POLA1	1159.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	POLA2	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	PRIM1	True	396.0	4.92e-136	50.6	405	420	413	UYV82919.1	PRIM1	399.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	PRIM2	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	REV3L	True	110.0	5.18e-27	68.8	77	3130	192	UYV71367.1	REV3L	111.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	MCM2	True	1043.0	0.0	60.1	920	904	926	UYV76225.1	MCM2	1035.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	MCM3	True	791.0	2.86e-281	68.1	598	808	686	UYV67202.1	MCM3	802.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	MCM4	True	799.0	1.81e-283	57.6	726	863	685	UYV66052.1	MCM4	794.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	MCM5	True	919.0	0.0	65.2	713	734	706	UYV70446.1	MCM5	931.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	MCM6	False	296.0	9.48e-89	34.3	562	821	746	UYV76222.1	MCM2	945.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	MCM7	True	947.0	0.0	66.5	725	719	724	UYV73253.1	MCM7	956.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	CDC45	True	422.0	3.87e-142	40.7	562	566	564	UYV66717.1	CDC45	435.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	PSF1	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	PSF2	True	171.0	1.68e-54	51.2	170	185	186	UYV66726.1	PSF2	171.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	PSF3	True	86.7	1.61e-19	33.0	182	216	1771	UYV62410.1	PSF3	80.9
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	SLD5	True	82.8	3.19e-18	26.2	267	223	537	UYV78193.1	SLD5	90.5
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	PCNA	True	125.0	1.35e-32	60.6	109	261	777	UYV66939.1	PCNA	130.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	RFC1	True	594.0	1.48e-198	47.7	724	1148	750	UYV61451.1	RFC1	597.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	RFC2	True	316.0	1.21e-108	70.3	209	354	214	UYV66929.1	RFC2	313.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	CLASPIN	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	TIMELESS	True	545.0	4.24e-180	44.1	653	1208	672	UYV81225.1	TIMELESS	535.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	TIPIN	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	WDHD1	True	48.9	2.01e-05	20.2	302	1129	613	UYV78877.1	WDHD1	52.0
+Csc_pse	GCA_030710605.1	Cordylochernes scorpioides	Control_Chelicerate	Pseudoscorpiones	TOPBP1	True	457.0	1.48e-135	28.2	1607	1522	1571	UYV67742.1	TOPBP1	475.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLE1	True	2680.0	0.0	59.9	2259	2286	2259	XP_090012648.1	POLE1	2663.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLE1_Ncat	True	1735.0	0.0	74.2	1158	1200	2259	XP_090012648.1	POLE1	2663.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLE1_Cnoncat	True	729.0	2.02e-239	46.5	808	800	2257	XP_090012649.1	POLE1	2662.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLE1_CysBtail	True	233.0	2.94e-69	42.6	277	286	2259	XP_090012648.1	POLE1	2663.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLE2	True	467.0	1.56e-160	45.7	514	527	537	XP_090014485.1	POLE2	469.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLE3	True	133.0	4.54e-41	65.7	99	147	121	XP_090030963.1	POLE3	133.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLE4	True	99.4	4.66e-28	58.0	81	117	120	XP_090033844.1	POLE4	98.2
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	CTF18	True	142.0	6.87e-36	40.0	250	975	469	XP_090032912.1	CTF18	139.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	DCC1	True	308.0	4.32e-102	41.9	391	393	394	XP_090008953.1	DCC1	306.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	CTF8	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	CHRAC15	True	75.1	2.45e-18	42.3	97	131	120	XP_090034439.1	CHRAC15	77.4
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	BAZ1A	True	504.0	6.25e-153	29.7	1706	1556	1457	XP_090033205.1	BAZ1A	513.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLD1	True	1326.0	0.0	61.7	1038	1107	1103	XP_090030297.1	POLD1	1325.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLD2	True	266.0	2.91e-84	38.0	426	469	440	XP_090031778.1	POLD2	273.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLD3	True	54.3	1.19e-07	26.5	117	466	494	XP_090024704.1	POLD3	58.2
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLA1	True	1163.0	0.0	45.7	1504	1462	1535	XP_090023811.1	POLA1	1143.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	POLA2	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	PRIM1	True	395.0	1.12e-135	49.4	425	420	414	XP_090016106.1	PRIM1	399.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	PRIM2	True	391.0	3.21e-131	44.6	500	509	518	XP_090030070.1	PRIM2	399.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	REV3L	True	888.0	4.42e-280	48.9	908	3130	1723	XP_090036749.1	REV3L	885.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	MCM2	True	1157.0	0.0	67.4	860	904	885	XP_090035880.1	MCM2	1149.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	MCM3	True	932.0	0.0	64.1	814	808	817	XP_090036048.1	MCM3	937.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	MCM4	True	1004.0	0.0	66.4	770	863	889	XP_090037330.1	MCM4	998.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	MCM5	True	1038.0	0.0	70.1	735	734	730	XP_090028143.1	MCM5	1036.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	MCM6	True	1102.0	0.0	69.3	815	821	812	XP_090019199.1	MCM6	1095.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	MCM7	True	953.0	0.0	64.0	720	719	727	XP_090024898.1	MCM7	947.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	CDC45	True	441.0	1.08e-149	42.6	568	566	548	XP_090028890.1	CDC45	454.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	PSF1	True	181.0	5.23e-58	46.7	195	196	191	XP_090009005.1	PSF1	179.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	PSF2	True	218.0	9.75e-73	55.1	185	185	203	XP_090021134.1	PSF2	218.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	PSF3	True	137.0	1.33e-40	38.1	194	216	207	XP_090025028.1	PSF3	130.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	SLD5	True	141.0	8.48e-42	36.6	216	223	224	XP_090027905.1	SLD5	154.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	PCNA	True	388.0	7.69e-138	73.9	257	261	260	XP_090015428.1	PCNA	391.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	RFC1	True	692.0	1.32e-232	49.6	809	1148	1050	XP_090010473.1	RFC1	701.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	RFC2	True	509.0	1.1e-182	76.9	312	354	348	XP_090028334.1	RFC2	508.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	CLASPIN	True	77.4	6.01e-14	42.4	99	1339	993	XP_090016913.1	CLASPIN	79.7
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	TIMELESS	True	751.0	3.95e-250	39.7	1122	1208	1381	XP_090031941.1	TIMELESS	731.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	TIPIN	True	129.0	4.12e-35	41.8	189	301	332	XP_090019946.1	TIPIN	130.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	WDHD1	True	642.0	6.85e-214	40.0	828	1129	996	XP_090033409.1	WDHD1	637.0
+Lru_rup	GCF_980474605.1	Leiobunum rupestre	Control_Chelicerate	Opiliones	TOPBP1	True	333.0	5.01e-94	26.8	1512	1522	1301	XP_090034399.1	TOPBP1	346.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1	True	2278.0	0.0	53.2	2272	2286	2175	XP_018496572.1	POLE1	2293.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1_Ncat	True	1578.0	0.0	68.2	1158	1200	2175	XP_018496572.1	POLE1	2293.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1_Cnoncat	True	588.0	1.19e-187	42.0	734	800	2175	XP_018496572.1	POLE1	2293.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1_CysBtail	True	150.0	2.79e-41	39.2	237	286	2175	XP_018496572.1	POLE1	2293.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE2	True	450.0	2.08e-154	43.4	525	527	535	XP_003748292.1	POLE2	451.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE3	True	119.0	1.73e-35	58.6	99	147	145	XP_028968410.1	POLE3	117.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE4	True	85.1	3.92e-23	45.7	81	117	104	XP_003739450.1	POLE4	87.8
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	CTF18	True	387.0	5.87e-121	36.3	703	975	799	XP_018496429.1	CTF18	377.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	DCC1	True	199.0	8.99e-61	32.0	391	393	377	XP_003737678.1	DCC1	194.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	CTF8	True	95.5	4.59e-27	41.3	121	121	112	XP_003743792.1	CTF8	94.7
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	CHRAC15	True	61.6	1.49e-13	38.1	97	131	124	XP_003744500.1	CHRAC15	60.1
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	BAZ1A	True	369.0	6.98e-106	26.8	1319	1556	1456	XP_028967046.1	BAZ1A	388.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD1	True	1332.0	0.0	62.0	1093	1107	1088	XP_003737481.1	POLD1	1328.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD2	True	291.0	3.6e-94	40.3	427	469	450	XP_003741902.1	POLD2	293.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD3	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLA1	True	812.0	7.32e-270	37.3	1489	1462	1470	XP_028966378.1	POLA1	799.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	POLA2	True	125.0	8.43e-31	28.5	344	598	541	XP_003744253.1	POLA2	121.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	PRIM1	True	327.0	3.1e-109	43.4	392	420	418	XP_003748121.1	PRIM1	332.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	PRIM2	True	297.0	2.03e-95	38.6	427	509	511	XP_003742855.2	PRIM2	295.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	REV3L	True	684.0	8.12e-211	42.7	867	3130	1415	XP_028966865.1	REV3L	683.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM2	True	1042.0	0.0	60.5	868	904	896	XP_003737260.1	MCM2	1030.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM3	True	831.0	1.24e-295	59.6	816	808	806	XP_003748560.1	MCM3	833.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM4	True	914.0	0.0	62.3	750	863	852	XP_018496357.1	MCM4	907.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM5	True	960.0	0.0	65.9	740	734	736	XP_003740656.1	MCM5	959.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM6	True	979.0	0.0	62.0	819	821	805	XP_003746999.1	MCM6	976.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM7	True	849.0	3.19e-305	61.4	722	719	728	XP_003737980.1	MCM7	855.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	CDC45	True	396.0	2.12e-132	39.2	567	566	551	XP_018497585.1	CDC45	402.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	PSF1	True	179.0	6.82e-58	47.3	201	196	202	XP_003739250.1	PSF1	177.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	PSF2	True	197.0	3.31e-65	51.1	180	185	201	XP_003745533.1	PSF2	194.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	PSF3	True	121.0	1.34e-34	35.5	211	216	225	XP_003743944.2	PSF3	115.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	SLD5	True	92.4	1.04e-22	32.9	207	223	303	XP_028967413.1	SLD5	101.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	PCNA	True	375.0	3.88e-133	70.3	259	261	261	XP_003744156.1	PCNA	378.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	RFC1	True	512.0	1.48e-167	42.3	716	1148	739	XP_003745669.2	RFC1	517.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	RFC2	True	464.0	6.25e-166	71.2	313	354	322	XP_003743317.1	RFC2	460.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	CLASPIN	True	80.1	2.77e-15	33.3	300	1339	903	XP_028967104.1	CLASPIN	83.6
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	TIMELESS	True	566.0	8.12e-181	33.3	1151	1208	1333	XP_003739198.1	TIMELESS	547.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	TIPIN	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	WDHD1	True	197.0	4.68e-52	26.4	856	1129	985	XP_003747133.2	WDHD1	199.0
+Goc_occ	GCF_000255335.2	Galendromus occidentalis	Control_Chelicerate	Parasitiformes_Mesostigmata	TOPBP1	True	238.0	6.35e-64	24.0	1473	1522	1355	XP_028967673.1	TOPBP1	251.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1	True	2323.0	0.0	54.2	2275	2286	2178	XP_022655181.1	POLE1	2333.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1_Ncat	True	1591.0	0.0	68.8	1157	1200	2178	XP_022655181.1	POLE1	2333.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1_Cnoncat	True	607.0	2.51e-194	43.5	736	800	2112	XP_022655192.1	POLE1	2248.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1_CysBtail	True	157.0	8.76e-43	39.4	236	286	2117	XP_086833127.1	POLE1	2304.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE2	True	451.0	3.64e-154	44.6	525	527	529	XP_022656971.1	POLE2	455.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE3	True	118.0	1.61e-34	57.4	101	147	148	XP_022662581.1	POLE3	117.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE4	True	83.6	6.9e-22	44.4	81	117	105	XP_022646428.1	POLE4	84.3
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	CTF18	True	392.0	8.31e-122	37.1	707	975	864	XP_022658122.1	CTF18	392.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	DCC1	True	187.0	1.71e-55	31.3	393	393	384	XP_022657100.1	DCC1	190.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	CTF8	True	95.9	1.5e-26	44.2	120	121	115	XP_022650112.1	CTF8	97.1
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	CHRAC15	True	65.5	1.15e-13	39.3	107	131	217	XP_022644698.1	CHRAC15	64.3
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	BAZ1A	True	385.0	1.98e-110	27.4	1604	1556	1495	XP_022659521.1	BAZ1A	402.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD1	True	1320.0	0.0	61.3	1072	1107	1089	XP_022652508.1	POLD1	1310.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD2	True	310.0	8.55e-101	41.9	439	469	456	XP_022648604.1	POLD2	313.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD3	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLA1	True	786.0	2.44e-259	37.0	1445	1462	1469	XP_022668198.1	POLA1	786.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	POLA2	True	124.0	6.65e-30	28.9	339	598	544	XP_022644766.1	POLA2	124.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	PRIM1	True	320.0	5.25e-106	42.4	394	420	421	XP_022648099.1	PRIM1	330.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	PRIM2	True	281.0	1.49e-88	37.1	429	509	511	XP_022644524.1	PRIM2	285.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	REV3L	True	676.0	3.58e-207	43.2	850	3130	1444	XP_022672955.1	REV3L	682.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM2	True	1038.0	0.0	61.2	869	904	898	XP_022657578.1	MCM2	1040.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM3	True	847.0	2.38e-301	68.5	634	808	807	XP_022649642.1	MCM3	857.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM4	True	918.0	0.0	61.5	759	863	870	XP_022654237.1	MCM4	912.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM5	True	978.0	0.0	65.8	740	734	736	XP_022664680.1	MCM5	973.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM6	True	977.0	0.0	61.7	813	821	802	XP_022662062.1	MCM6	977.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM7	True	859.0	1.77e-308	61.6	724	719	732	XP_022647386.1	MCM7	869.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	CDC45	True	379.0	3.05e-125	37.1	571	566	546	XP_022658068.1	CDC45	391.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	PSF1	True	170.0	1.28e-53	45.5	202	196	203	XP_022650306.1	PSF1	164.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	PSF2	True	187.0	2.26e-60	47.6	170	185	198	XP_022667586.1	PSF2	186.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	PSF3	True	119.0	6.91e-33	37.1	197	216	243	XP_022646257.1	PSF3	115.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	SLD5	True	109.0	1.98e-28	31.8	211	223	302	XP_022650101.1	SLD5	115.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	PCNA	True	377.0	2.01e-133	71.4	259	261	261	XP_022673339.1	PCNA	379.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	RFC1	True	531.0	2.43e-170	42.7	736	1148	1072	XP_086845119.1	RFC1	551.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	RFC2	True	465.0	2.32e-165	72.1	312	354	328	XP_022672924.1	RFC2	459.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	CLASPIN	True	99.0	2.01e-20	29.8	285	1339	987	XP_022658175.1	CLASPIN	101.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	TIMELESS	True	580.0	5.07e-185	34.1	1160	1208	1359	XP_022644703.1	TIMELESS	560.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	TIPIN	True	90.1	3.44e-20	46.2	91	301	366	XP_086830554.1	TIPIN	89.4
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	WDHD1	True	172.0	2.5e-43	24.5	800	1129	1026	XP_022647663.1	WDHD1	169.0
+Vde_des	GCF_002443255.2	Varroa destructor	Control_Chelicerate	Parasitiformes_Mesostigmata	TOPBP1	True	225.0	4.27e-59	23.7	1540	1522	1518	XP_022673049.1	TOPBP1	239.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1	True	2323.0	0.0	54.2	2275	2286	2178	XP_022700138.1	POLE1	2333.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1_Ncat	True	1591.0	0.0	68.8	1157	1200	2178	XP_022700138.1	POLE1	2333.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1_Cnoncat	True	607.0	1.5e-194	43.5	736	800	2112	XP_022700139.1	POLE1	2248.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE1_CysBtail	True	157.0	5.26e-43	39.4	236	286	2178	XP_022700138.1	POLE1	2333.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE2	True	451.0	2.18e-154	44.6	525	527	529	XP_022700860.1	POLE2	455.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE3	True	118.0	9.66e-35	57.4	101	147	148	XP_022688732.1	POLE3	117.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLE4	True	83.6	4.13e-22	44.4	81	117	105	XP_022706421.1	POLE4	84.3
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	CTF18	True	390.0	3.68e-121	36.9	707	975	864	XP_022687360.1	CTF18	390.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	DCC1	True	186.0	3.96e-55	31.3	393	393	384	XP_022710656.1	DCC1	189.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	CTF8	True	95.9	8.97e-27	44.2	120	121	115	XP_022704385.1	CTF8	97.1
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	CHRAC15	True	65.5	6.88e-14	39.3	107	131	217	XP_022689415.1	CHRAC15	64.3
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	BAZ1A	True	385.0	1.17e-110	27.4	1604	1556	1494	XP_022702134.1	BAZ1A	402.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD1	True	1322.0	0.0	61.4	1072	1107	1089	XP_022707047.1	POLD1	1313.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD2	True	310.0	5.12e-101	41.9	439	469	456	XP_022690926.1	POLD2	313.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD3	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLA1	True	787.0	7.4e-260	37.0	1445	1462	1469	XP_022710966.1	POLA1	786.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	POLA2	True	125.0	2.2e-30	28.9	339	598	544	XP_022695118.1	POLA2	124.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	PRIM1	True	320.0	3.14e-106	42.4	394	420	421	XP_022687575.1	PRIM1	330.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	PRIM2	True	281.0	8.95e-89	37.1	429	509	511	XP_022695694.1	PRIM2	285.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	REV3L	True	675.0	7.4e-207	43.1	850	3130	1444	XP_022689423.1	REV3L	681.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM2	True	1038.0	0.0	61.2	869	904	898	XP_022699794.1	MCM2	1040.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM3	True	847.0	1.42e-301	68.5	634	808	807	XP_022708990.1	MCM3	857.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM4	True	918.0	0.0	61.5	759	863	870	XP_022686591.1	MCM4	912.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM5	True	978.0	0.0	65.8	740	734	736	XP_022706741.1	MCM5	973.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM6	True	977.0	0.0	61.7	813	821	802	XP_022685831.1	MCM6	977.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	MCM7	True	859.0	1.06e-308	61.6	724	719	732	XP_022698873.1	MCM7	869.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	CDC45	True	379.0	1.83e-125	37.1	571	566	546	XP_022690503.1	CDC45	391.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	PSF1	True	170.0	7.67e-54	45.5	202	196	203	XP_022708163.1	PSF1	164.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	PSF2	True	187.0	1.35e-60	47.6	170	185	198	XP_022698155.1	PSF2	186.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	PSF3	True	119.0	4.14e-33	37.1	197	216	243	XP_022702462.1	PSF3	115.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	SLD5	True	109.0	1.19e-28	31.8	211	223	302	XP_022704374.1	SLD5	115.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	PCNA	True	377.0	1.21e-133	71.4	259	261	261	XP_022705211.1	PCNA	379.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	RFC1	True	529.0	1.54e-169	42.5	736	1148	1072	XP_022697815.1	RFC1	548.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	RFC2	True	465.0	1.39e-165	72.1	312	354	328	XP_022691744.1	RFC2	459.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	CLASPIN	True	99.0	1.2e-20	29.8	285	1339	987	XP_022697213.1	CLASPIN	101.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	TIMELESS	True	581.0	1.55e-185	34.1	1158	1208	1359	XP_022688417.1	TIMELESS	558.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	TIPIN	True	90.1	1.96e-20	46.2	91	301	361	XP_022711285.1	TIPIN	89.4
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	WDHD1	True	173.0	8.59e-44	24.4	778	1129	1026	XP_022704195.1	WDHD1	169.0
+Vja_jac	GCF_002532875.1	Varroa jacobsoni	Control_Chelicerate	Parasitiformes_Mesostigmata	TOPBP1	True	222.0	2.29e-58	23.6	1540	1522	1518	XP_022695630.1	TOPBP1	237.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLE1	True	2720.0	0.0	60.9	2280	2286	2245	XP_029834500.3	POLE1	2694.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLE1_Ncat	True	1746.0	0.0	74.5	1169	1200	2245	XP_029834500.3	POLE1	2694.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLE1_Cnoncat	True	747.0	3.3e-246	47.5	814	800	2245	XP_029834500.3	POLE1	2694.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLE1_CysBtail	True	243.0	9.16e-73	46.9	277	286	2245	XP_029834500.3	POLE1	2694.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLE2	True	426.0	1.39e-144	43.4	525	527	525	XP_029826798.2	POLE2	434.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLE3	True	132.0	3.19e-40	68.0	103	147	141	XP_002407824.1	POLE3	136.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLE4	True	103.0	3.38e-30	57.8	83	117	96	XP_029839830.1	POLE4	102.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	CTF18	True	520.0	5.01e-170	43.2	704	975	920	XP_029830843.2	CTF18	526.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	DCC1	True	268.0	7.36e-87	37.7	395	393	388	XP_029837304.2	DCC1	260.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	CTF8	True	87.0	2.37e-21	40.7	113	121	348	XP_029848686.2	CTF8	85.9
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	CHRAC15	True	82.0	3.6e-21	46.3	95	131	111	XP_029842652.1	CHRAC15	81.3
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	BAZ1A	True	449.0	1.02e-132	28.5	1700	1556	1485	XP_029842383.2	BAZ1A	466.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLD1	True	1390.0	0.0	64.1	1108	1107	1095	XP_040078427.1	POLD1	1393.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLD2	True	401.0	6.77e-137	50.4	427	469	447	XP_029824086.2	POLD2	402.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLD3	True	53.1	1.98e-07	30.1	103	466	360	XP_029825292.4	POLD3	53.9
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLA1	True	1222.0	0.0	47.9	1474	1462	1478	XP_029822681.2	POLA1	1217.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	POLA2	True	348.0	1.61e-112	38.3	579	598	586	XP_029825371.3	POLA2	350.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	PRIM1	True	403.0	1.18e-138	48.6	420	420	419	XP_029850802.1	PRIM1	410.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	PRIM2	True	376.0	8.89e-124	42.4	460	509	655	XP_042142810.1	PRIM2	375.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	REV3L	True	934.0	2.83e-280	53.3	890	3130	4013	XP_040068879.1	REV3L	930.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	MCM2	True	1168.0	0.0	67.4	868	904	894	XP_029821978.3	MCM2	1147.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	MCM3	True	929.0	0.0	65.1	807	808	815	XP_029826576.2	MCM3	940.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	MCM4	True	1039.0	0.0	61.6	886	863	885	XP_029825940.1	MCM4	1028.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	MCM5	True	1048.0	0.0	70.1	738	734	734	XP_029847019.1	MCM5	1051.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	MCM6	True	1087.0	0.0	67.6	811	821	822	XP_029829586.2	MCM6	1077.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	MCM7	True	1005.0	0.0	69.9	718	719	722	XP_040074690.1	MCM7	1015.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	CDC45	True	415.0	2.8e-139	40.0	568	566	552	XP_002403235.2	CDC45	416.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	PSF1	True	189.0	3.82e-61	44.9	196	196	196	XP_029844924.1	PSF1	184.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	PSF2	True	205.0	5.31e-68	51.9	183	185	185	XP_029832334.1	PSF2	206.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	PSF3	True	140.0	1.13e-41	38.9	198	216	207	XP_040065045.1	PSF3	142.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	SLD5	True	172.0	7.73e-54	42.9	203	223	225	XP_040355458.2	SLD5	186.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	PCNA	True	385.0	1.77e-136	73.0	259	261	261	XP_002414350.1	PCNA	387.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	RFC1	True	665.0	3.03e-222	49.9	728	1148	1035	XP_040061824.1	RFC1	676.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	RFC2	True	513.0	2.27e-183	76.0	313	354	403	XP_002412213.3	RFC2	509.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	CLASPIN	True	90.9	4.52e-18	51.5	99	1339	1122	XP_040355799.2	CLASPIN	91.7
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	TIMELESS	True	672.0	2.83e-213	38.0	1188	1208	2121	XP_040068998.1	TIMELESS	664.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	TIPIN	True	94.7	4.61e-22	44.3	115	301	352	XP_040064060.1	TIPIN	94.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	WDHD1	True	681.0	6.84e-228	37.0	1114	1129	1101	XP_029847508.2	WDHD1	687.0
+Isc_sca	GCF_016920785.2	Ixodes scapularis	Control_Chelicerate	Parasitiformes_Ixodida	TOPBP1	True	525.0	2.33e-160	29.9	1565	1522	1494	XP_029829903.2	TOPBP1	563.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLE1	True	2674.0	0.0	60.1	2268	2286	2220	XP_064470762.1	POLE1	2660.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLE1_Ncat	True	1761.0	0.0	74.8	1168	1200	2220	XP_064470762.1	POLE1	2660.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLE1_Cnoncat	True	710.0	3.21e-232	48.5	726	800	2220	XP_064470762.1	POLE1	2660.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLE1_CysBtail	True	223.0	7.91e-66	43.9	280	286	2220	XP_064470762.1	POLE1	2660.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLE2	True	508.0	2.03e-176	49.7	523	527	551	XP_064467493.1	POLE2	515.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLE3	False	63.5	6.68e-13	40.0	90	147	201	XP_064488251.1	NFYB	193.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLE4	True	104.0	3.03e-30	58.0	81	117	96	XP_064476729.1	POLE4	100.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	CTF18	True	517.0	2.36e-169	42.4	705	975	870	XP_064457056.1	CTF18	509.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	DCC1	True	251.0	5.47e-80	35.8	391	393	402	XP_064456086.1	DCC1	248.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	CTF8	True	105.0	4.24e-30	43.4	129	121	127	XP_064466813.1	CTF8	102.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	CHRAC15	True	71.6	5.56e-17	40.8	103	131	113	XP_064480269.1	CHRAC15	70.5
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	BAZ1A	True	453.0	1.74e-134	27.5	1667	1556	1450	XP_064483947.1	BAZ1A	473.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLD1	True	1362.0	0.0	62.1	1096	1107	1099	XP_064480973.1	POLD1	1363.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLD2	True	375.0	1.34e-126	48.6	424	469	442	XP_064477824.1	POLD2	375.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLD3	True	53.1	2.77e-07	28.8	111	466	394	XP_064457241.1	POLD3	55.1
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLA1	True	1167.0	0.0	46.6	1470	1462	1453	XP_064455746.1	POLA1	1164.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	POLA2	True	347.0	7.36e-112	37.8	603	598	595	XP_064480152.1	POLA2	342.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	PRIM1	True	379.0	5.23e-129	47.1	414	420	420	XP_064466175.1	PRIM1	389.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	PRIM2	True	346.0	3.71e-114	41.9	456	509	485	XP_064483538.1	PRIM2	345.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	REV3L	True	999.0	1.73e-308	29.9	3326	3130	2975	XP_064489419.1	REV3L	956.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	MCM2	True	1185.0	0.0	69.2	870	904	889	XP_064483427.1	MCM2	1172.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	MCM3	True	887.0	5.71e-317	63.8	812	808	820	XP_064480303.1	MCM3	893.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	MCM4	True	1058.0	0.0	63.4	869	863	884	XP_064466450.1	MCM4	1040.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	MCM5	True	1045.0	0.0	70.1	735	734	730	XP_064483748.1	MCM5	1048.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	MCM6	True	1127.0	0.0	70.0	818	821	825	XP_064462579.1	MCM6	1126.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	MCM7	True	1033.0	0.0	70.9	721	719	721	XP_064455547.1	MCM7	1043.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	CDC45	True	445.0	6.98e-151	43.6	571	566	554	XP_064485952.1	CDC45	459.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	PSF1	True	197.0	2.88e-64	46.9	194	196	193	XP_064484317.1	PSF1	189.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	PSF2	True	207.0	1.67e-68	51.9	183	185	185	XP_064460025.1	PSF2	203.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	PSF3	True	151.0	7.44e-46	41.2	194	216	213	XP_064467012.1	PSF3	150.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	SLD5	True	147.0	4.32e-44	41.2	228	223	226	XP_064465751.1	SLD5	156.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	PCNA	True	394.0	3.53e-140	74.7	261	261	261	XP_064458525.1	PCNA	395.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	RFC1	True	676.0	1.54e-226	49.2	750	1148	1029	XP_064460970.1	RFC1	680.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	RFC2	True	509.0	8.32e-183	75.7	313	354	335	XP_064458266.1	RFC2	506.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	CLASPIN	True	100.0	3.86e-21	44.4	144	1339	839	XP_064483643.1	CLASPIN	115.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	TIMELESS	True	733.0	2.72e-243	39.4	1113	1208	1388	XP_064471772.1	TIMELESS	714.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	TIPIN	True	94.4	4.66e-22	34.3	216	301	310	XP_064474444.1	TIPIN	94.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	WDHD1	True	650.0	3.24e-216	35.5	1087	1129	1075	XP_064484328.1	WDHD1	659.0
+Otu_tur	GCF_037126465.1	Ornithodoros turicata	Control_Chelicerate	Parasitiformes_Ixodida	TOPBP1	True	518.0	1.23e-157	29.2	1591	1522	1523	XP_064466659.1	TOPBP1	532.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLE1	True	2746.0	0.0	61.5	2263	2286	2251	XP_037517009.1	POLE1	2739.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLE1_Ncat	True	1781.0	0.0	76.2	1162	1200	2251	XP_037517009.1	POLE1	2739.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLE1_Cnoncat	True	724.0	1.7e-237	46.4	811	800	2251	XP_037517009.1	POLE1	2739.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLE1_CysBtail	True	254.0	1.09e-76	47.8	278	286	2251	XP_037517009.1	POLE1	2739.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLE2	True	365.0	6.16e-121	38.2	531	527	531	XP_037518549.1	POLE2	375.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLE3	True	135.0	1.05e-41	68.0	103	147	135	XP_037506868.1	POLE3	137.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLE4	True	101.0	3.18e-29	58.0	81	117	104	XP_037527440.1	POLE4	99.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	CTF18	True	503.0	7.8e-164	42.6	704	975	897	XP_037517091.1	CTF18	504.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	DCC1	True	262.0	2.02e-84	37.7	398	393	394	XP_037502310.1	DCC1	259.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	CTF8	True	102.0	2.65e-27	46.0	113	121	343	XP_037513786.1	CTF8	102.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	CHRAC15	True	77.4	2.24e-19	41.0	105	131	113	XP_037506990.1	CHRAC15	78.2
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	BAZ1A	True	92.8	1.69e-18	39.8	83	1556	2310	XP_037516563.1	BAZ1A	94.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLD1	True	1387.0	0.0	64.4	1075	1107	1097	XP_037507903.1	POLD1	1387.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLD2	True	396.0	5.17e-135	50.0	426	469	444	XP_037522751.1	POLD2	398.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLD3	True	50.1	2.83e-07	28.0	118	466	149	XP_037504506.1	POLD3	51.6
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLA1	True	1194.0	0.0	46.2	1488	1462	1473	XP_037511025.1	POLA1	1199.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	POLA2	True	329.0	7.38e-105	38.7	587	598	609	XP_037507491.1	POLA2	325.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	PRIM1	True	371.0	2.09e-126	44.8	426	420	411	XP_037504031.1	PRIM1	376.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	PRIM2	True	353.0	1.6e-116	40.7	469	509	521	XP_037498900.1	PRIM2	358.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	REV3L	True	376.0	2.17e-117	57.3	335	3130	347	XP_037503655.2	REV3L	375.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	MCM2	True	1172.0	0.0	67.6	873	904	905	XP_049275619.1	MCM2	1157.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	MCM3	True	919.0	0.0	65.9	810	808	818	XP_037507692.1	MCM3	927.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	MCM4	True	1049.0	0.0	69.6	753	863	874	XP_037500755.1	MCM4	1035.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	MCM5	True	1049.0	0.0	71.1	736	734	732	XP_037500204.1	MCM5	1051.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	MCM6	True	1096.0	0.0	66.2	841	821	850	XP_037516611.1	MCM6	1092.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	MCM7	True	1033.0	0.0	72.2	722	719	722	XP_037511841.1	MCM7	1047.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	CDC45	True	420.0	1.67e-141	42.7	564	566	546	XP_037501026.1	CDC45	428.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	PSF1	True	179.0	2.45e-57	44.4	196	196	189	XP_037499204.1	PSF1	174.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	PSF2	True	188.0	2.49e-61	52.6	171	185	187	XP_037512447.1	PSF2	192.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	PSF3	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	SLD5	True	175.0	6.83e-55	45.2	208	223	228	XP_037504230.1	SLD5	184.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	PCNA	True	398.0	7.64e-142	75.7	259	261	261	XP_037524485.1	PCNA	400.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	RFC1	True	665.0	8.02e-222	51.0	706	1148	1059	XP_037513420.1	RFC1	661.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	RFC2	True	497.0	3.37e-178	74.1	313	354	337	XP_037521863.1	RFC2	497.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	CLASPIN	True	96.3	9.59e-20	42.2	147	1339	1192	XP_037529899.1	CLASPIN	102.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	TIMELESS	True	743.0	3.87e-246	40.5	1123	1208	1461	XP_037516777.1	TIMELESS	739.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	TIPIN	True	89.7	1.86e-20	31.9	213	301	323	XP_037511976.1	TIPIN	85.1
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	WDHD1	True	552.0	2.91e-180	37.6	837	1129	940	XP_049266726.1	WDHD1	545.0
+Rsa_san	GCF_013339695.2	Rhipicephalus sanguineus	Control_Chelicerate	Parasitiformes_Ixodida	TOPBP1	True	493.0	2.84e-148	26.7	1599	1522	1544	XP_037529353.1	TOPBP1	504.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLE1	True	2577.0	0.0	57.4	2272	2286	2235	XP_015904688.3	POLE1	2564.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLE1_Ncat	True	1692.0	0.0	72.8	1156	1200	2235	XP_015904688.3	POLE1	2564.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLE1_Cnoncat	True	692.0	2.22e-225	44.8	750	800	2235	XP_015904688.3	POLE1	2564.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLE1_CysBtail	True	215.0	4.67e-63	45.0	231	286	2235	XP_015904688.3	POLE1	2564.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLE2	True	497.0	4.13e-172	46.8	523	527	529	XP_042906684.1	POLE2	495.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLE3	True	106.0	1.2e-29	54.9	102	147	161	XP_015927073.1	POLE3	104.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLE4	True	87.8	6.01e-23	48.8	80	117	155	XP_042902762.2	POLE4	87.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	CTF18	True	503.0	5.13e-163	40.3	695	975	921	XP_042896339.2	CTF18	498.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	DCC1	True	274.0	6.12e-89	40.5	351	393	386	XP_015929770.3	DCC1	270.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	CTF8	True	78.2	1.83e-19	35.6	104	121	124	XP_087008961.1	CTF8	79.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	CHRAC15	True	74.3	6.28e-18	42.3	97	131	114	XP_015926831.1	CHRAC15	76.6
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	BAZ1A	True	566.0	6.05e-175	31.8	1642	1556	1518	XP_015928078.2	BAZ1A	566.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLD1	True	1388.0	0.0	62.5	1079	1107	1091	XP_087009915.1	POLD1	1381.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLD2	True	353.0	6.21e-118	44.3	424	469	441	XP_015907369.1	POLD2	357.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLD3	True	81.3	4.22e-16	31.6	117	466	480	XP_015904850.2	POLD3	78.2
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLA1	True	1244.0	0.0	48.1	1479	1462	1475	XP_087013915.1	POLA1	1250.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	POLA2	True	355.0	4.09e-115	37.2	588	598	577	XP_087008657.1	POLA2	351.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	PRIM1	True	412.0	2.66e-142	50.4	403	420	415	XP_042905863.2	PRIM1	417.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	PRIM2	True	429.0	5.86e-146	46.6	517	509	518	XP_087006208.1	PRIM2	427.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	REV3L	True	934.0	1.31e-278	54.6	875	3130	4767	XP_015910939.3	REV3L	930.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	MCM2	True	1163.0	0.0	70.6	864	904	888	XP_015928435.1	MCM2	1157.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	MCM3	True	914.0	0.0	64.2	801	808	801	XP_087014205.1	MCM3	919.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	MCM4	True	1040.0	0.0	69.3	755	863	904	XP_015910463.1	MCM4	1040.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	MCM5	True	1006.0	0.0	69.1	738	734	731	XP_071041025.1	MCM5	1009.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	MCM6	True	1031.0	0.0	66.5	805	821	811	XP_015909008.1	MCM6	1024.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	MCM7	True	909.0	0.0	63.9	721	719	721	XP_042894860.2	MCM7	919.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	CDC45	True	475.0	1.37e-162	44.0	568	566	551	XP_015907666.3	CDC45	486.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	PSF1	True	194.0	2.81e-63	49.5	194	196	192	XP_087006394.1	PSF1	191.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	PSF2	True	207.0	1.21e-68	56.1	171	185	190	XP_071033272.1	PSF2	209.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	PSF3	True	178.0	2.91e-56	46.3	201	216	206	XP_015918450.2	PSF3	176.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	SLD5	True	158.0	2.55e-48	41.6	202	223	217	XP_042901952.2	SLD5	169.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	PCNA	True	384.0	5.43e-136	72.4	257	261	260	XP_042907547.1	PCNA	386.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	RFC1	True	721.0	2.73e-244	52.7	754	1148	979	XP_042895536.2	RFC1	733.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	RFC2	True	502.0	9.61e-180	71.7	336	354	340	XP_087006965.1	RFC2	502.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	CLASPIN	True	56.2	2.8e-07	36.6	123	1339	1097	XP_015927248.3	CLASPIN	67.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	TIMELESS	True	649.0	1.82e-208	40.6	958	1208	1626	XP_021003037.3	TIMELESS	622.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	TIPIN	True	128.0	2.21e-33	42.2	180	301	504	XP_015925578.3	TIPIN	137.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	WDHD1	True	629.0	6.55e-208	36.5	1076	1129	1055	XP_015915091.3	WDHD1	629.0
+Pte_tep	GCF_982258835.1	Parasteatoda tepidariorum	Control_Chelicerate	Araneae	TOPBP1	True	621.0	9.7e-196	28.8	1539	1522	1487	XP_015903164.1	TOPBP1	644.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	POLE1	True	2620.0	0.0	58.0	2289	2286	2243	XP_055953277.1	POLE1	2606.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	POLE1_Ncat	True	1702.0	0.0	72.2	1187	1200	2243	XP_055953277.1	POLE1	2606.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	POLE1_Cnoncat	True	724.0	1.31e-237	45.0	797	800	2243	XP_055953277.1	POLE1	2606.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	POLE1_CysBtail	True	214.0	6.22e-63	44.2	231	286	2243	XP_055953277.1	POLE1	2606.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	POLE2	True	506.0	6.5e-176	48.6	523	527	527	XP_055933916.1	POLE2	502.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	POLE3	True	106.0	8.15e-30	53.4	103	147	159	XP_055945307.1	POLE3	108.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	POLE4	True	80.1	3.76e-20	45.0	80	117	149	XP_055939604.1	POLE4	79.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	CTF18	True	501.0	9.84e-163	41.4	698	975	895	XP_055953571.1	CTF18	496.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	DCC1	True	265.0	1.81e-85	38.1	381	393	387	XP_055947974.1	DCC1	257.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	CTF8	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	CHRAC15	True	71.2	7.16e-17	42.2	90	131	114	XP_055940601.1	CHRAC15	71.6
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	BAZ1A	True	575.0	1.56e-178	31.3	1652	1556	1483	XP_055947603.1	BAZ1A	565.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	POLD1	True	1385.0	0.0	63.7	1074	1107	1098	XP_055944255.1	POLD1	1382.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	POLD2	True	384.0	3.54e-130	47.2	424	469	438	XP_055931815.1	POLD2	385.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	POLD3	True	73.6	9.24e-14	35.6	118	466	480	XP_055939371.1	POLD3	68.6
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	POLA1	True	1250.0	0.0	48.8	1471	1462	1447	XP_055952377.1	POLA1	1255.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	POLA2	True	355.0	3.48e-115	37.3	612	598	571	XP_055952566.1	POLA2	352.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	PRIM1	True	410.0	1.02e-141	49.6	413	420	413	XP_055945377.1	PRIM1	414.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	PRIM2	True	436.0	4.87e-149	47.5	467	509	513	XP_055939805.1	PRIM2	436.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	REV3L	True	916.0	5.55e-273	53.4	872	3130	4892	XP_055954148.1	REV3L	914.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	MCM2	True	1169.0	0.0	68.5	860	904	888	XP_055945079.1	MCM2	1165.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	MCM3	True	923.0	0.0	64.9	801	808	803	XP_055936003.1	MCM3	929.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	MCM4	True	1041.0	0.0	65.8	813	863	846	XP_055950709.1	MCM4	1031.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	MCM5	True	998.0	0.0	68.7	738	734	732	XP_055944287.1	MCM5	1006.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	MCM6	True	1033.0	0.0	67.2	805	821	811	XP_055933914.1	MCM6	1032.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	MCM7	True	931.0	0.0	64.9	721	719	721	XP_055925787.1	MCM7	943.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	CDC45	True	448.0	2.33e-152	44.2	566	566	549	XP_055936066.1	CDC45	464.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	PSF1	True	199.0	3.05e-65	49.5	196	196	192	XP_055942457.1	PSF1	194.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	PSF2	True	209.0	3.24e-69	56.7	171	185	192	XP_055936936.1	PSF2	211.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	PSF3	True	175.0	2.47e-55	44.8	201	216	207	XP_055941015.1	PSF3	170.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	SLD5	True	158.0	2.75e-48	41.1	202	223	219	XP_055953667.1	SLD5	163.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	PCNA	True	392.0	1.75e-139	74.1	259	261	260	XP_055933276.1	PCNA	392.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	RFC1	True	722.0	5.96e-245	54.1	724	1148	974	XP_055936516.1	RFC1	729.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	RFC2	True	506.0	2.98e-181	76.3	320	354	350	XP_055950567.1	RFC2	501.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	CLASPIN	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	TIMELESS	True	646.0	4.37e-206	40.1	987	1208	1795	XP_055946098.1	TIMELESS	620.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	TIPIN	True	133.0	7.94e-35	40.4	208	301	607	XP_055931024.1	TIPIN	137.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	WDHD1	True	687.0	1.39e-230	37.5	1060	1129	1073	XP_055935978.1	WDHD1	683.0
+Abr_bru	GCF_947563725.1	Argiope bruennichi	Control_Chelicerate	Araneae	TOPBP1	True	624.0	1.5e-196	28.2	1616	1522	1537	XP_055941253.1	TOPBP1	642.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLE1	True	2590.0	0.0	57.4	2299	2286	2251	XP_035228955.2	POLE1	2574.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLE1_Ncat	True	1706.0	0.0	72.1	1188	1200	2251	XP_035228955.2	POLE1	2574.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLE1_Cnoncat	True	698.0	1.55e-227	45.3	763	800	2251	XP_035228955.2	POLE1	2574.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLE1_CysBtail	True	207.0	3.26e-60	42.9	231	286	2251	XP_035228955.2	POLE1	2574.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLE2	True	500.0	1.43e-173	47.3	518	527	529	XP_035210650.1	POLE2	502.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLE3	True	103.0	6.82e-29	51.5	103	147	157	XP_035216512.1	POLE3	103.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLE4	True	87.8	3.43e-23	50.0	80	117	142	XP_035206718.1	POLE4	89.4
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	CTF18	True	478.0	4.99e-154	40.1	695	975	879	XP_085678040.1	CTF18	469.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	DCC1	True	244.0	1.66e-77	36.2	381	393	386	XP_035224590.2	DCC1	236.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	CTF8	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	CHRAC15	True	66.6	4.95e-15	38.5	96	131	114	XP_085668215.1	CHRAC15	68.6
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	BAZ1A	True	549.0	7.04e-169	33.4	1652	1556	1477	XP_035206002.2	BAZ1A	555.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLD1	True	1387.0	0.0	62.5	1105	1107	1096	XP_085680051.1	POLD1	1383.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLD2	True	408.0	1.51e-139	50.4	425	469	445	XP_085666958.1	POLD2	416.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLD3	True	80.9	4.46e-16	33.8	130	466	480	XP_085670733.1	POLD3	75.5
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLA1	True	1215.0	0.0	47.2	1475	1462	1461	XP_085668850.1	POLA1	1214.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	POLA2	True	369.0	1.2e-120	36.0	602	598	572	XP_085670980.1	POLA2	374.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	PRIM1	True	418.0	2.22e-144	52.3	411	420	435	XP_085683309.1	PRIM1	425.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	PRIM2	True	433.0	1.05e-147	47.6	468	509	519	XP_035213220.1	PRIM2	434.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	REV3L	True	989.0	7.12e-298	57.7	873	3130	4380	XP_085674746.1	REV3L	983.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	MCM2	True	1185.0	0.0	69.6	861	904	887	XP_035227386.1	MCM2	1183.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	MCM3	True	936.0	0.0	66.0	801	808	802	XP_035210983.1	MCM3	937.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	MCM4	True	1063.0	0.0	70.8	759	863	897	XP_035224884.2	MCM4	1055.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	MCM5	True	1023.0	0.0	70.6	737	734	732	XP_085677547.1	MCM5	1029.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	MCM6	True	1016.0	0.0	66.1	808	821	808	XP_035224804.1	MCM6	1017.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	MCM7	True	940.0	0.0	65.2	721	719	721	XP_035219819.1	MCM7	943.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	CDC45	True	470.0	9.29e-161	44.4	567	566	549	XP_085671755.1	CDC45	484.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	PSF1	True	191.0	7.32e-62	48.5	194	196	192	XP_035207345.1	PSF1	189.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	PSF2	True	212.0	1.97e-70	56.7	171	185	189	XP_035231671.1	PSF2	211.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	PSF3	True	175.0	3.86e-55	44.8	201	216	207	XP_035231970.1	PSF3	171.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	SLD5	True	179.0	2.12e-56	44.7	206	223	218	XP_085666584.1	SLD5	182.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	PCNA	True	391.0	5.52e-139	74.3	257	261	260	XP_035212650.1	PCNA	394.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	RFC1	True	740.0	4.56e-252	53.6	755	1148	976	XP_085668896.1	RFC1	750.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	RFC2	True	513.0	6e-184	77.6	312	354	350	XP_035211275.1	RFC2	508.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	CLASPIN	True	56.2	2.31e-07	36.9	111	1339	1302	XP_085666066.1	CLASPIN	68.2
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	TIMELESS	True	671.0	1.97e-217	41.4	957	1208	1585	XP_035225481.2	TIMELESS	639.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	TIPIN	True	135.0	1.63e-36	40.2	214	301	440	XP_035227623.2	TIPIN	144.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	WDHD1	True	641.0	1.13e-212	35.6	1082	1129	1062	XP_035210842.1	WDHD1	638.0
+Sdu_dum	GCF_044657685.1	Stegodyphus dumicola	Control_Chelicerate	Araneae	TOPBP1	True	622.0	3.25e-196	29.9	1567	1522	1493	XP_035217897.1	TOPBP1	639.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLE1	True	2277.0	0.0	60.4	1904	2286	1869	XP_023213231.1	POLE1	2276.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLE1_Ncat	True	1308.0	0.0	80.1	805	1200	1869	XP_023213231.1	POLE1	2276.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLE1_Cnoncat	True	756.0	1.41e-255	47.8	795	800	1585	XP_023213162.1	POLE1	1816.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLE1_CysBtail	True	231.0	9e-69	44.1	279	286	1585	XP_023213162.1	POLE1	1816.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLE2	True	520.0	1.75e-181	49.4	522	527	523	XP_023230098.1	POLE2	525.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLE3	True	147.0	1.56e-46	75.5	102	147	135	XP_023211230.1	POLE3	150.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLE4	True	100.0	6.85e-29	55.6	81	117	104	XP_023239934.1	POLE4	100.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	CTF18	True	489.0	2.75e-158	41.0	707	975	914	XP_023224039.1	CTF18	487.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	DCC1	True	94.0	1.48e-23	49.5	91	393	94	XP_023210362.1	DCC1	90.5
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	CTF8	True	120.0	2.02e-36	49.6	115	121	116	XP_023222192.1	CTF8	117.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	CHRAC15	True	77.0	3.75e-19	43.0	100	131	117	XP_023235679.1	CHRAC15	76.6
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	BAZ1A	True	252.0	1.04e-71	33.2	612	1556	580	XP_023222819.1	BAZ1A	263.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLD1	True	1359.0	0.0	63.0	1090	1107	1089	XP_023214577.1	POLD1	1344.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLD2	True	352.0	1.7e-117	43.8	443	469	466	XP_023221343.1	POLD2	356.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLD3	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLA1	True	1132.0	0.0	41.5	1745	1462	1732	XP_023226396.1	POLA1	1114.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	POLA2	True	327.0	4.41e-104	35.0	592	598	597	XP_023238192.1	POLA2	323.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	PRIM1	True	400.0	1.68e-137	52.1	403	420	426	XP_023223801.1	PRIM1	406.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	PRIM2	True	426.0	2.33e-145	49.0	469	509	479	XP_023231546.1	PRIM2	416.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	REV3L	True	1046.0	0.0	46.4	1275	3130	3003	XP_023212817.1	REV3L	1031.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	MCM2	True	1167.0	0.0	67.7	864	904	897	XP_023215123.1	MCM2	1152.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	MCM3	True	825.0	5.14e-295	74.2	561	808	669	XP_023230051.1	MCM3	834.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	MCM4	True	1062.0	0.0	70.1	756	863	806	XP_023234915.1	MCM4	1050.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	MCM5	True	959.0	0.0	66.6	736	734	711	XP_023217700.1	MCM5	968.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	MCM6	True	586.0	2.02e-204	70.1	431	821	439	XP_023232350.1	MCM6	593.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	MCM7	True	994.0	0.0	69.2	721	719	720	XP_023229997.1	MCM7	999.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	CDC45	True	530.0	3.01e-184	49.3	566	566	551	XP_023228980.1	CDC45	544.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	PSF1	True	151.0	1.34e-46	50.3	149	196	175	XP_023225036.1	PSF1	144.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	PSF2	True	224.0	1.31e-75	58.2	184	185	185	XP_023232127.1	PSF2	223.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	PSF3	True	174.0	3.69e-55	45.0	200	216	202	XP_023229180.1	PSF3	165.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	SLD5	True	149.0	1.91e-45	42.5	181	223	187	XP_023210503.1	SLD5	158.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	PCNA	True	401.0	4.78e-143	75.7	259	261	260	XP_023233455.1	PCNA	404.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	RFC1	True	684.0	1.55e-229	49.4	767	1148	1025	XP_023231034.1	RFC1	689.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	RFC2	True	531.0	2.18e-191	80.4	312	354	348	XP_023236574.1	RFC2	527.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	CLASPIN	True	97.8	2.23e-20	44.1	145	1339	723	XP_023239921.1	CLASPIN	108.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	TIMELESS	True	702.0	1.34e-237	40.4	910	1208	913	XP_023244201.1	TIMELESS	666.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	TIPIN	True	106.0	4.23e-26	33.2	244	301	406	XP_023236497.1	TIPIN	103.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	WDHD1	True	685.0	8.06e-229	37.2	1148	1129	1134	XP_023235123.1	WDHD1	681.0
+Csc_sco	GCF_000671375.1	Centruroides sculpturatus	Control_Chelicerate	Scorpiones	TOPBP1	True	642.0	1.29e-204	30.9	1483	1522	1417	XP_023241531.1	TOPBP1	642.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLE1	True	2806.0	0.0	62.1	2279	2286	2258	XP_076350233.1	POLE1	2793.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLE1_Ncat	True	1805.0	0.0	75.9	1176	1200	2258	XP_076350233.1	POLE1	2793.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLE1_Cnoncat	True	769.0	2.08e-254	49.0	796	800	2227	XP_076350234.1	POLE1	2721.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLE1_CysBtail	True	247.0	7.42e-74	48.4	256	286	2227	XP_076350234.1	POLE1	2721.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLE2	True	551.0	1.89e-193	52.6	521	527	527	XP_076358187.1	POLE2	555.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLE3	True	141.0	1.82e-43	71.3	101	147	142	XP_076343271.1	POLE3	140.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLE4	True	102.0	7.99e-29	60.5	81	117	127	XP_076322666.1	POLE4	103.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	CTF18	True	537.0	1.09e-176	41.1	800	975	878	XP_076332442.1	CTF18	541.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	DCC1	True	308.0	7.7e-102	43.0	398	393	397	XP_076341273.1	DCC1	308.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	CTF8	True	96.3	5.19e-26	36.6	153	121	155	XP_076358375.1	CTF8	94.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	CHRAC15	True	80.1	5.2e-20	42.9	98	131	113	XP_076355995.1	CHRAC15	75.5
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	BAZ1A	True	584.0	8.42e-181	33.3	1700	1556	1575	XP_076350862.1	BAZ1A	608.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLD1	True	1396.0	0.0	62.3	1118	1107	1102	XP_076327557.1	POLD1	1385.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLD2	True	460.0	2.79e-159	55.5	422	469	462	XP_076309177.1	POLD2	465.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLD3	True	90.1	8.06e-19	43.4	113	466	470	XP_076332229.1	POLD3	91.3
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLD4	False	0.0	1.0	0.0	0	0	0		NONE	0.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLA1	True	1397.0	0.0	52.9	1498	1462	1491	XP_076323971.1	POLA1	1408.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	POLA2	True	417.0	1.55e-138	41.3	584	598	601	XP_076314734.1	POLA2	420.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	PRIM1	True	474.0	5.22e-166	55.6	432	420	439	XP_076339105.1	PRIM1	472.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	PRIM2	True	481.0	2.42e-166	53.0	468	509	516	XP_076329319.1	PRIM2	483.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	REV3L	True	1118.0	0.0	31.0	3285	3130	2682	XP_076372340.1	REV3L	1154.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	MCM2	True	1185.0	0.0	69.9	864	904	886	XP_076362368.1	MCM2	1180.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	MCM3	True	960.0	0.0	65.2	811	808	813	XP_076318815.1	MCM3	972.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	MCM4	True	1053.0	0.0	69.7	759	863	869	XP_076340566.1	MCM4	1047.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	MCM5	True	1008.0	0.0	68.2	735	734	731	XP_076351638.1	MCM5	1019.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	MCM6	True	1131.0	0.0	70.3	827	821	813	XP_076354711.1	MCM6	1120.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	MCM7	True	1026.0	0.0	70.9	721	719	720	XP_076323575.1	MCM7	1031.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	CDC45	True	548.0	3.4e-191	50.2	566	566	556	XP_076344204.1	CDC45	561.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	PSF1	True	202.0	3e-66	49.5	194	196	194	XP_076314610.1	PSF1	194.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	PSF2	True	218.0	1.71e-72	62.0	171	185	184	XP_076364200.1	PSF2	219.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	PSF3	True	164.0	1.51e-50	42.4	198	216	213	XP_076358118.1	PSF3	160.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	SLD5	True	186.0	1.03e-58	46.1	219	223	227	XP_076363056.1	SLD5	196.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	PCNA	True	401.0	1.73e-142	77.0	257	261	261	XP_076360654.1	PCNA	401.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	RFC1	True	700.0	8.32e-239	49.6	784	1148	782	XP_076348175.1	RFC1	714.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	RFC2	True	525.0	2.6e-188	73.9	341	354	364	XP_076345997.1	RFC2	525.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	CLASPIN	True	180.0	3.03e-45	27.7	1129	1339	1248	XP_076313175.1	CLASPIN	168.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	TIMELESS	True	852.0	3.17e-294	48.4	956	1208	994	XP_076324577.1	TIMELESS	826.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	TIPIN	True	114.0	7.06e-30	52.5	99	301	233	XP_076305335.1	TIPIN	116.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	WDHD1	True	677.0	4.1e-226	41.8	837	1129	1082	XP_076332121.1	WDHD1	684.0
+Ttr_tri	GCF_004210375.1	Tachypleus tridentatus	Control_Chelicerate	Xiphosura	TOPBP1	True	749.0	1.05e-243	32.8	1532	1522	1518	XP_076358287.1	TOPBP1	761.0

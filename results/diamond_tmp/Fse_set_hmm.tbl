@@ -1,0 +1,50 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+KAG9509855.1         -          CHRAC15              -             0.0048   14.3   0.1    0.0081   13.6   0.1   1.3   1   0   0   1   1   1   1 Transcription initiation factor TFIID subunit 11, partial [Fragariocoptes setiger]
+KAG9508731.1         -          CHRAC15              -             0.0051   14.2   2.3     0.081   10.3   0.0   2.3   2   1   0   2   2   2   2 Protein Dr1 [Fragariocoptes setiger]
+KAG9510028.1         -          CTF18                -            4.3e-27   92.1  24.2   5.5e-26   88.5   0.6   4.2   2   1   0   2   2   2   1 Replication factor C subunit 1, partial [Fragariocoptes setiger]
+KAG9510812.1         -          CTF18                -            2.9e-11   39.7   0.1   7.1e-10   35.2   0.1   2.0   1   1   0   1   1   1   1 Replication factor C subunit 2 [Fragariocoptes setiger]
+KAG9509999.1         -          CTF18                -            1.1e-09   34.5   0.2   1.5e-05   20.9   0.0   2.8   2   1   1   3   3   3   2 Replication factor C subunit 5, partial [Fragariocoptes setiger]
+KAG9510728.1         -          CTF18                -            7.4e-06   21.9   0.0     0.027   10.1   0.0   2.3   2   0   0   2   2   2   2 Transitional endoplasmic reticulum ATPase TER94 [Fragariocoptes setiger]
+KAG9509371.1         -          CTF18                -            4.9e-05   19.1   0.1    0.0001   18.1   0.0   1.5   2   0   0   2   2   2   1 26S proteasome regulatory subunit 8, partial [Fragariocoptes setiger]
+KAG9511295.1         -          CTF18                -            7.6e-05   18.5   0.1    0.0046   12.6   0.1   2.1   2   0   0   2   2   2   1 Peroxisomal biogenesis factor 6, partial [Fragariocoptes setiger]
+KAG9509261.1         -          CTF18                -            9.6e-05   18.2   0.0   0.00017   17.4   0.0   1.4   1   0   0   1   1   1   1 ATPase family AAA domain-containing protein 1, partial [Fragariocoptes setiger]
+KAG9508974.1         -          CTF18                -            0.00011   18.0   0.9   0.00084   15.1   0.0   2.1   2   0   0   2   2   2   1 Katanin p60 ATPase-containing subunit A-like 1, partial [Fragariocoptes setiger]
+KAG9510192.1         -          CTF18                -            0.00019   17.2  17.2   0.00037   16.2   0.0   2.1   2   0   0   2   2   2   1 ATPase family AAA domain-containing protein 3-A, partial [Fragariocoptes setiger]
+KAG9510786.1         -          CTF18                -            0.00041   16.1   1.3    0.0023   13.6   0.0   2.1   1   1   0   2   2   2   1 Spastin, partial [Fragariocoptes setiger]
+KAG9509773.1         -          CTF18                -            0.00044   16.0   0.3     0.001   14.8   0.0   1.6   2   0   0   2   2   2   1 hypothetical protein GZH46_01700, partial [Fragariocoptes setiger]
+KAG9509768.1         -          CTF18                -             0.0015   14.3   0.9     0.004   12.8   0.0   1.9   2   0   0   2   2   2   1 ATP-dependent zinc metalloprotease YME1L, partial [Fragariocoptes setiger]
+KAG9508688.1         -          CTF18                -             0.0068   12.1   0.0    0.0098   11.5   0.0   1.2   1   0   0   1   1   1   1 RuvB-like helicase 1, partial [Fragariocoptes setiger]
+KAG9510708.1         -          CTF18                -             0.0089   11.7   0.0     0.011   11.4   0.0   1.1   1   0   0   1   1   1   1 Katanin p60 ATPase-containing subunit A1, partial [Fragariocoptes setiger]
+KAG9511286.1         -          MCM2                 -                  0 1249.8   6.2         0 1249.1   6.2   1.2   1   0   0   1   1   1   1 DNA replication licensing factor mcm2, partial [Fragariocoptes setiger]
+KAG9510032.1         -          MCM2                 -           1.7e-136  454.0   0.4  1.7e-136  454.0   0.4   2.7   1   1   1   2   2   2   1 Zygotic DNA replication licensing factor mcm3, partial [Fragariocoptes setiger]
+KAG9510059.1         -          MCM2                 -           5.8e-135  448.9   0.0    8e-135  448.4   0.0   1.1   1   0   0   1   1   1   1 DNA replication licensing factor MCM4, partial [Fragariocoptes setiger]
+KAG9509926.1         -          MCM2                 -           7.2e-126  418.8   0.9  7.5e-126  418.7   0.1   1.3   2   0   0   2   2   2   1 DNA replication licensing factor mcm7, partial [Fragariocoptes setiger]
+KAG9510123.1         -          MCM2                 -           5.9e-116  386.0   5.5   3.8e-99  330.4   0.5   2.1   2   0   0   2   2   2   2 DNA replication licensing factor MCM6, partial [Fragariocoptes setiger]
+KAG9511183.1         -          MCM2                 -            0.00082   15.0   0.0    0.0014   14.2   0.0   1.3   1   0   0   1   1   1   1 FAP7, partial [Fragariocoptes setiger]
+KAG9509830.1         -          POLA1                -                  0 1244.7  26.7         0 1211.2  10.8   2.0   1   1   1   2   2   2   2 DNA polymerase alpha catalytic subunit [Fragariocoptes setiger]
+KAG9509671.1         -          POLA1                -              5e-76  253.8   9.6   6.1e-74  246.9   9.6   2.7   1   1   0   1   1   1   1 DNA polymerase delta catalytic subunit, partial [Fragariocoptes setiger]
+KAG9509671.1         -          POLD1                -                  0 1676.1   1.9         0 1675.9   1.9   1.0   1   0   0   1   1   1   1 DNA polymerase delta catalytic subunit, partial [Fragariocoptes setiger]
+KAG9509830.1         -          POLD1                -            5.2e-63  210.7   2.2   7.5e-63  210.1   2.2   1.1   1   0   0   1   1   1   1 DNA polymerase alpha catalytic subunit [Fragariocoptes setiger]
+KAG9509671.1         -          POLE1_Ncat           -            3.7e-08   28.9   0.0     4e-07   25.5   0.0   2.4   3   0   0   3   3   3   1 DNA polymerase delta catalytic subunit, partial [Fragariocoptes setiger]
+KAG9509830.1         -          POLE1_Ncat           -            1.2e-07   27.2   0.2   8.2e-06   21.1   0.0   2.1   2   0   0   2   2   2   2 DNA polymerase alpha catalytic subunit [Fragariocoptes setiger]
+KAG9509671.1         -          POLE1                -            1.5e-06   23.0   0.0   4.1e-06   21.6   0.0   1.7   1   0   0   1   1   1   1 DNA polymerase delta catalytic subunit, partial [Fragariocoptes setiger]
+KAG9509830.1         -          POLE1                -            2.9e-06   22.0   0.2   3.6e-05   18.4   0.0   2.1   2   0   0   2   2   2   2 DNA polymerase alpha catalytic subunit [Fragariocoptes setiger]
+KAG9508510.1         -          POLE3                -            4.5e-28   95.6   7.1   4.1e-26   89.3   0.1   2.4   2   0   0   2   2   2   2 TBC1 domain family member 9, partial [Fragariocoptes setiger]
+KAG9508731.1         -          POLE3                -            1.4e-12   45.4   2.8   2.1e-12   44.8   2.8   1.3   1   0   0   1   1   1   1 Protein Dr1 [Fragariocoptes setiger]
+KAG9508731.1         -          POLE4                -            3.2e-05   21.7   1.7     4e-05   21.4   0.1   1.8   1   1   1   2   2   2   1 Protein Dr1 [Fragariocoptes setiger]
+KAG9508410.1         -          POLE4                -             0.0014   16.4   0.1    0.0018   16.1   0.1   1.2   1   0   0   1   1   1   1 hypothetical protein GZH46_03098, partial [Fragariocoptes setiger]
+KAG9511282.1         -          POLE4                -             0.0055   14.5   0.0     0.008   14.0   0.0   1.2   1   0   0   1   1   1   1 Histone H4, partial [Fragariocoptes setiger]
+KAG9509855.1         -          POLE4                -             0.0094   13.7   0.0     0.011   13.5   0.0   1.2   1   0   0   1   1   1   1 Transcription initiation factor TFIID subunit 11, partial [Fragariocoptes setiger]
+KAG9509416.1         -          PSF1                 -            2.9e-39  132.3   0.1   6.2e-39  131.2   0.1   1.5   1   0   0   1   1   1   1 putative cytosolic iron-sulfur protein assembly protein CIAO1 [Fragariocoptes setiger]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /Users/kamen/.gemini/antigravity/scratch/conjecture-235/data/hmms/all_chelicerate_replisome.hmm
+# Target file:     /Users/kamen/.gemini/antigravity/scratch/conjecture-235/data/proteomes/Fse_set_GCA_019968535.1.faa
+# Option settings: hmmsearch --tblout /Users/kamen/.gemini/antigravity/scratch/conjecture-235/results/diamond_tmp/Fse_set_hmm.tbl -E 1e-2 --cpu 4 /Users/kamen/.gemini/antigravity/scratch/conjecture-235/data/hmms/all_chelicerate_replisome.hmm /Users/kamen/.gemini/antigravity/scratch/conjecture-235/data/proteomes/Fse_set_GCA_019968535.1.faa 
+# Current dir:     /Users/kamen/.gemini/antigravity/brain/456d497b-df11-4a5a-9aac-12a98ce29b8d/scratch
+# Date:            Sun Dec 20 12:02:39 2026
+# [ok]

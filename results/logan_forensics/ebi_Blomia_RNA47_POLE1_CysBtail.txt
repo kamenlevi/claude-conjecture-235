@@ -1,0 +1,291 @@
+BLASTP 2.16.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+Reference for composition-based statistics: Alejandro A. Schaffer,
+L. Aravind, Thomas L. Madden, Sergei Shavirin, John L. Spouge, Yuri
+I. Wolf, Eugene V. Koonin, and Stephen F. Altschul (2001),
+"Improving the accuracy of PSI-BLAST protein database searches with
+composition-based statistics and other refinements", Nucleic Acids
+Res. 29:2994-3005.
+
+
+
+Database: uniprotkb
+           154,263,579 sequences; 60,059,520,377 total letters
+
+
+
+Query= Blomia_RNA47_POLE1_CysBtail|SRR13742047_17233
+
+Length=247
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+TR:T1KAL9 T1KAL9_TETUR Rad50/SbcC-type AAA domain-containing prote...  49.3    0.005
+TR:A0A931J0A3 A0A931J0A3_9BURK Caspase family protein OS=Inhella p...  48.1    0.010
+TR:A0A9K3PUE7 A0A9K3PUE7_9STRA Uncharacterized protein OS=Nitzschi...  47.0    0.026
+TR:A0A9K3PUR7 A0A9K3PUR7_9STRA Uncharacterized protein OS=Nitzschi...  46.6    0.035
+TR:A0ACE2VMK1 A0ACE2VMK1_CARCR GRIP domain-containing protein OS=C...  46.6    0.038
+TR:A0ACE2XUL5 A0ACE2XUL5_LEPKE GRIP domain-containing protein OS=L...  46.6    0.038
+TR:A0ACE2VBP1 A0ACE2VBP1_LEPOA GRIP domain-containing protein OS=L...  46.6    0.038
+TR:A0A9W8WSX2 A0A9W8WSX2_9PLEO Kinesin- motor protein OS=Didymella...  45.1    0.11
+TR:A0ABR3S4H2 A0ABR3S4H2_9PLEO Kinesin-related motor protein OS=No...  45.1    0.11
+TR:A0A1X7VV85 A0A1X7VV85_AMPQE Myosin heavy chain OS=Amphimedon qu...  45.1    0.12
+
+
+>TR:T1KAL9 T1KAL9_TETUR Rad50/SbcC-type AAA domain-containing protein OS=Tetranychus
+urticae OX=32264 PE=3 SV=1
+Length=1323
+
+ Score = 49.3 bits (116),  Expect = 0.005
+ Identities = 45/209 (22%), Positives = 93/209 (44%), Gaps = 40/209 (19%)
+
+Query  24   FRDAIKSVVGGNSPTMKS-----DPLEADRNAIKGYSRLLS----SARKEIQEVQVFLKT  74
+            F D +K+ + G    +K+     + L +DR  ++    ++     + +KEI+E +  +K
+Sbjct  592  FVDELKNKIRGVERKLKNKEASKESLVSDRRKLETQLEMIKMKFENCKKEIKEKESKIKA  651
+
+Query  75   NCSASRPSAEIREALIDACTIATEGQTKAIRCYDETFAGAATAVANQYRPILEK------  128
+             C +            +   ++ E + KA+R    T +GA T + ++Y  I+EK
+Sbjct  652  TCGSDS---------FENYLMSIESELKALRSKSATSSGAET-ILSEYSVIIEKEAKCPI  701
+
+Query  129  --------------TVVLIDRQL-ENIKKAESRLAHRDKLYAKMMTTKGDLESAKATGNK  173
+                          ++    RQL +  KK    LA  +KLY K++  K D E+ +++  +
+Sbjct  702  CETDLKATLSKVKSSLTKKIRQLPQEAKKVNEDLAKMEKLYEKLLRLKNDNETVRSSKEQ  761
+
+Query  174  MERCKQAFQDSEKAFQQSTSEAEVDLKQI  202
+            + + KQ   D++K      ++ +V  +++
+Sbjct  762  LPKLKQEVLDTQKKVDDILNKIQVGEREL  790
+
+
+>TR:A0A931J0A3 A0A931J0A3_9BURK Caspase family protein OS=Inhella proteolytica
+OX=2795029 GN=I7X39_00105 PE=4 SV=1
+Length=704
+
+ Score = 48.1 bits (113),  Expect = 0.010
+ Identities = 49/192 (26%), Positives = 86/192 (45%), Gaps = 19/192 (10%)
+
+Query  44   LEADRNAIKGYSRLLSSARKEIQEVQVFLKTNCSASRPSAEIREALIDACTIATEGQTKA  103
+            LEA+R A+ G +RLL+   +E+Q+ +  L+   +A   + + ++ +         GQ +
+Sbjct  352  LEAEREALAGSARLLAQRDRELQQARAQLQQLEAAQAETTKQQQVV--------AGQLER  403
+
+Query  104  IRCYDETFAGAATA---VANQYRPILEKTVVL-----IDRQLENIKKAESRLAHRDKLYA  155
+            IR  +E  A A  A    A+  R   E+  +L     + ++L   + A+S L    K  A
+Sbjct  404  IRELEEQLAQAGQAQRSAADVNRLKAERDELLAKNAAVTQELRAARVAQSELEELRKRLA  463
+
+Query  156  KMMTTKGDLESAKATGNKMERCKQAFQDSEKAFQQSTSE---AEVDLKQILVVYQSTLEE  212
+            +   T+ +L + K+     ER  QA    +   Q+   E   A   LKQ L   +  L
+Sbjct  464  RFAQTQSELNAYKSRLENSERAYQALVQEKAQIQRLAGEQQQAIQGLKQDLAAREQELAA  523
+
+Query  213  VFTKLFTAQQNI  224
+            V  ++   Q++I
+Sbjct  524  VQARMARLQEDI  535
+
+
+>TR:A0A9K3PUE7 A0A9K3PUE7_9STRA Uncharacterized protein OS=Nitzschia inconspicua
+OX=303405 GN=IV203_035229 PE=4 SV=1
+Length=1040
+
+ Score = 47.0 bits (110),  Expect = 0.026
+ Identities = 54/236 (23%), Positives = 100/236 (42%), Gaps = 35/236 (15%)
+
+Query  8    SVKFSTTTITYTMHIGFRDAIKSVVGGNSPTMKSDP----LEADRNAIKGYSRLLSSARK  63
+            S+  ST T+  T     +D + + +      ++ D     +   +   +   R++  +R+
+Sbjct  568  SIDHSTGTVRTTE---VKDTLSNTLMSTGSPLEIDDRDKVMRLQKQLAEVLDRMVIMSRE  624
+
+Query  64   EIQEVQVFLKTNCSASRPSAEIREALIDACTIATEGQTKAIRCYDETFAGAATAVANQYR  123
+            +I++  +FLK +   SR  A+++EAL +   +  E     IR  DET          + R
+Sbjct  625  QIEDKDLFLKASSDLSRTKAQLQEALAERNELLQE-----IRLRDETL--------EKER  671
+
+Query  124  PILEKTVVLIDRQLENIKKAESRLAHR----DKLYAKMMTTKGDLESAKATGN-------  172
+              +EK    I+RQL+     E +L       +KL  +M   +  LE     G
+Sbjct  672  ERIEKLEQAIERQLDTQDALEVKLERSEDEVEKLLLEMQQLEVRLECGSDVGGSGGGASL  731
+
+Query  173  -KMERCKQAFQDSE---KAFQQSTSEAEVDLKQILVVYQSTLEEVFTKLFTAQQNI  224
+             ++   K+A  + E   +A +Q   + E +L+  L V Q  +EE+  ++   Q  I
+Sbjct  732  AELHVTKKALAEKEAEVEAQKQKIEKLEEELRNSLTVPQLQIEELDAEMKALQGKI  787
+
+
+>TR:A0A9K3PUR7 A0A9K3PUR7_9STRA Uncharacterized protein OS=Nitzschia inconspicua
+OX=303405 GN=IV203_035619 PE=4 SV=1
+Length=1142
+
+ Score = 46.6 bits (109),  Expect = 0.035
+ Identities = 51/214 (24%), Positives = 91/214 (43%), Gaps = 37/214 (17%)
+
+Query  35   NSPTMKSDPLEAD---------RNAIKGYSRLLSSARKEIQEVQVFLKTNCSASRPSAEI  85
+            N+    + PLE D         +   +   R++  +R++I++  +FLK +   SR  A++
+Sbjct  587  NTLMSTASPLEIDDRDKVMLLQKQLAEALDRMVVMSREQIEDKDLFLKASSDLSRTKAQL  646
+
+Query  86   REALIDACTIATEGQTKAIRCYDETFAGAATAVANQYRPILEKTVVLIDRQLENIKKAES  145
+            +EAL +   +  E     IR  +ET          + R  +EK    I+RQL+     E
+Sbjct  647  QEALAERNELLQE-----IRLREETL--------EKERERIEKLEQAIERQLDTQDALEV  693
+
+Query  146  RLAHR----DKLYAKMMTTKGDLESAKATGN--------KMERCKQAFQDSE---KAFQQ  190
+            +L       +KL  +M   +  LES    G         ++   K+   + E   +A +Q
+Sbjct  694  KLERSEDEVEKLLLEMQQLEVRLESGSDVGGSGGGASLAELHVTKKVLAEKEAEVEAQKQ  753
+
+Query  191  STSEAEVDLKQILVVYQSTLEEVFTKLFTAQQNI  224
+               + E +L+  L V Q  +EE+  ++   Q  I
+Sbjct  754  KIEKLEEELRNSLTVPQLQIEELDAEMKALQGKI  787
+
+
+>TR:A0ACE2VMK1 A0ACE2VMK1_CARCR GRIP domain-containing protein OS=Caretta caretta
+OX=8467 GN=ACLRTB_LOCUS4894 PE=4 SV=1
+Length=2331
+
+ Score = 46.6 bits (109),  Expect = 0.038
+ Identities = 42/164 (26%), Positives = 81/164 (49%), Gaps = 17/164 (10%)
+
+Query  44    LEADRNAIKGYSRLLSSARKEIQEVQVFLKTNCSASRPSAEIREALIDACTIATEGQTKA  103
+             +EA+++ +K     +  A  ++ EV+  L +  S      ++R+ L D  +  T+  T
+Sbjct  910   MEAEKSHLK---EQIVRAESQLNEVRTELDSYISQVH---DLRQQLEDQRSENTQKITSL  963
+
+Query  104   IRCYDETFAGAATAVANQYRPILEKTVVLIDRQLENIKKAESRLAH--RDKLYAK---MM  158
+              + YD      +T +    R ++EK     + QLE +KK +S+     + K+ AK   +
+Sbjct  964   KQQYDSQLKDLSTEIDQAKRDLVEK-----ENQLEQLKKQQSQQVEELKQKISAKEERIN  1018
+
+Query  159   TTKGDLESA-KATGNKMERCKQAFQDSEKAFQQSTSEAEVDLKQ  201
+               + + E++ K  G KME+ KQ  ++ ++ F++  SE E  LK+
+Sbjct  1019  ALQVEYENSFKQQGTKMEKIKQKAKEMQETFKKKLSEQEAKLKK  1062
+
+
+>TR:A0ACE2XUL5 A0ACE2XUL5_LEPKE GRIP domain-containing protein OS=Lepidochelys
+kempii OX=8472 GN=ACLRTL_LOCUS11063 PE=4 SV=1
+Length=2445
+
+ Score = 46.6 bits (109),  Expect = 0.038
+ Identities = 42/164 (26%), Positives = 81/164 (49%), Gaps = 17/164 (10%)
+
+Query  44    LEADRNAIKGYSRLLSSARKEIQEVQVFLKTNCSASRPSAEIREALIDACTIATEGQTKA  103
+             +EA+++ +K     +  A  ++ EV+  L +  S      ++R+ L D  +  T+  T
+Sbjct  1024  MEAEKSHLK---EQIVRAEAQLNEVRTELDSYISQVH---DLRQQLEDQRSENTQKITSL  1077
+
+Query  104   IRCYDETFAGAATAVANQYRPILEKTVVLIDRQLENIKKAESRLAH--RDKLYAK---MM  158
+              + YD      +T +    R ++EK     + QLE +KK +S+     + K+ AK   +
+Sbjct  1078  KQQYDSQLKDLSTEIDQAKRDLVEK-----ENQLEQLKKQQSQQVEELKQKISAKEERIS  1132
+
+Query  159   TTKGDLESA-KATGNKMERCKQAFQDSEKAFQQSTSEAEVDLKQ  201
+               + + E++ K  G KME+ KQ  ++ ++ F++  SE E  LK+
+Sbjct  1133  ALQVEYENSFKQQGTKMEKIKQKAKEMQETFKKKLSEQEAKLKK  1176
+
+
+>TR:A0ACE2VBP1 A0ACE2VBP1_LEPOA GRIP domain-containing protein OS=Lepidochelys
+olivacea OX=27788 GN=ACLRTO_LOCUS3811 PE=4 SV=1
+Length=2445
+
+ Score = 46.6 bits (109),  Expect = 0.038
+ Identities = 42/164 (26%), Positives = 81/164 (49%), Gaps = 17/164 (10%)
+
+Query  44    LEADRNAIKGYSRLLSSARKEIQEVQVFLKTNCSASRPSAEIREALIDACTIATEGQTKA  103
+             +EA+++ +K     +  A  ++ EV+  L +  S      ++R+ L D  +  T+  T
+Sbjct  1024  MEAEKSHLK---EQIVRAEAQLNEVRTELDSYISQVH---DLRQQLEDQRSENTQKITSL  1077
+
+Query  104   IRCYDETFAGAATAVANQYRPILEKTVVLIDRQLENIKKAESRLAH--RDKLYAK---MM  158
+              + YD      +T +    R ++EK     + QLE +KK +S+     + K+ AK   +
+Sbjct  1078  KQQYDSQLKDLSTEIDQAKRDLVEK-----ENQLEQLKKQQSQQVEELKQKISAKEERIS  1132
+
+Query  159   TTKGDLESA-KATGNKMERCKQAFQDSEKAFQQSTSEAEVDLKQ  201
+               + + E++ K  G KME+ KQ  ++ ++ F++  SE E  LK+
+Sbjct  1133  ALQVEYENSFKQQGTKMEKIKQKAKEMQETFKKKLSEQEAKLKK  1176
+
+
+>TR:A0A9W8WSX2 A0A9W8WSX2_9PLEO Kinesin- motor protein OS=Didymella glomerata
+OX=749621 GN=KIP1 PE=3 SV=1
+Length=1164
+
+ Score = 45.1 bits (105),  Expect = 0.11
+ Identities = 48/211 (23%), Positives = 95/211 (45%), Gaps = 15/211 (7%)
+
+Query  19   TMHIGFRDAIKSV--VGGNSPTMKSD------PLEADRNAIKGYSRLLSSARKEIQEVQV  70
+            TM +  R+ ++ +  +  +  T+K D       LE  ++ ++    +L   R+ + E
+Sbjct  467  TMEVNLRNKVEDLFKMTTSFQTLKKDNEQTQLALEGTKSVLEKTEIVLEHTRQNLVEEAE  526
+
+Query  71   FLKTNCSASRPSAEIREALIDACTIAT---EGQTKAIRCYDETFAGAATAVANQYRPILE  127
+              K +       AEI   +I      T   +G    IR   E  +      A     +L+
+Sbjct  527  LRKAHAKTEGELAEIGYGMISTLGKTTSDLDGLRSKIRRKSELQSQNRRNWATSQNHVLD  586
+
+Query  128  KTVVLIDRQLENIKKAESRLAHRDKLYAKMMTTKGD-LESAKATGNKMERCKQAFQDSEK  186
+             T ++ DR +E+ ++ +S++   D L A+M     D LE   A+ + ++   QA+Q SE+
+Sbjct  587  TTRMVEDR-IEDFQQQQSQIM--DLLSARMQDFVNDELEKLGASQSFLQEKMQAYQASEQ  643
+
+Query  187  AFQQSTSEAEVDLKQILVVYQSTLEEVFTKL  217
+               Q T++   D+ ++L   ++  E+V +K+
+Sbjct  644  EVNQQTAKTRDDMNEVLEEIKTLREDVKSKI  674
+
+
+>TR:A0ABR3S4H2 A0ABR3S4H2_9PLEO Kinesin-related motor protein OS=Nothophoma
+quercina OX=749835 GN=KIP1 PE=3 SV=1
+Length=1165
+
+ Score = 45.1 bits (105),  Expect = 0.11
+ Identities = 47/211 (22%), Positives = 93/211 (44%), Gaps = 15/211 (7%)
+
+Query  19   TMHIGFRDAIKSV--VGGNSPTMKSD------PLEADRNAIKGYSRLLSSARKEIQEVQV  70
+            TM +  R+ ++ +  +  +  T+K D       LE  +  ++    +L   R+ + E
+Sbjct  468  TMEVNLRNRVEELFKITTSFQTLKKDNEQTQLALEGTKGILEKTEIVLEHTRQNLAEEAE  527
+
+Query  71   FLKTNCSASRPSAEIREALIDACTIAT---EGQTKAIRCYDETFAGAATAVANQYRPILE  127
+              K +       AEI   +I   +  T   +G    IR   E  +      A     +L+
+Sbjct  528  MRKAHAKTEGELAEIGYGMISTLSKTTSDLDGLRSKIRRKSELQSQNRRNWATSQNHVLD  587
+
+Query  128  KTVVLIDRQLENIKKAESRLAHRDKLYAKMMT-TKGDLESAKATGNKMERCKQAFQDSEK  186
+             T ++ DR +E+ ++ + ++   D L A+M    K +LE   A+   ++   QA+Q SE+
+Sbjct  588  TTRMVEDR-IEDFQQQQGQIM--DLLSARMQDFVKDELEKLGASQVFLQEKMQAYQTSEQ  644
+
+Query  187  AFQQSTSEAEVDLKQILVVYQSTLEEVFTKL  217
+               Q T+    D+ ++L   ++  E+V +K+
+Sbjct  645  EVNQQTARTRDDMNEVLEEIKTLREDVKSKI  675
+
+
+>TR:A0A1X7VV85 A0A1X7VV85_AMPQE Myosin heavy chain OS=Amphimedon queenslandica
+OX=400682 GN=100641452 PE=3 SV=1
+Length=1974
+
+ Score = 45.1 bits (105),  Expect = 0.12
+ Identities = 50/215 (23%), Positives = 93/215 (43%), Gaps = 22/215 (10%)
+
+Query  42    DPLEADRNAIKGYSRLLSSARKEIQEVQVFLKTNCSASRPSAEIREALIDACTIATEGQT  101
+             D LE++R A     +       E++++Q  L    S++            A T   E +
+Sbjct  1134  DDLESEREARNKSEKNRKQLNAELEKLQELLDDTTSSTTAQ--------QAMTAQRESEL  1185
+
+Query  102   KAI-RCYDETFAGAATAVANQYRPILEKTVVLIDRQLENIKKAESRLAH-RDKLYAKMMT  159
+              A+ R  DE  +    A+A+  R    + V  ++ QL+N KKA+S L   ++ L  +
+Sbjct  1186  SALKRTLDEEISSHEAAIASM-RQKHTRNVEDLNEQLDNAKKAKSMLEKVKNSLETERSN  1244
+
+Query  160   TKGDLESAKATGNKMERCK----------QAFQDSEKAFQQSTSEAEVDLKQILVVYQST  209
+                DL+ A ++ ++ E+ +          QA    + A  Q  +     +K  +    S
+Sbjct  1245  LSSDLKDATSSLSESEKRRRNVEAQLSEAQAHIAEDTAKVQELTSQNERMKAEIANISSQ  1304
+
+Query  210   LEEVFTKLFTAQQNIYHHFYSRMQEVNDRLVNPSK  244
+             LEE+ TK FT+      ++  ++QE+ D++   S+
+Sbjct  1305  LEELETK-FTSSDRNNKNYLGQIQELQDQVSEESR  1338
+
+
+
+Lambda      K        H
+   0.317    0.128    0.356
+
+Gapped
+Lambda      K        H
+   0.267   0.0410    0.140
+
+Effective search space used: 3478088355055
+
+
+  Database: uniprotkb
+    Posted date:  Nov 2, 2026  10:56 AM
+  Number of letters in database: 60,059,520,377
+  Number of sequences in database:  154,263,579
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 11
+Window for multiple hits: 40
